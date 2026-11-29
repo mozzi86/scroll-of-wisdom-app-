@@ -1,0 +1,1071 @@
+<title>Scroll of Wisdom</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap">
+<style>
+/* Layout: a sticky reading instrument on top (one word at a fixed eye point), the full scroll as plain text beneath it. */
+:root{
+  --bg:#eef1f6; --surface:#fbfcfe; --ink:#14213d; --muted:#5b6780; --line:#d3dae6;
+  --pivot:#c2410c; --here:#ffe2b8; --cons:#14213d; --vowel:#1769c2;
+  --display:"Bricolage Grotesque","Noto Sans Arabic","Avenir Next","Segoe UI",sans-serif;
+  --read:"Atkinson Hyperlegible","Noto Sans Arabic","Verdana","Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0d1424; --surface:#141d33; --ink:#e6ebf5; --muted:#8d99b3; --line:#27324f;
+  --pivot:#ffb454; --here:#4a3a1c; --cons:#e6ebf5; --vowel:#6cc4ff; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0d1424; --surface:#141d33; --ink:#e6ebf5; --muted:#8d99b3; --line:#27324f;
+  --pivot:#ffb454; --here:#4a3a1c; --cons:#e6ebf5; --vowel:#6cc4ff; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--read);font-size:16px;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding-block:20px 80px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+h1{font-family:var(--display);font-weight:700;font-size:1.7rem;margin:0;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand svg{width:38px;height:38px;flex:none}
+header p{margin:0;color:var(--muted);font-size:.9rem}
+
+.reader{position:sticky;top:env(safe-area-inset-top, 0px);z-index:5;background:var(--surface);
+  border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+
+.stage{height:clamp(120px,24vh,190px);display:flex;align-items:center;cursor:pointer;overflow:hidden;
+  border-bottom:1px solid var(--line);border-radius:6px 6px 0 0;user-select:none;-webkit-user-select:none}
+.stage:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--pivot);outline-offset:2px}
+.word{width:100%;display:grid;grid-template-columns:calc(38% - .35em) .7em 1fr;white-space:pre;
+  font-size:clamp(28px,7vw,60px);font-weight:700;line-height:1.2}
+.word.title{font-family:var(--display)}
+#wl{text-align:right;overflow:hidden;direction:rtl;unicode-bidi:plaintext}
+#wl bdi{direction:ltr}
+#wp{text-align:center;color:var(--pivotc, var(--pivot));position:relative}
+.word .c{color:var(--cons)} .word .v{color:var(--vowel)} .word .p{color:var(--pivotc, var(--pivot))}
+.word{direction:ltr}
+/* Arabic letters join, so the word is set as one centred run instead of three columns */
+.word.flow{display:block;text-align:center;direction:rtl;line-height:1.7}
+.word.flow #wl{display:inline;overflow:visible;unicode-bidi:normal}
+.word.flow #wp,.word.flow #wr{display:none}
+input[type=color]{width:34px;height:26px;padding:0;border:1px solid var(--line);border-radius:4px;background:none;cursor:pointer}
+#wp::before,#wp::after{content:"";position:absolute;left:50%;width:2px;margin-left:-1px;height:.42em;background:var(--line)}
+#wp::before{bottom:calc(100% + .22em)} #wp::after{top:calc(100% + .22em)}
+#wr{overflow:hidden}
+
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 14px}
+.bar + .bar{border-top:1px solid var(--line)}
+button,select{font:inherit;font-size:.9rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--muted)}
+#play{background:var(--ink);color:var(--surface);border-color:var(--ink);font-weight:700;min-width:5.5em}
+.speed{flex:1 1 260px;display:flex;align-items:center;gap:10px;min-width:0}
+.speed input{flex:1;min-width:0}
+input[type=range]{accent-color:var(--pivot)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+#wps{font-family:var(--display);font-weight:700;font-size:1.15rem}
+.muted{color:var(--muted);font-size:.85rem}
+.presets{display:flex;gap:6px;flex-wrap:wrap}
+.presets button{padding:4px 9px}
+.presets button[aria-pressed=true]{border-color:var(--pivot);color:var(--pivot)}
+label.opt{display:flex;align-items:center;gap:6px;font-size:.88rem;white-space:nowrap}
+#seek{flex:1 1 200px;min-width:0}
+select{max-width:100%}
+
+details{border:1px solid var(--line);border-radius:6px;padding:10px 14px;background:var(--surface)}
+summary{cursor:pointer;font-weight:700}
+details > div{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+details p{margin:0;max-width:65ch;color:var(--muted);font-size:.92rem}
+textarea{font:inherit;width:100%;min-height:120px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+
+/* On a phone the pinned reader would cover most of the screen and hide what lies below it */
+@media (max-width:700px), (max-height:700px){ .reader{position:static} }
+.scroll{max-width:65ch;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:14px;font-size:1.05rem}
+.scroll h2{font-family:var(--display);font-weight:700;font-size:1.35rem;margin:26px 0 0;text-wrap:balance;line-height:1.25}
+.scroll p{margin:0}
+.scroll span{cursor:pointer;border-radius:3px}
+.scroll span:hover{background:var(--line)}
+.scroll span.here{background:var(--here)}
+/* Full screen: the word field alone fills the display; one tap anywhere closes it */
+body.fs{overflow:hidden}
+body.fs .stage{position:fixed;inset:0;height:auto;z-index:50;background:var(--surface);border:0;border-radius:0;
+  padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+body.fs .word{font-size:clamp(34px,11vw,110px)}
+body.fs .stage::after{content:attr(data-hint);position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));
+  text-align:center;color:var(--muted);font-size:.8rem;opacity:.7}
+</style>
+
+<div class="wrap" id="wrap">
+  <header>
+    <div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="228" fill="#0D1424"/><rect x="262" y="236" width="500" height="552" rx="0" fill="#EBD9A4"/><rect x="262" y="322" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="368" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="414" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="460" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="506" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="552" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="598" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="644" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="690" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="736" width="500" height="5" rx="0" fill="#DCC688"/><rect x="262" y="290" width="500" height="16" rx="0" fill="#C9AE6C"/><rect x="214" y="196" width="596" height="96" rx="48" fill="#D2B36A"/><ellipse cx="232" cy="244" rx="22" ry="48" fill="#A9843F"/><ellipse cx="792" cy="244" rx="22" ry="48" fill="#A9843F"/><rect x="214" y="732" width="596" height="96" rx="48" fill="#D2B36A"/><ellipse cx="232" cy="780" rx="22" ry="48" fill="#A9843F"/><ellipse cx="792" cy="780" rx="22" ry="48" fill="#A9843F"/><path d="M330 408 Q520 318 716 420" fill="none" stroke="#1A2440" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M338 492 Q505 398 690 492 Q505 578 338 492Z" fill="#F6EAC4"/><clipPath id="eye1"><path d="M338 492 Q505 398 690 492 Q505 578 338 492Z"/></clipPath><ellipse cx="508" cy="484" rx="52" ry="52" fill="#B4460F" clip-path="url(#eye1)"/><clipPath id="eye2"><path d="M338 492 Q505 398 690 492 Q505 578 338 492Z"/></clipPath><ellipse cx="508" cy="484" rx="23" ry="23" fill="#1A2440" clip-path="url(#eye2)"/><path d="M338 492 Q505 398 690 492 Q505 578 338 492" fill="none" stroke="#1A2440" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M690 492 L742 486" fill="none" stroke="#1A2440" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M476 552 L452 672" fill="none" stroke="#1A2440" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M546 548 C590 650 668 690 716 652 C748 626 730 586 700 596 C682 603 684 626 700 630" fill="none" stroke="#1A2440" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg><h1 id="ttl">Scroll of Wisdom</h1></div>
+    <select id="lang" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select>
+    <p id="sub" style="flex-basis:100%">One word at a time, at a fixed point. Your eyes stay still.</p>
+  </header>
+
+  <section class="reader" aria-label="Speed reader">
+    <div class="stage" id="stage" role="button" tabindex="0" aria-label="Play or pause">
+      <div class="word" id="word"><span id="wl"></span><span id="wp"></span><span id="wr"></span></div>
+    </div>
+    <div class="bar">
+      <button id="play" type="button">Play</button>
+      <button id="back" type="button" title="Back one sentence (←)">← Sentence</button>
+      <button id="fs" type="button">Full screen</button>
+      <div class="speed">
+        <span class="num"><span id="wps">40</span> <span class="muted">words/s</span></span>
+        <input id="speed" type="range" min="1" max="60" step="1" value="40" aria-label="Words per second">
+        <span class="muted num" id="wpm">2,400 wpm</span>
+      </div>
+      <div class="presets" id="presets" aria-label="Speed presets">
+        <button type="button" data-s="5">5</button><button type="button" data-s="10">10</button><button type="button" data-s="20">20</button><button type="button" data-s="40">40</button><button type="button" data-s="60">60</button>
+      </div>
+    </div>
+    <div class="bar">
+      <select id="chapter" aria-label="Chapter"></select>
+      <input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Position in the scroll">
+      <span class="muted num" id="left"></span>
+    </div>
+    <div class="bar">
+      <label class="opt">Words per flash
+        <select id="chunk"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+      </label>
+      <label class="opt"><input type="checkbox" id="breathe" checked> Pause at full stops</label>
+      <label class="opt"><input type="checkbox" id="climb"> Climb: +1 word/s every 150 words</label>
+    </div>
+    <div class="bar">
+      <label class="opt">Mode
+        <select id="theme"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </label>
+      <label class="opt">Consonants <input type="color" id="colCons"></label>
+      <label class="opt">Vowels <input type="color" id="colVowel"></label>
+      <label class="opt">Focus letter <input type="color" id="colPivot"></label>
+      <button id="colReset" type="button">Reset colours</button>
+    </div>
+    <div class="bar">
+      <span class="muted">Space plays, ← → move by sentence, ↑ ↓ change speed</span>
+    </div>
+  </section>
+
+  <details>
+    <summary>How fast can a person follow?</summary>
+    <div>
+      <p>Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. At 40 the words are visible and almost nothing sticks. A common screen draws 60 pictures per second, so 60 words per second is the ceiling of the hardware.</p>
+      <p>To find your own limit, switch on Climb and press Play at 5. Stop when the meaning falls apart, then go back two steps. That is your speed today. It rises with practice.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Read your own text</summary>
+    <div>
+      <textarea id="own" placeholder="Paste any text here"></textarea>
+      <div class="row"><button id="useOwn" type="button">Read this text</button><button id="useScroll" type="button">Back to the scroll</button></div>
+    </div>
+  </details>
+
+  <article class="scroll" id="scroll"></article>
+</div>
+
+<script>
+const SCROLLS = {
+en:[
+{t:"Before you begin", p:[
+"No scroll can hold everything. What follows is a map, drawn small. It gathers what people in many ages and places found to be true after paying a high price to learn it. Read it fast to see the shape. Read it slowly to keep it. Wisdom is knowledge that has passed through a life, so the second half of the work is yours."
+]},
+{t:"Where you are", p:[
+"The universe is about fourteen billion years old. The Earth is four and a half billion. Life has been here for most of that time. Our species has been here for about three hundred thousand years, and writing for five thousand. Everything you call history fits in the last blink.",
+"The hydrogen in your body dates from the first minutes of the universe. Most of the heavier atoms were forged inside stars that died before the Sun was born. You are made of very old material, arranged for a short while into something that can wonder about it.",
+"The sky is not about you, and that is good news. Your worst day is small. Your embarrassment is small. The chance to be awake at all, on a warm rock with water and other people, is enormous. Hold both facts together. Smallness gives you calm. Rarity gives you gratitude."
+]},
+{t:"What you are", p:[
+"You are an animal. You share ancestors with every living thing, from the oak to the octopus. Your body was shaped by a long line of survivors, and it carries their habits. It craves sugar, fears snakes, watches faces, and wants to belong to a group. These urges were tuned for a world that is mostly gone.",
+"Your brain holds some eighty six billion neurons. It does not show you the world. It builds a useful guess about the world and updates the guess when surprised. Memory works the same way. Each time you recall a thing, you rebuild it, and it changes a little.",
+"So be humble about what you feel sure of, and kind to the creature you live inside. It is doing its best with old equipment. You cannot delete an instinct, but you can notice it, name it, and choose what happens next. That small gap between impulse and action is where a human life is made."
+]},
+{t:"How to know", p:[
+"For most of history people decided what was true by asking who said it. The great change came when we began to ask how it could be checked. Make a guess. Work out what would follow if the guess were right. Look. If the world disagrees, the guess is wrong, however beautiful it is and whoever proposed it.",
+"The first rule is that you must not fool yourself, and you are the easiest person to fool. The mind hunts for evidence that agrees with it and looks away from the rest. So go looking for the fact that would prove you wrong. Ask what the other side knows that you do not. State their case so well they would thank you.",
+"Hold beliefs in degrees. Almost nothing is certain and almost nothing is hopeless. Strong claims need strong evidence. One story proves little, and a number without a comparison proves nothing. Things that happen together do not always cause each other.",
+"Say I do not know without shame. It is the door every discovery walked through. And change your mind when the facts change. That is not weakness. It is the whole point of having a mind."
+]},
+{t:"How to think", p:[
+"The map is not the land. Every theory, plan, and opinion is a drawing of reality, with parts left out. Use maps, and keep checking them against the ground.",
+"Break hard problems into small ones. Ask what you actually know, apart from what you have merely heard. Then think backward. Ask what would guarantee failure, and avoid that. It is often easier to avoid stupidity than to achieve brilliance.",
+"Look at incentives. People mostly do what they are rewarded for, and they come to believe what it pays them to believe. This includes you.",
+"Respect small things repeated. Money, skill, trust, and harm all compound. A little, done daily, beats a lot done rarely. Most great results are the patient sum of ordinary days.",
+"Think about second effects. Ask, and then what? The first result of an action is rarely the last. Leave a margin, because the world is rougher than your plan. Prefer choices you can undo. Make the ones you cannot undo slowly.",
+"Write to find out what you think. Explain an idea to a child to find out whether you understand it. Simple and clear is harder than complex, and worth more."
+]},
+{t:"The weather of the mind", p:[
+"Some things are up to you and some are not. Your judgments, your efforts, and your actions are yours. Other people's opinions, the past, the weather, and the outcome are not. The Stoics built a whole philosophy on this one line. Put your strength where your control is and meet the rest with grace.",
+"The Buddha saw the same thing from another side. Pain is part of life. Much of suffering is added on top, by clinging to what must change and fighting what already is. Loosen the grip and the load lightens.",
+"You are not your thoughts. Thoughts arrive like weather. You can watch one come and go without obeying it. Feelings are real, yet they are poor witnesses and worse masters. Name the feeling and it loses some of its hold. Wait before answering in anger. Almost nothing needs your reply tonight.",
+"Attention is your life. Whatever you attend to, hour after hour, is what your life will have been. Many clever people now work to take it from you. Guard it the way you would guard your home.",
+"Comparison steals joy. There is always someone richer, quicker, and more loved. Measure against who you were yesterday. And practise wanting what you already have. Gratitude is not a mood. It is a skill, and it grows with use."
+]},
+{t:"How to treat others", p:[
+"One rule appears nearly everywhere humans have written anything down. Confucius taught it, and so did Hillel, Jesus, the Buddha, and the Prophet Muhammad, each in their own words. Treat others as you would wish to be treated. Do not do to them what you would hate done to you. If you remember one rule, remember that one.",
+"Everyone you meet is carrying something heavy that you cannot see. Assume it, and you will rarely be wrong. Be kind first. It costs little, and it is the thing people remember when the rest is forgotten.",
+"Listen to understand, not to reply. Most people are never truly heard, and to hear them is a gift. Ask questions. Let silence do some of the work.",
+"Tell the truth, and tell it with care. Keep your word, most of all the small ones. Trust is built in drops and lost in buckets. Praise in public. Correct in private. Give credit away freely, because it returns.",
+"When you are wrong, say so quickly and plainly, without the word but. When others wrong you, forgive when you can. Forgiveness does not say the harm was fine. It sets down a weight that you would otherwise carry. Judge yourself by your actions, as you judge others, and judge others by their intentions, as you judge yourself."
+]},
+{t:"Love and belonging", p:[
+"The longest study of adult life ever run followed people for more than eighty years. Its plainest finding was that good relationships keep us happier and healthier than money or fame. Loneliness harms the body. Warm ties protect it. No finding in the study is steadier.",
+"Love is less a feeling than a practice. It is attention, given again and again. It is turning toward someone when they reach for you, in the small moments that seem not to matter. Those moments are the relationship.",
+"Choose carefully who you spend your days with, because you become like them. Keep a few friends who will tell you the truth. Call them. Show up at the funeral, the hospital, and the moving day. Presence is remembered long after advice is forgotten.",
+"Children learn from what you do, hardly at all from what you say. Parents grow old faster than you expect. Say the loving thing now, while the person can hear it. No one at the end wishes they had held it back."
+]},
+{t:"Work and craft", p:[
+"Skill comes from practice aimed at the edge of your ability, with honest feedback, over years. Talent is mostly a head start. Do the hard part first, while the day is young. Protect a few hours of deep, unbroken focus, because that is where the real work happens.",
+"Begin before you feel ready. Action brings clarity that thinking cannot. A poor first draft can be improved, and a blank page cannot. Finish things. A finished small thing teaches more than a grand thing abandoned.",
+"Fall in love with the process and the results will follow you around. You have a right to the work, as the Gita says, and no claim on its fruits. Do it well for its own sake, and let the outcome land where it lands.",
+"Fail early, cheaply, and often, and study each failure without shame. The master has failed more times than the beginner has tried. Learn from those ahead of you, teach those behind you, and stay a beginner in at least one thing.",
+"Work that serves others lasts. Ask what is needed, what you are good at, and what you enjoy enough to endure its dull parts. Where those three meet, stay. And rest. A field that is never left fallow stops giving grain."
+]},
+{t:"Money and enough", p:[
+"Spend less than you earn, and do it for a long time. That one sentence holds most of what is known about money. Avoid debts taken for things that lose value. Keep a reserve, because trouble does not make appointments.",
+"Money is stored freedom. Its best use is to buy time, calm, and the power to say no. Past the point of safety and comfort, more of it adds little joy. Time with people, health, and work with meaning go on adding.",
+"The word to learn is enough. Someone who knows what is enough is rich on a modest income. Someone who does not is poor on any income. Decide your enough on purpose, or the world will set it for you, and it will set it just out of reach.",
+"Be generous. Give some away at every level of income. It reminds you who is the master and who is the tool."
+]},
+{t:"The body", p:[
+"You are a body, and the mind rides on it. Sleep is not lost time. It is when memory settles and the body repairs. Guard seven or eight hours as you would guard your wages. Few problems look the same after a full night.",
+"Move every day. Walk. Lift something heavy now and then. The body was built for motion and decays without it. Many of the best ideas in history arrived on foot.",
+"Eat real food, mostly plants, and not too much. Drink water. Go easy on whatever you cannot stop reaching for. Get outside, under trees and sky, and let your eyes rest on distance.",
+"When fear rises, breathe out slowly, longer than you breathe in. The body calms and the mind follows it. Care for your teeth, your back, and your friendships early. All three are far cheaper to keep than to repair."
+]},
+{t:"Living together", p:[
+"No human has ever survived alone. Our strength is cooperation among strangers, held up by shared stories, fair rules, and trust. These took thousands of years to build and can be broken in a few. Tend them.",
+"Power reveals character and tends to corrupt it. So divide power, limit it, and make it answer to those it rules. Judge a society by how it treats its weakest members. Protect the freedom to speak and to disagree, above all for the views you dislike, because that is how errors get corrected.",
+"History does not repeat exactly, yet it rhymes. Crowds can go mad. Easy enemies are usually false ones. Any people can be led to cruelty when they are frightened and told that others are less than human. Remember this when you are frightened.",
+"Most progress came from ordinary people solving one problem and passing the answer on. You inherited clean water, medicine, and law from strangers who never knew your name. Plant trees whose shade you will not sit in. Leave the campsite cleaner than you found it."
+]},
+{t:"Time and endings", p:[
+"You will die, and so will everyone you love. The wise in every tradition say to remember this often. They mean it as a lamp. It shows what matters and burns away what does not.",
+"Life is long enough if you do not waste it. Most of us do not lack time. We give it away to things we would not choose if we were paying attention. An average life runs about four thousand weeks. Spend them on purpose.",
+"Those near the end tell the same few regrets. They wish they had lived truer to themselves, worked a little less, said what they felt, kept their friends, and let themselves be happier. You can act on that list today.",
+"Everything passes. This is a sorrow on the good days and a mercy on the bad ones. This too shall pass is true of both. So do not wait for life to begin. It is not after the exam, the wedding, the promotion, or the move. It is this, now, the ordinary day."
+]},
+{t:"Numbers and proof", p:[
+"Mathematics is the study of patterns that must be true. It begins with counting and measuring and ends in structures no one can picture. Its special power is proof. A proved theorem stays proved. What Euclid showed about triangles more than two thousand years ago still holds, and will hold forever.",
+"A few ideas carry most of the weight. Zero and place value made arithmetic easy. Algebra lets you reason about a number before you know it. Geometry ties shape to number. Calculus describes change, and with it we predict the paths of planets and the flow of heat. Probability measures uncertainty, and statistics pulls signal out of noise.",
+"Nobody fully knows why the universe obeys mathematics so well, yet it does. Learn enough to read a graph, judge a risk, and feel the size of large numbers. A million seconds is twelve days. A billion seconds is thirty two years. Many public errors come from not feeling that difference."
+]},
+{t:"Matter and energy", p:[
+"Everything you can touch is made of atoms, and atoms are mostly empty space held together by electric force. Energy is what makes things happen. It comes in many forms, such as motion, heat, light, and the energy stored in food and fuel. It can change form. It is never created or destroyed.",
+"Heat flows on its own from hot to cold and never the other way. Left alone, order decays into disorder. Physicists call the measure of this disorder entropy, and its steady rise gives time its direction. A cup breaks and does not unbreak. To build or keep any order, including a living body, you must spend energy.",
+"Four forces run everything. Gravity holds planets and galaxies together. Electromagnetism holds atoms and molecules together, and gives us light, chemistry, and every touch. Two nuclear forces work inside the core of the atom, and they make the Sun shine. Nearly all the energy you have ever used began as sunlight."
+]},
+{t:"Space, time and light", p:[
+"Nothing travels faster than light, which covers about three hundred thousand kilometres every second. Light from the Sun takes eight minutes to reach you. Light from the nearest other star takes more than four years. When you look at the night sky you are looking into the past.",
+"Einstein showed that space and time are one fabric, and that mass bends it. That bending is gravity. Clocks run slower when they move fast or sit deep in a gravity well. The satellites that guide your phone must correct for this every day, or your position would drift by kilometres.",
+"At the smallest scale the world turns strange. Energy comes in packets. A particle behaves like a wave until it is measured, and we can predict only the odds of what it will do. Nobody finds this natural. Yet quantum theory is among the most precisely tested ideas in science, and every computer chip depends on it.",
+"The universe is expanding. Galaxies drift apart as space itself stretches. Run the film backward and everything was once hot, dense, and close together. Most of what the universe contains is still unknown to us. Ordinary matter, the stuff of stars and people, is about a twentieth of the total."
+]},
+{t:"Atoms and bonds", p:[
+"About ninety kinds of atom occur in nature. They are called elements, and the periodic table sorts them by how they behave. An atom has a tiny heavy core and a cloud of electrons around it. Chemistry is the story of what the outer electrons do.",
+"Atoms join by sharing or trading electrons. Joined atoms form molecules. Two hydrogen atoms and one oxygen atom make water. Change the arrangement and you change the substance. Diamond and pencil lead are both pure carbon, stacked in different ways.",
+"A chemical reaction rearranges atoms and loses none. Burning, rusting, cooking, and breathing are all reactions. Carbon is the great builder, because it links into long chains and rings, and life is built on it. Almost everything made, from steel and glass to medicine and fertiliser, is applied chemistry. About half the nitrogen in your body was fixed in a factory, by a process that feeds billions."
+]},
+{t:"The living cell", p:[
+"All life is made of cells. Some creatures are a single cell. You are tens of trillions of them, working together. Each cell is a walled city with power plants, factories, and a library.",
+"The library is DNA, a long molecule written in an alphabet of four letters. A stretch of it that holds one instruction is a gene. Cells read genes to build proteins, and proteins do almost all the work of the body. Nearly every cell carries the full text, about three billion letters long. Bacteria, trees, and whales all use the same code, which is strong evidence that all life is one family.",
+"Life runs on energy from the Sun. Plants catch light and use it to build sugar from air and water, releasing oxygen. Animals eat the sugar and breathe the oxygen to release that energy again. You are running on stored sunlight. And you are not alone in your body. Trillions of microbes live in and on you, and most of them help."
+]},
+{t:"Evolution", p:[
+"Living things make copies of themselves, and the copies are never quite perfect. Some differences help a creature survive and breed in its surroundings. Those differences get passed on more often. Repeat this for millions of generations and you get eyes, wings, and brains. This is evolution by natural selection, found by Darwin and Wallace.",
+"It has no plan and no goal. It cannot look ahead. It only keeps what worked a moment ago. That is why bodies are full of compromises, like a spine that aches and a throat that can choke. Fitness means fitting the present place, so there is no ladder of progress with humans at the top.",
+"The evidence comes from fossils, from the anatomy of living species, and above all from DNA, which records who is related to whom. We share most of our genes with chimpanzees and a good many with yeast. Evolution is still running. Bacteria evolve resistance to our drugs within years. To understand anything in biology, ask how it helped an ancestor to leave descendants."
+]},
+{t:"The Earth", p:[
+"The ground under you is moving. The crust of the Earth is broken into great plates that drift a few centimetres a year, about as fast as fingernails grow. Where they meet, they raise mountains, open oceans, and cause earthquakes and volcanoes. The continents were once joined, and they will join again.",
+"Water moves in a cycle, from sea to cloud to rain to river and back to the sea. Rock moves in a slower cycle, worn down by weather and remade by heat and pressure. The air is mostly nitrogen, with a fifth oxygen that living things put there.",
+"A thin blanket of gases holds in some of the warmth of the Sun. Without it the planet would be frozen. By burning coal, oil, and gas we have thickened that blanket, and the world is warming quickly as a result. The climate has changed before, but rarely this fast, and never with eight billion people depending on stable coasts and harvests. The physics has been understood since the nineteenth century."
+]},
+{t:"The web of life", p:[
+"No creature lives alone. Plants feed on light. Animals feed on plants or on each other. Fungi and bacteria break the dead back down into soil. Energy flows through this web once and is lost as heat. Matter goes round and round.",
+"Everything is connected to something else. Remove the wolves and the deer multiply and strip the young trees, and the rivers change their course. Small causes can have large effects, and they are hard to predict. So change living systems with care and in small steps.",
+"Life has been nearly wiped out five times, by ice, volcanoes, and once by an asteroid. Many scientists think we are causing a sixth great loss, through cleared land, overfishing, pollution, and a warming climate. Nature recovers, but over millions of years. On any timescale that matters to us, extinction is forever. We depend on wild things for clean air, fresh water, fertile soil, and pollinated crops. Protecting them is plain self-interest."
+]},
+{t:"The human story", p:[
+"For most of our time on Earth, people lived in small bands, gathering plants and hunting. They knew each other by face and owned what they could carry. Our bodies and feelings were shaped by that life.",
+"About twelve thousand years ago, in several places independently, people began to farm. Farming fed far more mouths, and it brought villages, stored wealth, kings, priests, armies, and writing. It also brought harder labour, epidemics, and inequality. Cities arose along great rivers. Empires rose and fell in China, India, Persia, the Mediterranean, Africa, and the Americas.",
+"Ideas travelled along trade routes, and so did plagues. Paper, printing, the compass, and gunpowder spread from China. Scholars writing in Arabic preserved and extended the learning of Greece, Persia, and India, and passed on algebra and the numerals the world now uses. About five hundred years ago ships joined the continents, with riches for some and catastrophe for many.",
+"Then, about two hundred and fifty years ago, people learned to use the energy in coal. Since then the number of people has grown from under one billion to eight billion, and the average life has more than doubled in length. You live inside the fastest change our species has ever known."
+]},
+{t:"Language and writing", p:[
+"Every human group has language, and every language can say anything its speakers need. A child learns one without lessons, just by listening. About seven thousand languages are spoken today, and one falls silent every few weeks. Each holds a way of sorting the world that exists nowhere else.",
+"Speech lets us share what is in one mind with another. It lets us talk about what is absent, what is past, and what has never been. With it we plan, promise, teach, gossip, and lie. Most of what you know you were told.",
+"Writing was invented only a handful of times, first to count grain and debts. It lets the dead teach the living. With writing, knowledge could pile up beyond what one memory can hold. The alphabet made reading easy to learn. Printing made books cheap. Each step widened the circle of people allowed to know things. Words also shape thought. Name a thing well and you can see it. So read widely, and learn at least one language that is not your own."
+]},
+{t:"How economies work", p:[
+"No one can make a pencil alone. The wood, the graphite, the paint, and the metal come from different countries and thousands of hands. People grow rich together by specialising in what they do well and trading for the rest. Trade is not a contest. Both sides can gain, or they would not agree to it.",
+"A price is a message. It tells makers what is wanted and buyers what is scarce, without anyone being in charge. Markets handle this well. They handle other things badly, such as clean air, public safety, and the fate of people with nothing to sell. Those need rules and common action.",
+"Everything has a cost, and the true cost of a thing is what you give up to have it. Money is a shared promise, and it works only while people trust it. Lasting wealth comes from better tools and better knowledge. Goods are used up when shared. An idea is not. One person using a recipe takes nothing from the next. That is why growth has not hit a ceiling, and why teaching is the best investment a society makes."
+]},
+{t:"Machines and energy", p:[
+"For thousands of years the only engines were muscle, wind, and falling water. Then the steam engine turned heat into motion, and one person could do the work of hundreds. After that came electricity, the oil engine, and the power grid. Modern comfort is, at bottom, cheap energy.",
+"A few inventions changed everything that followed. The wheel, the plough, and the sail. The clock and the lens. The printing press. Clean water and sewers, which saved more lives than any drug. The electric motor and the light bulb. Artificial fertiliser. The transistor.",
+"Every tool extends some power of the body or mind, and every tool can be turned to harm. The same chemistry feeds fields and fills bombs. A technology is never just a thing. It rearranges how people live, who holds power, and what they expect. We are usually slow to see these effects. The task of this century is to keep the energy and lose the smoke, using sun, wind, the atom, and better storage."
+]},
+{t:"Information and computers", p:[
+"Any message can be written with just two symbols, a one and a zero. Text, sound, pictures, and money can all be stored as long strings of these bits. That single idea made the digital world.",
+"A computer is a machine that follows instructions, very fast and without understanding. A list of exact steps for solving a problem is called an algorithm, a word that honours the scholar al-Khwarizmi. Chips have doubled in power every couple of years for half a century. The phone in your pocket is millions of times faster than the computers that guided the first flights to the Moon.",
+"Linked together, computers form the internet, which lets anyone publish to everyone at almost no cost. That has spread knowledge and nonsense with equal speed. When information is free, attention becomes the scarce thing. Now machines learn patterns from huge piles of examples, and can write, draw, and converse. They are powerful and they can be confidently wrong. Use them as you would a brilliant stranger. Check what matters. Keep doing your own thinking."
+]},
+{t:"Medicine and germs", p:[
+"For most of history, nearly half of all children died before they grew up. Doctors often did more harm than good. Then, in the nineteenth century, we learned that many diseases are caused by living things too small to see. Hand washing, clean water, and sewers followed, and death rates fell.",
+"Vaccines teach the body to recognise an enemy before it arrives. They wiped out smallpox, which had killed hundreds of millions. Antibiotics kill bacteria and made surgery and childbirth far safer. They do nothing against viruses, and overuse breeds resistant germs. Anaesthesia took the agony out of the operating room.",
+"The most valuable tool in medicine is the fair test. Give one group the treatment and a similar group a dummy, and compare. Stories of cures fool us, because many people recover on their own, and hope itself eases symptoms. Today the big killers in most countries are slow ones, of the heart, the lungs, and cells that grow out of control. Much of that risk is in your hands. Do not smoke. Move. Keep your blood pressure down. Get your vaccines."
+]},
+{t:"The mind and behaviour", p:[
+"The mind has a fast way and a slow way of thinking. The fast way is automatic and effortless. It reads faces and jumps to conclusions. The slow way reasons step by step and tires easily. Most of the time the fast way is in charge, and the slow way makes up reasons afterwards.",
+"We feel a loss about twice as strongly as an equal gain. We judge how common a thing is by how easily examples come to mind, so vivid dangers seem likelier than dull ones. We go along with the group more than we admit. Once we know how something ended, we are sure we would have seen it coming.",
+"People are moved more by situations than they suppose. Good people do harm under orders or in a crowd, and plain people do brave things when one person goes first. Children need steady love and the freedom to explore. Minds can break like bones, and they can heal. Asking for help is a sign of sense. What you repeat, you become. The brain keeps changing with use throughout life."
+]},
+{t:"Law and justice", p:[
+"Where many people live together, they need rules, and a fair way to settle disputes without blood. The oldest written laws are about four thousand years old. The great advance was the idea that the law stands above the ruler, so that even the king must obey it.",
+"A few principles were won slowly and at great cost. Like cases should be treated alike. No one should judge their own case. An accused person is innocent until proven guilty, and has the right to be heard. Punishment should fit the offence. It is better that some of the guilty go free than that the innocent suffer.",
+"Rights are promises a society makes to each of its members, including the unpopular ones. They are only as strong as the courts, the press, and the citizens who defend them. Law and justice are not the same. Slavery was once legal. So a just person obeys good laws, works to change bad ones, and knows the difference. Justice delayed, or priced beyond the poor, is justice denied."
+]},
+{t:"Art and beauty", p:[
+"People made art before they farmed. They painted animals deep in caves by lamplight more than thirty thousand years ago, and carved figures from ivory. No human society has ever been found without ornament, image, and song. Whatever art is for, we seem unable to live without it.",
+"Art shows what cannot be said outright. It lets you stand inside another life for an hour. It makes the familiar strange so that you see it again. A great painting, building, or poem holds more than its maker knew, and gives something new each time you return.",
+"Beauty is not a luxury. People in ugly surroundings suffer for it, and people who make things well take a pride no wage can give. Taste can be trained by looking long and often at the best work. You do not need talent to draw, sing, or build. You need only do it, badly at first. Make something with your hands. Most of what you make will vanish, and it was worth making all the same."
+]},
+{t:"Music and story", p:[
+"Music is organised sound moving through time. Its building blocks are simple. Rhythm is pattern in time. Melody is a line of notes. Harmony is notes sounding together. Notes whose vibrations stand in simple ratios sound sweet to us, a fact Pythagoras is said to have noticed. Every culture sings to its babies and dances at its weddings.",
+"Music reaches feelings directly, without passing through words. It binds people who make it together. Soldiers march to it, mourners weep to it, and the very old remember songs after names are gone.",
+"Stories are how we make sense of time. A character wants something, meets trouble, and is changed. We tell stories to teach, to warn, to remember, and to belong. The oldest ones we have, of Gilgamesh, of Odysseus, of Rama, still grip us, because people have not changed. We also live inside stories about ourselves and our nations. Choose those with care, since they steer what you do. And when someone tells you a perfect story, with pure heroes and pure villains, be on your guard."
+]},
+{t:"The great questions", p:[
+"Philosophy begins when someone asks a simple question and refuses a lazy answer. What is real? How do I know? What should I do? Socrates held that the unexamined life is not worth living, and that wisdom begins in knowing how little you know.",
+"Some questions have stayed open for thousands of years. Is the will free, if every event has a cause? How does a brain give rise to an inner life? Is right and wrong discovered or invented? Why is there something and not nothing? Honest thinkers still disagree. You may hold a view. Hold it with open hands.",
+"On how to live, three old answers keep returning. One says to seek the best results for everyone affected. One says to follow duties that you would want all people to follow, and never to treat a person merely as a tool. One says to become a certain kind of person, brave, fair, moderate, and wise, and good acts will follow. In hard cases, try all three. As for meaning, it seems to be something made, through love, work, and courage in suffering."
+]},
+{t:"Faith and the sacred", p:[
+"Most people who have ever lived have believed in something greater than themselves. The great traditions differ deeply in what they teach about God, the soul, and what follows death. Those differences matter to believers and should not be smoothed away.",
+"Yet their practical counsel often meets. Be humble, for you are not the centre. Give thanks. Care for the poor, the stranger, and the orphan. Master your appetites. Set aside regular time for stillness, prayer, or rest. Forgive. Remember that you will die. Hold certain things sacred, beyond price.",
+"Religions have built hospitals and schools, freed slaves, and comforted the dying. They have also blessed wars and silenced questions. The same is true of every large human movement. Whether you believe or not, learn what the traditions teach. They hold thousands of years of experience about grief, temptation, community, and awe. And whatever you hold sacred, let it make you gentler. A faith that makes its holder cruel has gone wrong somewhere."
+]},
+{t:"Habits and change", p:[
+"You do not rise to your goals. You fall to your habits. A large share of what you do each day is done without deciding. So the surest way to change your life is to change what you do automatically.",
+"Make the good thing easy and the bad thing hard. Put the book on the pillow and the phone in another room. Start so small that you cannot fail, with one push-up or one page. Tie the new habit to an old one. Never miss twice. One slip is an accident. Two is the start of a new habit.",
+"Willpower is weak and runs out by evening. Surroundings are strong. Choose your room, your routine, and your company, and they will do the choosing for you. Ask who you want to be, then cast a vote for that person with each small act. Change feels slow, then sudden. The work you do in the quiet months is not wasted. It is stored."
+]},
+{t:"Courage and fear", p:[
+"Courage is acting rightly while afraid. Someone who feels no fear is merely reckless. Fear is a useful alarm, but it rings for the wrong things. It rings for speeches and strangers and ignores the slow dangers that kill.",
+"Most of what you dread will never happen, and much of what does happen will be bearable. Name the worst case plainly. Ask how you would cope. Then take the first small step. Fear shrinks when approached and grows when avoided. Each time you retreat, the world gets a little smaller.",
+"There is physical courage, and there is the rarer moral kind. It is the courage to say no, to stand alone, to admit a mistake, to ask a question that sounds stupid, to speak for someone who is not in the room. Most harm in the world needs only the silence of decent people. You will not always be brave. Aim to be a little braver than is comfortable, a little more often."
+]},
+{t:"Speaking and conflict", p:[
+"Most quarrels are not about the thing being argued. Beneath them lies a need to be respected, heard, or safe. Find the need and the argument often dissolves.",
+"In a conflict, describe what happened without blame. Say how it affected you. Ask for something specific. Attack the problem and spare the person. Never argue to win against someone you love, because if you win, they lose, and you live with the loser. Seek first to understand. People rarely change their minds when they feel attacked. They change them when they feel safe.",
+"Speak less than you know. Ask yourself whether your words are true, kind, and needed. Do not send the message written in anger. Sleep on it. Say thank you and sorry often, and mean both. Learn to say no kindly and without a long excuse. A clear no is a gift compared with a resentful yes. And learn to sit with someone in pain without fixing anything. Often your presence is all that is being asked."
+]},
+{t:"Learning how to learn", p:[
+"Reading a page again feels like learning and is mostly an illusion. What works is pulling knowledge out of your head. Close the book and try to recall it. Test yourself before you feel ready. The struggle to remember is what builds memory.",
+"Spread practice out. An hour a day for a week beats seven hours in one night. Forget a little and relearn, and the memory comes back stronger. Mix different kinds of problems. Sleep on it, because the brain files what it learned during the night.",
+"Connect each new fact to something you already know. Ask why it is true. Teach it to someone else, and you will find the holes in your grasp. Seek out your errors, since they show you exactly where to work. Expect confusion. It is the feeling of a mind reorganising. Anyone can learn almost anything, given time, good method, and patience with being bad at first. Stay curious. Curiosity is the engine, and it does not have to age."
+]},
+{t:"Solitude and stillness", p:[
+"Pascal wrote that much of our trouble comes from being unable to sit quietly in a room alone. He wrote it more than three hundred years ago, long before the telephone.",
+"Solitude differs from loneliness. Loneliness is wanting company and lacking it. Solitude is time with your own mind, freely chosen. In it you find out what you think, apart from what you have been told. Boredom is its doorway. Walk through and ideas come.",
+"Every tradition of wisdom has a practice of stillness, whether it is called prayer, meditation, or a day of rest. The method is simple. Sit. Attend to your breath. When the mind wanders, bring it back gently. That returning is the whole exercise. Ten minutes a day changes how you meet the other hours. Leave some time unfilled each day and one day lighter each week. A life with no pauses is like speech with no spaces between the words."
+]},
+{t:"Luck, risk and uncertainty", p:[
+"Much of what happens to you is luck. Where you were born, who raised you, and which diseases you escaped were not your doing. Knowing this should make you humble in success and gentle with those who were dealt worse cards.",
+"Judge a decision by what you knew when you made it. A wise choice can end badly, and a foolish one can pay off. Do not learn the wrong lesson from one result. Think in odds. Ask what happens if you are wrong, as well as what is likely.",
+"Never risk what you cannot afford to lose for something you do not need. Survive first, because you must stay in the game to win it. Rare disasters are more common than they feel, so keep reserves and never depend on one single thing. Still, take many small risks whose gains could be large and whose losses are limited. Send the letter. Ask the question. Start the project. Luck favours those who give it many chances to find them."
+]},
+{t:"Leading and following", p:[
+"Sooner or later you will lead something, if only a family, a team, or a classroom. The job is to make others succeed. Say clearly where the group is going and why. Then remove what stands in their way.",
+"Take the blame and share the credit. Praise specifically. Correct privately and soon. Listen most to the quietest person and to the one who disagrees. Bad news must be able to reach you quickly, so thank the people who bring it. Leaders who punish the messenger are soon surrounded by flattering silence.",
+"People do what you do, whatever you say. Keep the rules you set. Trust first, and most will earn it. Decide, when deciding is your job, and explain your reasons. Know when to follow as well. Good followers think for themselves, back a sound decision fully, and refuse an unjust one openly. Hold power lightly and prepare your own replacement. The best test of a leader is what the group can do after the leader has gone."
+]},
+{t:"Growing old", p:[
+"If you are fortunate, you will grow old. The body slows and aches. Friends die. The world stops asking your opinion. No one is ready for it, and it is still better than the alternative.",
+"Age takes speed and gives perspective. Older people are, on average, calmer and more content than the young, because they have stopped waiting for life to start and have learned what can be ignored. Keep moving, keep learning, and keep friends of every age. Being useful keeps a person alive. Have someone or something that needs you.",
+"Each stage of life has its own task. The young must dare. Those in the middle must build and carry. The old must bless, advise, and let go. Tell your stories, because otherwise they die with you. Mend what can be mended while there is time. And accept help with grace. You carried others once. Letting them carry you is a gift to them."
+]},
+{t:"The short version", p:[
+"Be kind. Tell the truth. Keep your word.",
+"Doubt yourself a little, and check.",
+"Mind what you can control. Release the rest.",
+"Guard your attention. It is your life.",
+"Sleep. Walk. Eat plainly.",
+"Spend less than you earn. Know your enough.",
+"Do the work. Finish it. Begin again.",
+"Love people while they are here, and tell them.",
+"Give more than you take.",
+"Remember you will die. Then go and live.",
+"That is the scroll. Reading it took minutes. Living it takes the rest of your life, and that is the good part."
+]}
+],
+de:[
+{t:"Bevor du beginnst", p:[
+"Keine Schriftrolle kann alles fassen. Was folgt, ist eine Karte in kleinem Maßstab. Sie sammelt, was Menschen in vielen Zeiten und an vielen Orten als wahr erkannt haben, nachdem sie teuer dafür bezahlt hatten. Lies schnell, um die Gestalt zu sehen. Lies langsam, um sie zu behalten. Weisheit ist Wissen, das durch ein Leben gegangen ist. Die zweite Hälfte der Arbeit liegt also bei dir."
+]},
+{t:"Wo du bist", p:[
+"Das Universum ist etwa vierzehn Milliarden Jahre alt. Die Erde ist viereinhalb Milliarden Jahre alt. Leben gibt es hier fast die ganze Zeit. Unsere Art gibt es seit etwa dreihunderttausend Jahren, die Schrift seit fünftausend. Alles, was du Geschichte nennst, passt in den letzten Wimpernschlag.",
+"Der Wasserstoff in deinem Körper stammt aus den ersten Minuten des Universums. Die meisten schwereren Atome wurden in Sternen geschmiedet, die starben, bevor die Sonne geboren wurde. Du bestehst aus sehr altem Material, für kurze Zeit zu etwas geordnet, das darüber staunen kann.",
+"Der Himmel dreht sich nicht um dich, und das ist eine gute Nachricht. Dein schlimmster Tag ist klein. Deine Verlegenheit ist klein. Die Chance, überhaupt wach zu sein, auf einem warmen Felsen mit Wasser und anderen Menschen, ist gewaltig. Halte beides zusammen. Die Kleinheit schenkt dir Ruhe. Die Seltenheit schenkt dir Dankbarkeit."
+]},
+{t:"Was du bist", p:[
+"Du bist ein Tier. Du teilst Vorfahren mit allem, was lebt, von der Eiche bis zum Oktopus. Dein Körper wurde von einer langen Reihe Überlebender geformt und trägt ihre Gewohnheiten. Er verlangt nach Zucker, fürchtet Schlangen, beobachtet Gesichter und will zu einer Gruppe gehören. Diese Triebe wurden für eine Welt gestimmt, die es kaum noch gibt.",
+"Dein Gehirn hat etwa sechsundachtzig Milliarden Nervenzellen. Es zeigt dir nicht die Welt. Es baut eine brauchbare Vermutung über die Welt und ändert sie, wenn es überrascht wird. Das Gedächtnis arbeitet genauso. Jedes Mal, wenn du dich erinnerst, baust du die Erinnerung neu, und sie verändert sich ein wenig.",
+"Sei also bescheiden mit dem, was du sicher zu wissen glaubst, und freundlich zu dem Geschöpf, in dem du wohnst. Es gibt sein Bestes mit alter Ausrüstung. Einen Instinkt kannst du nicht löschen, aber du kannst ihn bemerken, benennen und wählen, was als Nächstes geschieht. In dieser kleinen Lücke zwischen Impuls und Handlung entsteht ein menschliches Leben."
+]},
+{t:"Wie man erkennt", p:[
+"Die längste Zeit entschieden Menschen über die Wahrheit, indem sie fragten, wer etwas gesagt hat. Die große Wende kam, als wir zu fragen begannen, wie man es prüfen kann. Stelle eine Vermutung auf. Überlege, was folgen müsste, wenn sie stimmt. Sieh nach. Widerspricht die Welt, dann ist die Vermutung falsch, wie schön sie auch ist und von wem sie auch stammt.",
+"Die erste Regel lautet, dass du dich nicht selbst täuschen darfst, und dich selbst täuschst du am leichtesten. Der Geist sucht nach Belegen, die ihm recht geben, und sieht vom Rest weg. Suche also die Tatsache, die dich widerlegen würde. Frage, was die andere Seite weiß und du nicht. Trage ihre Sache so gut vor, dass sie dir danken würde.",
+"Glaube in Graden. Fast nichts ist sicher und fast nichts ist hoffnungslos. Starke Behauptungen brauchen starke Belege. Eine einzelne Geschichte beweist wenig, und eine Zahl ohne Vergleich beweist nichts. Was gemeinsam auftritt, verursacht einander nicht immer.",
+"Sage ohne Scham: Ich weiß es nicht. Durch diese Tür ist jede Entdeckung gegangen. Und ändere deine Meinung, wenn sich die Tatsachen ändern. Das ist keine Schwäche. Dafür hat man einen Verstand."
+]},
+{t:"Wie man denkt", p:[
+"Die Karte ist nicht das Land. Jede Theorie, jeder Plan und jede Meinung ist eine Zeichnung der Wirklichkeit, bei der etwas fehlt. Benutze Karten und prüfe sie immer wieder am Gelände.",
+"Zerlege schwere Probleme in kleine. Frage, was du wirklich weißt und was du nur gehört hast. Dann denke rückwärts. Frage, was das Scheitern garantieren würde, und meide es. Dummheit zu vermeiden ist oft leichter, als Brillanz zu erreichen.",
+"Achte auf Anreize. Menschen tun meist das, wofür sie belohnt werden, und glauben schließlich, was sich für sie auszahlt. Das gilt auch für dich.",
+"Achte das Kleine, das sich wiederholt. Geld, Können, Vertrauen und Schaden wachsen mit Zinseszins. Wenig, täglich getan, schlägt viel, selten getan. Die meisten großen Ergebnisse sind die geduldige Summe gewöhnlicher Tage.",
+"Denke an die Folgen der Folgen. Frage: Und was dann? Die erste Wirkung einer Handlung ist selten die letzte. Lass einen Spielraum, denn die Welt ist rauer als dein Plan. Bevorzuge Entscheidungen, die du zurücknehmen kannst. Die anderen triff langsam.",
+"Schreibe, um herauszufinden, was du denkst. Erkläre eine Idee einem Kind, um herauszufinden, ob du sie verstehst. Einfach und klar ist schwerer als kompliziert und mehr wert."
+]},
+{t:"Das Wetter des Geistes", p:[
+"Manches liegt bei dir, manches nicht. Deine Urteile, deine Mühe und deine Taten gehören dir. Die Meinungen anderer, die Vergangenheit, das Wetter und das Ergebnis gehören dir nicht. Die Stoiker haben auf diesem einen Satz eine ganze Philosophie gebaut. Setze deine Kraft dort ein, wo du etwas bewirken kannst, und begegne dem Rest mit Gelassenheit.",
+"Der Buddha sah dasselbe von einer anderen Seite. Schmerz gehört zum Leben. Viel Leid kommt obendrauf, weil wir festhalten, was sich ändern muss, und bekämpfen, was schon ist. Lockere den Griff, und die Last wird leichter.",
+"Du bist nicht deine Gedanken. Gedanken ziehen auf wie Wetter. Du kannst einen kommen und gehen sehen, ohne ihm zu gehorchen. Gefühle sind echt, aber schlechte Zeugen und noch schlechtere Herren. Benenne das Gefühl, und es verliert etwas von seiner Macht. Warte, bevor du im Zorn antwortest. Fast nichts braucht deine Antwort noch heute Abend.",
+"Deine Aufmerksamkeit ist dein Leben. Worauf du Stunde um Stunde achtest, das wird dein Leben gewesen sein. Viele kluge Leute arbeiten heute daran, sie dir zu nehmen. Hüte sie wie dein Zuhause.",
+"Der Vergleich stiehlt die Freude. Es gibt immer jemanden, der reicher, schneller und beliebter ist. Miss dich an dem, der du gestern warst. Und übe, zu wollen, was du schon hast. Dankbarkeit ist keine Stimmung. Sie ist eine Fähigkeit und wächst mit dem Gebrauch."
+]},
+{t:"Wie man andere behandelt", p:[
+"Eine Regel taucht fast überall auf, wo Menschen etwas aufgeschrieben haben. Konfuzius lehrte sie, ebenso Hillel, Jesus, der Buddha und der Prophet Mohammed, jeder mit eigenen Worten. Behandle andere so, wie du selbst behandelt werden möchtest. Tu ihnen nicht an, was du selbst hassen würdest. Wenn du dir nur eine Regel merkst, dann diese.",
+"Jeder, dem du begegnest, trägt etwas Schweres, das du nicht siehst. Geh davon aus, und du wirst selten falsch liegen. Sei zuerst freundlich. Es kostet wenig, und daran erinnern sich Menschen, wenn alles andere vergessen ist.",
+"Höre zu, um zu verstehen, nicht um zu antworten. Die meisten Menschen werden nie wirklich gehört, und sie zu hören ist ein Geschenk. Stelle Fragen. Lass die Stille einen Teil der Arbeit tun.",
+"Sag die Wahrheit, und sag sie mit Rücksicht. Halte dein Wort, vor allem im Kleinen. Vertrauen entsteht in Tropfen und geht in Eimern verloren. Lobe öffentlich. Kritisiere unter vier Augen. Gib Anerkennung großzügig weiter, denn sie kommt zurück.",
+"Wenn du im Unrecht bist, sag es schnell und klar, ohne das Wort aber. Wenn andere dir Unrecht tun, vergib, wenn du kannst. Vergebung heißt nicht, dass das Unrecht in Ordnung war. Sie legt ein Gewicht ab, das du sonst tragen würdest. Beurteile dich nach deinen Taten, so wie du andere beurteilst, und andere nach ihren Absichten, so wie du dich selbst beurteilst."
+]},
+{t:"Liebe und Zugehörigkeit", p:[
+"Die längste Studie über das Erwachsenenleben hat Menschen mehr als achtzig Jahre lang begleitet. Ihr klarstes Ergebnis: Gute Beziehungen halten uns glücklicher und gesünder als Geld oder Ruhm. Einsamkeit schadet dem Körper. Warme Bindungen schützen ihn. Kein Befund der Studie ist beständiger.",
+"Liebe ist weniger ein Gefühl als eine Übung. Sie ist Aufmerksamkeit, immer wieder geschenkt. Sie heißt, sich jemandem zuzuwenden, wenn er nach dir greift, in den kleinen Momenten, die unwichtig scheinen. Diese Momente sind die Beziehung.",
+"Wähle sorgfältig, mit wem du deine Tage verbringst, denn du wirst ihnen ähnlich. Halte dir ein paar Freunde, die dir die Wahrheit sagen. Ruf sie an. Sei da bei der Beerdigung, im Krankenhaus und beim Umzug. An Anwesenheit erinnert man sich noch lange, wenn der Rat vergessen ist.",
+"Kinder lernen von dem, was du tust, kaum von dem, was du sagst. Eltern altern schneller, als du denkst. Sag das Liebevolle jetzt, solange der Mensch es hören kann. Niemand wünscht sich am Ende, er hätte es zurückgehalten."
+]},
+{t:"Arbeit und Handwerk", p:[
+"Können entsteht aus Übung an der Grenze deiner Fähigkeit, mit ehrlicher Rückmeldung, über Jahre. Talent ist vor allem ein Vorsprung am Start. Erledige das Schwere zuerst, solange der Tag jung ist. Schütze ein paar Stunden tiefer, ungestörter Konzentration, denn dort geschieht die eigentliche Arbeit.",
+"Fang an, bevor du dich bereit fühlst. Handeln bringt eine Klarheit, die Denken nicht bringt. Einen schlechten ersten Entwurf kann man verbessern, ein leeres Blatt nicht. Bring Dinge zu Ende. Ein kleines fertiges Werk lehrt mehr als ein großes abgebrochenes.",
+"Verliebe dich in den Weg, und die Ergebnisse folgen dir. Du hast ein Recht auf die Arbeit, sagt die Gita, und keinen Anspruch auf ihre Früchte. Tu sie gut um ihrer selbst willen und lass das Ergebnis fallen, wohin es fällt.",
+"Scheitere früh, billig und oft, und studiere jedes Scheitern ohne Scham. Der Meister ist öfter gescheitert, als der Anfänger es versucht hat. Lerne von denen vor dir, lehre die hinter dir, und bleibe in mindestens einer Sache Anfänger.",
+"Arbeit, die anderen dient, hat Bestand. Frage, was gebraucht wird, was du gut kannst und was du genug magst, um auch seine langweiligen Seiten auszuhalten. Wo sich diese drei treffen, dort bleib. Und ruhe. Ein Feld, das nie brach liegt, gibt kein Korn mehr."
+]},
+{t:"Geld und Genug", p:[
+"Gib weniger aus, als du verdienst, und tu es lange. In diesem einen Satz steckt das meiste, was man über Geld weiß. Meide Schulden für Dinge, die an Wert verlieren. Halte eine Reserve, denn Ärger meldet sich nicht an.",
+"Geld ist gespeicherte Freiheit. Am besten kauft man damit Zeit, Ruhe und die Kraft, Nein zu sagen. Jenseits von Sicherheit und Komfort bringt mehr davon wenig Freude. Zeit mit Menschen, Gesundheit und sinnvolle Arbeit bringen weiter welche.",
+"Das Wort, das man lernen muss, heißt genug. Wer weiß, was genug ist, ist mit bescheidenem Einkommen reich. Wer es nicht weiß, ist mit jedem Einkommen arm. Lege dein Genug bewusst fest, sonst legt es die Welt für dich fest, und zwar knapp außer Reichweite.",
+"Sei großzügig. Gib auf jeder Einkommensstufe etwas ab. Das erinnert dich daran, wer der Herr ist und wer das Werkzeug."
+]},
+{t:"Der Körper", p:[
+"Du bist ein Körper, und der Geist reitet auf ihm. Schlaf ist keine verlorene Zeit. Im Schlaf setzt sich das Gedächtnis, und der Körper repariert sich. Hüte sieben oder acht Stunden wie deinen Lohn. Kaum ein Problem sieht nach einer vollen Nacht noch gleich aus.",
+"Bewege dich jeden Tag. Geh zu Fuß. Hebe ab und zu etwas Schweres. Der Körper ist für Bewegung gebaut und verfällt ohne sie. Viele der besten Ideen der Geschichte kamen beim Gehen.",
+"Iss echtes Essen, vor allem Pflanzen, und nicht zu viel. Trink Wasser. Sei sparsam mit allem, wonach du immer wieder greifen musst. Geh hinaus, unter Bäume und Himmel, und lass die Augen in der Ferne ruhen.",
+"Wenn die Angst steigt, atme langsam aus, länger als du einatmest. Der Körper wird ruhig, und der Geist folgt ihm. Kümmere dich früh um deine Zähne, deinen Rücken und deine Freundschaften. Alle drei sind viel billiger zu erhalten als zu reparieren."
+]},
+{t:"Zusammenleben", p:[
+"Kein Mensch hat je allein überlebt. Unsere Stärke ist die Zusammenarbeit unter Fremden, getragen von gemeinsamen Geschichten, fairen Regeln und Vertrauen. Sie aufzubauen hat Jahrtausende gedauert, und in wenigen Jahren kann man sie zerstören. Pflege sie.",
+"Macht zeigt den Charakter und verdirbt ihn leicht. Teile also die Macht, begrenze sie und lass sie denen Rechenschaft geben, über die sie herrscht. Beurteile eine Gesellschaft danach, wie sie ihre Schwächsten behandelt. Schütze die Freiheit zu reden und zu widersprechen, vor allem für Ansichten, die du nicht magst, denn so werden Irrtümer berichtigt.",
+"Geschichte wiederholt sich nicht genau, aber sie reimt sich. Massen können den Verstand verlieren. Bequeme Feinde sind meist falsche Feinde. Jedes Volk lässt sich zur Grausamkeit führen, wenn es Angst hat und man ihm sagt, andere seien weniger als Menschen. Denk daran, wenn du Angst hast.",
+"Der meiste Fortschritt kam von gewöhnlichen Menschen, die ein Problem lösten und die Lösung weitergaben. Du hast sauberes Wasser, Medizin und Recht von Fremden geerbt, die deinen Namen nie kannten. Pflanze Bäume, in deren Schatten du nicht sitzen wirst. Verlasse den Lagerplatz sauberer, als du ihn vorgefunden hast."
+]},
+{t:"Zeit und Enden", p:[
+"Du wirst sterben, und alle, die du liebst, auch. Die Weisen jeder Tradition raten, oft daran zu denken. Sie meinen es als Lampe. Sie zeigt, was zählt, und verbrennt, was nicht zählt.",
+"Das Leben ist lang genug, wenn du es nicht vergeudest. Den meisten von uns fehlt keine Zeit. Wir verschenken sie an Dinge, die wir nicht wählen würden, wenn wir aufpassten. Ein durchschnittliches Leben hat etwa viertausend Wochen. Gib sie mit Absicht aus.",
+"Wer dem Ende nahe ist, nennt immer dieselben wenigen Dinge, die er bereut. Er wünscht, er hätte treuer zu sich selbst gelebt, etwas weniger gearbeitet, gesagt, was er fühlte, seine Freunde behalten und sich mehr Glück erlaubt. Nach dieser Liste kannst du heute handeln.",
+"Alles vergeht. An guten Tagen ist das ein Kummer, an schlechten eine Gnade. Auch das geht vorüber gilt für beide. Warte also nicht darauf, dass das Leben beginnt. Es kommt nicht nach der Prüfung, der Hochzeit, der Beförderung oder dem Umzug. Es ist dies hier, jetzt, der gewöhnliche Tag."
+]},
+{t:"Zahlen und Beweise", p:[
+"Mathematik ist die Lehre von den Mustern, die wahr sein müssen. Sie beginnt mit Zählen und Messen und endet bei Gebilden, die sich niemand vorstellen kann. Ihre besondere Kraft ist der Beweis. Ein bewiesener Satz bleibt bewiesen. Was Euklid vor mehr als zweitausend Jahren über Dreiecke gezeigt hat, gilt noch heute. Und es wird für immer gelten.",
+"Einige wenige Ideen tragen das meiste Gewicht. Die Null und das Stellenwertsystem machten das Rechnen leicht. Mit der Algebra kannst du über eine Zahl nachdenken, bevor du sie kennst. Die Geometrie verbindet Form und Zahl. Die Analysis beschreibt Veränderung. Mit ihr sagen wir die Bahnen der Planeten und den Fluss der Wärme voraus. Die Wahrscheinlichkeit misst Unsicherheit, und die Statistik holt das Signal aus dem Rauschen.",
+"Niemand weiß genau, warum das Universum der Mathematik so gut gehorcht. Aber es tut es. Lerne genug, um eine Grafik zu lesen, ein Risiko einzuschätzen und die Größe großer Zahlen zu fühlen. Eine Million Sekunden sind zwölf Tage. Eine Milliarde Sekunden sind zweiunddreißig Jahre. Viele öffentliche Irrtümer entstehen, weil man diesen Unterschied nicht fühlt."
+]},
+{t:"Materie und Energie", p:[
+"Alles, was du anfassen kannst, besteht aus Atomen. Atome sind größtenteils leerer Raum, zusammengehalten von elektrischer Kraft. Energie ist das, was Dinge geschehen lässt. Es gibt sie in vielen Formen, als Bewegung, Wärme und Licht, und als Energie, die in Nahrung und Brennstoff steckt. Sie kann ihre Form wechseln. Sie wird nie erschaffen und nie vernichtet.",
+"Wärme fließt von selbst vom Warmen zum Kalten, nie umgekehrt. Sich selbst überlassen, zerfällt Ordnung in Unordnung. Physiker nennen das Maß dieser Unordnung Entropie. Ihr stetiges Wachsen gibt der Zeit ihre Richtung. Eine Tasse zerbricht und setzt sich nicht wieder zusammen. Um irgendeine Ordnung aufzubauen oder zu erhalten, auch einen lebenden Körper, musst du Energie aufwenden.",
+"Vier Kräfte lenken alles. Die Schwerkraft hält Planeten und Galaxien zusammen. Der Elektromagnetismus hält Atome und Moleküle zusammen. Er schenkt uns Licht, Chemie und jede Berührung. Zwei Kernkräfte wirken im Inneren des Atomkerns, und sie lassen die Sonne leuchten. Fast alle Energie, die du je genutzt hast, begann als Sonnenlicht."
+]},
+{t:"Raum, Zeit und Licht", p:[
+"Nichts ist schneller als das Licht. Es legt etwa dreihunderttausend Kilometer in jeder Sekunde zurück. Das Licht der Sonne braucht acht Minuten bis zu dir. Das Licht des nächsten anderen Sterns braucht mehr als vier Jahre. Wenn du in den Nachthimmel schaust, blickst du in die Vergangenheit.",
+"Einstein zeigte, dass Raum und Zeit ein einziges Gewebe sind und dass Masse es krümmt. Diese Krümmung ist die Schwerkraft. Uhren gehen langsamer, wenn sie sich schnell bewegen oder tief in einem Schwerefeld sitzen. Die Satelliten, die dein Handy leiten, müssen das jeden Tag ausgleichen. Sonst würde deine Position um Kilometer abdriften.",
+"Im Allerkleinsten wird die Welt seltsam. Energie kommt in Päckchen. Ein Teilchen verhält sich wie eine Welle, bis man es misst. Wir können nur die Wahrscheinlichkeit dessen vorhersagen, was es tun wird. Niemand findet das natürlich. Doch die Quantentheorie gehört zu den am genauesten geprüften Ideen der Wissenschaft, und jeder Computerchip hängt von ihr ab.",
+"Das Universum dehnt sich aus. Galaxien treiben auseinander, weil sich der Raum selbst streckt. Lass den Film rückwärts laufen, und einst war alles heiß, dicht und eng beieinander. Das meiste von dem, was das Universum enthält, ist uns noch unbekannt. Gewöhnliche Materie, der Stoff von Sternen und Menschen, macht etwa ein Zwanzigstel des Ganzen aus."
+]},
+{t:"Atome und Bindungen", p:[
+"In der Natur kommen etwa neunzig Arten von Atomen vor. Man nennt sie Elemente, und das Periodensystem ordnet sie nach ihrem Verhalten. Ein Atom hat einen winzigen, schweren Kern und eine Wolke aus Elektronen darum. Die Chemie erzählt, was die äußeren Elektronen tun.",
+"Atome verbinden sich, indem sie Elektronen teilen oder tauschen. Verbundene Atome bilden Moleküle. Zwei Wasserstoffatome und ein Sauerstoffatom ergeben Wasser. Ändere die Anordnung, und du änderst den Stoff. Diamant und Bleistiftmine sind beide reiner Kohlenstoff, nur verschieden gestapelt.",
+"Eine chemische Reaktion ordnet Atome neu und verliert keines. Brennen, Rosten, Kochen und Atmen sind alles Reaktionen. Kohlenstoff ist der große Baumeister. Er verknüpft sich zu langen Ketten und Ringen, und auf ihm ist das Leben gebaut. Fast alles, was hergestellt wird, von Stahl und Glas bis zu Medizin und Dünger, ist angewandte Chemie. Etwa die Hälfte des Stickstoffs in deinem Körper wurde in einer Fabrik gebunden, durch ein Verfahren, das Milliarden ernährt."
+]},
+{t:"Die lebende Zelle", p:[
+"Alles Leben besteht aus Zellen. Manche Geschöpfe sind eine einzige Zelle. Du bist Dutzende Billionen davon, die zusammenarbeiten. Jede Zelle ist eine ummauerte Stadt mit Kraftwerken, Fabriken und einer Bibliothek.",
+"Die Bibliothek ist die DNA, ein langes Molekül, geschrieben in einem Alphabet aus vier Buchstaben. Ein Abschnitt, der eine Anweisung enthält, ist ein Gen. Zellen lesen Gene, um Proteine zu bauen, und Proteine leisten fast die ganze Arbeit des Körpers. Fast jede Zelle trägt den vollständigen Text, etwa drei Milliarden Buchstaben lang. Bakterien, Bäume und Wale nutzen alle denselben Code. Das ist ein starker Hinweis darauf, dass alles Leben eine Familie ist.",
+"Das Leben läuft mit Energie von der Sonne. Pflanzen fangen Licht ein und bauen damit aus Luft und Wasser Zucker. Dabei geben sie Sauerstoff ab. Tiere essen den Zucker und atmen den Sauerstoff, um diese Energie wieder freizusetzen. Du läufst mit gespeichertem Sonnenlicht. Und du bist nicht allein in deinem Körper. Billionen Mikroben leben in dir und auf dir, und die meisten von ihnen helfen."
+]},
+{t:"Evolution", p:[
+"Lebewesen stellen Kopien von sich her, und die Kopien sind nie ganz perfekt. Manche Unterschiede helfen einem Geschöpf, in seiner Umgebung zu überleben und sich fortzupflanzen. Diese Unterschiede werden häufiger weitergegeben. Wiederhole das über Millionen Generationen, und es entstehen Augen, Flügel und Gehirne. Das ist Evolution durch natürliche Auslese, entdeckt von Darwin und Wallace.",
+"Sie hat keinen Plan und kein Ziel. Sie kann nicht vorausschauen. Sie behält nur, was gerade eben funktioniert hat. Darum stecken Körper voller Kompromisse, wie eine Wirbelsäule, die schmerzt, und eine Kehle, an der man ersticken kann. Fitness heißt, zum jetzigen Ort zu passen. Es gibt also keine Leiter des Fortschritts mit dem Menschen an der Spitze.",
+"Die Belege stammen aus Fossilien, aus dem Bau lebender Arten und vor allem aus der DNA. Sie hält fest, wer mit wem verwandt ist. Wir teilen die meisten unserer Gene mit Schimpansen und eine ganze Menge mit Hefe. Die Evolution läuft weiter. Bakterien werden innerhalb weniger Jahre gegen unsere Medikamente resistent. Willst du irgendetwas in der Biologie verstehen, dann frag, wie es einem Vorfahren half, Nachkommen zu hinterlassen."
+]},
+{t:"Die Erde", p:[
+"Der Boden unter dir bewegt sich. Die Erdkruste ist in große Platten zerbrochen. Sie driften einige Zentimeter im Jahr, etwa so schnell, wie Fingernägel wachsen. Wo sie aufeinandertreffen, türmen sie Gebirge auf, öffnen Ozeane und lösen Erdbeben und Vulkanausbrüche aus. Die Kontinente waren einst vereint, und sie werden sich wieder vereinen.",
+"Wasser bewegt sich im Kreislauf, vom Meer zur Wolke, zum Regen, zum Fluss und zurück ins Meer. Gestein bewegt sich in einem langsameren Kreislauf. Das Wetter trägt es ab, Hitze und Druck formen es neu. Die Luft besteht vor allem aus Stickstoff. Ein Fünftel ist Sauerstoff, und den haben Lebewesen dorthin gebracht.",
+"Eine dünne Decke aus Gasen hält einen Teil der Sonnenwärme fest. Ohne sie wäre der Planet gefroren. Indem wir Kohle, Öl und Gas verbrennen, haben wir diese Decke dicker gemacht. Deshalb erwärmt sich die Welt schnell. Das Klima hat sich schon früher gewandelt, aber selten so schnell. Und nie hingen dabei acht Milliarden Menschen von stabilen Küsten und Ernten ab. Die Physik dahinter ist seit dem neunzehnten Jahrhundert verstanden."
+]},
+{t:"Das Netz des Lebens", p:[
+"Kein Geschöpf lebt allein. Pflanzen nähren sich von Licht. Tiere nähren sich von Pflanzen oder voneinander. Pilze und Bakterien zersetzen die Toten wieder zu Erde. Energie fließt einmal durch dieses Netz und geht als Wärme verloren. Materie dagegen kreist immer weiter.",
+"Alles hängt mit etwas anderem zusammen. Nimm die Wölfe weg, dann vermehren sich die Hirsche und fressen die jungen Bäume kahl, und die Flüsse ändern ihren Lauf. Kleine Ursachen können große Wirkungen haben, und sie sind schwer vorherzusagen. Verändere lebende Systeme also mit Vorsicht und in kleinen Schritten.",
+"Das Leben wurde fünfmal fast ausgelöscht, durch Eis, durch Vulkane und einmal durch einen Asteroiden. Viele Wissenschaftler glauben, dass wir ein sechstes großes Sterben verursachen, durch gerodetes Land, Überfischung, Verschmutzung und ein wärmeres Klima. Die Natur erholt sich, aber über Millionen Jahre. In jedem Zeitraum, der für uns zählt, ist Aussterben endgültig. Wir brauchen die wilde Natur für saubere Luft, frisches Wasser, fruchtbaren Boden und bestäubte Ernten. Sie zu schützen ist schlichter Eigennutz."
+]},
+{t:"Unsere Geschichte", p:[
+"Die längste Zeit auf der Erde lebten Menschen in kleinen Gruppen. Sie sammelten Pflanzen und jagten. Sie kannten einander vom Gesicht und besaßen, was sie tragen konnten. Unsere Körper und Gefühle wurden von diesem Leben geformt.",
+"Vor etwa zwölftausend Jahren begannen Menschen an mehreren Orten unabhängig voneinander, Ackerbau zu treiben. Der Ackerbau ernährte weit mehr Münder. Er brachte Dörfer, gespeicherten Reichtum, Könige, Priester, Heere und die Schrift. Er brachte auch härtere Arbeit, Seuchen und Ungleichheit. An großen Flüssen entstanden Städte. Reiche stiegen auf und fielen, in China, Indien, Persien, am Mittelmeer, in Afrika und in Amerika.",
+"Ideen reisten auf den Handelswegen, und Seuchen ebenso. Papier, Buchdruck, Kompass und Schießpulver verbreiteten sich von China aus. Gelehrte, die auf Arabisch schrieben, bewahrten und erweiterten das Wissen Griechenlands, Persiens und Indiens. Sie gaben die Algebra weiter und die Ziffern, die heute die ganze Welt benutzt. Vor etwa fünfhundert Jahren verbanden Schiffe die Kontinente, mit Reichtum für einige und Verderben für viele.",
+"Dann, vor etwa zweihundertfünfzig Jahren, lernten Menschen, die Energie der Kohle zu nutzen. Seitdem ist die Zahl der Menschen von unter einer Milliarde auf acht Milliarden gewachsen. Das durchschnittliche Leben ist mehr als doppelt so lang geworden. Du lebst mitten im schnellsten Wandel, den unsere Art je erlebt hat."
+]},
+{t:"Sprache und Schrift", p:[
+"Jede Menschengruppe hat eine Sprache, und jede Sprache kann alles sagen, was ihre Sprecher brauchen. Ein Kind lernt eine ohne Unterricht, nur durch Zuhören. Heute werden etwa siebentausend Sprachen gesprochen, und alle paar Wochen verstummt eine. Jede birgt eine Art, die Welt zu ordnen, die es sonst nirgends gibt.",
+"Durch Sprache teilen wir, was in einem Kopf ist, mit einem anderen. Wir können über das sprechen, was fehlt, was vergangen ist und was es nie gab. Mit ihr planen wir, versprechen, lehren, tratschen und lügen. Das meiste von dem, was du weißt, hat man dir erzählt.",
+"Die Schrift wurde nur eine Handvoll Male erfunden, zuerst, um Getreide und Schulden zu zählen. Durch sie können die Toten die Lebenden lehren. Mit der Schrift konnte sich mehr Wissen anhäufen, als ein einzelnes Gedächtnis fassen kann. Das Alphabet machte Lesen leicht erlernbar. Der Buchdruck machte Bücher billig. Jeder Schritt weitete den Kreis derer, die etwas wissen durften. Worte formen auch das Denken. Benenne eine Sache gut, und du kannst sie sehen. Lies also viel, und lerne mindestens eine Sprache, die nicht deine eigene ist."
+]},
+{t:"Wie Wirtschaft funktioniert", p:[
+"Niemand kann allein einen Bleistift herstellen. Das Holz, der Graphit, die Farbe und das Metall kommen aus verschiedenen Ländern und aus Tausenden Händen. Menschen werden gemeinsam reich, indem jeder sich auf das spezialisiert, was er gut kann, und den Rest eintauscht. Handel ist kein Wettkampf. Beide Seiten können gewinnen, sonst würden sie nicht zustimmen.",
+"Ein Preis ist eine Nachricht. Er sagt den Herstellern, was gewünscht wird, und den Käufern, was knapp ist, ohne dass jemand das Sagen hat. Märkte erledigen das gut. Andere Dinge erledigen sie schlecht, etwa saubere Luft, öffentliche Sicherheit und das Schicksal von Menschen, die nichts zu verkaufen haben. Dafür braucht es Regeln und gemeinsames Handeln.",
+"Alles kostet etwas, und die wahren Kosten einer Sache sind das, was du aufgibst, um sie zu haben. Geld ist ein gemeinsames Versprechen. Es funktioniert nur, solange die Menschen ihm vertrauen. Dauerhafter Wohlstand entsteht aus besseren Werkzeugen und besserem Wissen. Güter werden aufgebraucht, wenn man sie teilt. Eine Idee nicht. Wer ein Rezept nutzt, nimmt dem Nächsten nichts weg. Darum ist das Wachstum an keine Decke gestoßen. Und darum ist Bildung die beste Investition, die eine Gesellschaft tätigt."
+]},
+{t:"Maschinen und Energie", p:[
+"Jahrtausendelang gab es als Antrieb nur Muskeln, Wind und fallendes Wasser. Dann verwandelte die Dampfmaschine Wärme in Bewegung, und ein Mensch konnte die Arbeit von Hunderten leisten. Danach kamen die Elektrizität, der Verbrennungsmotor und das Stromnetz. Moderner Komfort ist im Grunde billige Energie.",
+"Einige Erfindungen veränderten alles, was danach kam. Das Rad, der Pflug und das Segel. Die Uhr und die Linse. Die Druckerpresse. Sauberes Wasser und Abwasserkanäle, die mehr Leben gerettet haben als jedes Medikament. Der Elektromotor und die Glühbirne. Der Kunstdünger. Der Transistor.",
+"Jedes Werkzeug erweitert eine Kraft des Körpers oder des Geistes, und jedes Werkzeug kann zum Schaden dienen. Dieselbe Chemie nährt Felder und füllt Bomben. Eine Technik ist nie nur ein Ding. Sie ordnet neu, wie Menschen leben, wer die Macht hat und was sie erwarten. Meist erkennen wir diese Folgen erst spät. Die Aufgabe dieses Jahrhunderts ist es, die Energie zu behalten und den Rauch loszuwerden, mit Sonne, Wind, Atomkraft und besseren Speichern."
+]},
+{t:"Information und Computer", p:[
+"Jede Nachricht lässt sich mit nur zwei Zeichen schreiben, einer Eins und einer Null. Text, Klang, Bilder und Geld lassen sich als lange Ketten dieser Bits speichern. Diese eine Idee hat die digitale Welt geschaffen.",
+"Ein Computer ist eine Maschine, die Anweisungen befolgt, sehr schnell und ohne Verständnis. Eine Liste genauer Schritte, die ein Problem löst, heißt Algorithmus. Das Wort ehrt den Gelehrten al-Chwarizmi. Ein halbes Jahrhundert lang hat sich die Leistung der Chips etwa alle zwei Jahre verdoppelt. Das Handy in deiner Tasche ist millionenfach schneller als die Computer, die die ersten Flüge zum Mond lenkten.",
+"Miteinander verbunden bilden Computer das Internet. Dort kann jeder fast ohne Kosten für alle veröffentlichen. Das hat Wissen und Unsinn gleich schnell verbreitet. Wenn Information nichts kostet, wird Aufmerksamkeit knapp. Heute lernen Maschinen Muster aus riesigen Mengen von Beispielen. Sie können schreiben, zeichnen und Gespräche führen. Sie sind mächtig, und sie können sich voller Selbstsicherheit irren. Nutze sie wie einen brillanten Fremden. Prüfe, was wichtig ist. Denk weiter selbst."
+]},
+{t:"Medizin und Erreger", p:[
+"Die längste Zeit der Geschichte starb fast die Hälfte aller Kinder, bevor sie erwachsen wurden. Ärzte richteten oft mehr Schaden an, als sie nützten. Dann, im neunzehnten Jahrhundert, lernten wir, dass viele Krankheiten von Lebewesen verursacht werden, die zu klein sind, um sie zu sehen. Händewaschen, sauberes Wasser und Abwasserkanäle folgten, und die Sterblichkeit sank.",
+"Impfungen lehren den Körper, einen Feind zu erkennen, bevor er kommt. Sie haben die Pocken ausgerottet, die Hunderte Millionen Menschen getötet hatten. Antibiotika töten Bakterien. Sie haben Operationen und Geburten weit sicherer gemacht. Gegen Viren helfen sie nicht, und wer sie zu oft nutzt, züchtet resistente Keime. Die Narkose nahm die Qual aus dem Operationssaal.",
+"Das wertvollste Werkzeug der Medizin ist der faire Test. Gib einer Gruppe die Behandlung und einer ähnlichen Gruppe ein Scheinmittel, und vergleiche. Geschichten von Heilungen täuschen uns. Denn viele Menschen werden von selbst gesund, und schon die Hoffnung lindert Beschwerden. Heute töten in den meisten Ländern vor allem langsame Krankheiten. Sie treffen das Herz, die Lunge und Zellen, die unkontrolliert wachsen. Vieles von diesem Risiko liegt in deiner Hand. Rauche nicht. Beweg dich. Halte deinen Blutdruck niedrig. Lass dich impfen."
+]},
+{t:"Geist und Verhalten", p:[
+"Der Geist hat eine schnelle und eine langsame Art zu denken. Die schnelle Art arbeitet automatisch und mühelos. Sie liest Gesichter und zieht vorschnelle Schlüsse. Die langsame Art denkt Schritt für Schritt und ermüdet leicht. Meistens hat die schnelle Art das Sagen, und die langsame erfindet hinterher die Gründe.",
+"Einen Verlust spüren wir etwa doppelt so stark wie einen gleich großen Gewinn. Wie häufig etwas ist, schätzen wir danach, wie leicht uns Beispiele einfallen. Darum wirken anschauliche Gefahren wahrscheinlicher als langweilige. Wir laufen der Gruppe öfter nach, als wir zugeben. Sobald wir wissen, wie etwas ausging, sind wir sicher, dass wir es hätten kommen sehen.",
+"Menschen werden stärker von Situationen gelenkt, als sie glauben. Gute Menschen tun Böses auf Befehl oder in der Menge. Gewöhnliche Menschen tun Mutiges, wenn einer vorangeht. Kinder brauchen beständige Liebe und die Freiheit, die Welt zu erkunden. Ein Geist kann brechen wie ein Knochen, und er kann heilen. Um Hilfe zu bitten ist ein Zeichen von Vernunft. Was du wiederholst, das wirst du. Das Gehirn verändert sich durch Gebrauch das ganze Leben lang."
+]},
+{t:"Recht und Gerechtigkeit", p:[
+"Wo viele Menschen zusammenleben, brauchen sie Regeln und einen fairen Weg, Streit ohne Blutvergießen beizulegen. Die ältesten geschriebenen Gesetze sind etwa viertausend Jahre alt. Der große Fortschritt war die Idee, dass das Gesetz über dem Herrscher steht. Selbst der König muss ihm gehorchen.",
+"Einige Grundsätze wurden langsam und unter großen Opfern errungen. Gleiche Fälle sollen gleich behandelt werden. Niemand soll Richter in eigener Sache sein. Ein Angeklagter gilt als unschuldig, bis seine Schuld bewiesen ist, und er hat das Recht, gehört zu werden. Die Strafe soll der Tat entsprechen. Es ist besser, dass einige Schuldige freikommen, als dass Unschuldige leiden.",
+"Rechte sind Versprechen, die eine Gesellschaft jedem ihrer Mitglieder gibt, auch den unbeliebten. Sie sind nur so stark wie die Gerichte, die Presse und die Bürger, die sie verteidigen. Recht und Gerechtigkeit sind nicht dasselbe. Sklaverei war einst legal. Ein gerechter Mensch befolgt also gute Gesetze, arbeitet daran, schlechte zu ändern, und kennt den Unterschied. Verzögerte Gerechtigkeit ist verweigerte Gerechtigkeit. Das gilt auch für eine, die sich Arme nicht leisten können."
+]},
+{t:"Kunst und Schönheit", p:[
+"Menschen schufen Kunst, bevor sie Ackerbau trieben. Vor mehr als dreißigtausend Jahren malten sie im Schein von Lampen Tiere tief in Höhlen und schnitzten Figuren aus Elfenbein. Nie hat man eine menschliche Gesellschaft ohne Schmuck, Bild und Gesang gefunden. Wozu Kunst auch dient, wir scheinen nicht ohne sie leben zu können.",
+"Kunst zeigt, was sich nicht geradeheraus sagen lässt. Sie lässt dich für eine Stunde in einem anderen Leben stehen. Sie macht das Vertraute fremd, damit du es neu siehst. Ein großes Gemälde, Gebäude oder Gedicht enthält mehr, als sein Schöpfer wusste. Jedes Mal, wenn du zurückkehrst, schenkt es dir etwas Neues.",
+"Schönheit ist kein Luxus. Menschen in hässlicher Umgebung leiden darunter. Und wer Dinge gut macht, empfindet einen Stolz, den kein Lohn geben kann. Geschmack lässt sich schulen, indem man lange und oft die besten Werke betrachtet. Du brauchst kein Talent, um zu zeichnen, zu singen oder zu bauen. Du musst es nur tun, anfangs schlecht. Mach etwas mit deinen Händen. Das meiste, was du machst, wird verschwinden. Und doch war es wert, gemacht zu werden."
+]},
+{t:"Musik und Geschichten", p:[
+"Musik ist geordneter Klang, der sich durch die Zeit bewegt. Ihre Bausteine sind einfach. Rhythmus ist ein Muster in der Zeit. Melodie ist eine Linie aus Tönen. Harmonie ist der Zusammenklang von Tönen. Töne, deren Schwingungen in einfachen Verhältnissen stehen, klingen für uns süß. Pythagoras soll das bemerkt haben. Jede Kultur singt ihren Babys vor und tanzt auf ihren Hochzeiten.",
+"Musik erreicht die Gefühle direkt, ohne den Umweg über Worte. Sie verbindet Menschen, die sie gemeinsam machen. Soldaten marschieren zu ihr, Trauernde weinen zu ihr, und sehr alte Menschen erinnern sich an Lieder, wenn die Namen längst fort sind.",
+"Mit Geschichten geben wir der Zeit einen Sinn. Eine Figur will etwas, gerät in Schwierigkeiten und wird verwandelt. Wir erzählen Geschichten, um zu lehren, zu warnen, zu erinnern und dazuzugehören. Die ältesten, die wir haben, von Gilgamesch, von Odysseus, von Rama, packen uns noch immer. Denn die Menschen haben sich nicht verändert. Wir leben auch in Geschichten über uns selbst und unsere Nationen. Wähle sie mit Sorgfalt, denn sie lenken, was du tust. Und wenn dir jemand eine perfekte Geschichte erzählt, mit reinen Helden und reinen Schurken, dann sei auf der Hut."
+]},
+{t:"Die großen Fragen", p:[
+"Philosophie beginnt, wenn jemand eine einfache Frage stellt und eine bequeme Antwort ablehnt. Was ist wirklich? Woher weiß ich das? Was soll ich tun? Sokrates meinte, ein ungeprüftes Leben sei nicht lebenswert. Und Weisheit beginne mit dem Wissen, wie wenig man weiß.",
+"Manche Fragen sind seit Jahrtausenden offen. Ist der Wille frei, wenn jedes Ereignis eine Ursache hat? Wie entsteht aus einem Gehirn ein inneres Erleben? Entdecken wir, was richtig und falsch ist, oder erfinden wir es? Warum gibt es etwas und nicht nichts? Ehrliche Denker sind sich noch immer uneins. Du darfst eine Meinung haben. Halte sie mit offenen Händen.",
+"Auf die Frage, wie man leben soll, kehren drei alte Antworten immer wieder. Die erste sagt, suche das beste Ergebnis für alle Betroffenen. Die zweite sagt, folge Pflichten, denen alle Menschen folgen sollten, und behandle einen Menschen nie bloß als Werkzeug. Die dritte sagt, werde ein bestimmter Mensch, mutig, gerecht, maßvoll und weise, dann folgen die guten Taten von selbst. In schweren Fällen probiere alle drei. Und der Sinn scheint etwas zu sein, das man schafft, durch Liebe, Arbeit und Mut im Leiden."
+]},
+{t:"Glaube und das Heilige", p:[
+"Die meisten Menschen, die je gelebt haben, glaubten an etwas, das größer ist als sie selbst. Die großen Traditionen unterscheiden sich tief in dem, was sie über Gott, die Seele und das Leben nach dem Tod lehren. Diese Unterschiede sind den Gläubigen wichtig. Man sollte sie nicht glattbügeln.",
+"Doch ihr praktischer Rat trifft sich oft. Sei demütig, denn du bist nicht die Mitte. Sei dankbar. Sorge für die Armen, die Fremden und die Waisen. Beherrsche deine Begierden. Nimm dir regelmäßig Zeit für Stille, Gebet oder Ruhe. Vergib. Denk daran, dass du sterben wirst. Halte manche Dinge heilig, jenseits jedes Preises.",
+"Religionen haben Krankenhäuser und Schulen gebaut, Sklaven befreit und Sterbende getröstet. Sie haben auch Kriege gesegnet und Fragen erstickt. Das gilt für jede große menschliche Bewegung. Ob du glaubst oder nicht, lerne, was die Traditionen lehren. Sie bergen Jahrtausende an Erfahrung mit Trauer, Versuchung, Gemeinschaft und Ehrfurcht. Und was immer dir heilig ist, lass es dich sanfter machen. Ein Glaube, der seinen Träger grausam macht, ist irgendwo falsch abgebogen."
+]},
+{t:"Gewohnheiten", p:[
+"Du wächst nicht auf die Höhe deiner Ziele. Du sinkst auf die Höhe deiner Gewohnheiten. Einen großen Teil dessen, was du täglich tust, tust du, ohne zu entscheiden. Der sicherste Weg, dein Leben zu ändern, ist also, das zu ändern, was du automatisch tust.",
+"Mach das Gute leicht und das Schlechte schwer. Leg das Buch aufs Kopfkissen und das Handy in ein anderes Zimmer. Fang so klein an, dass du nicht scheitern kannst, mit einem Liegestütz oder einer Seite. Knüpfe die neue Gewohnheit an eine alte. Setz nie zweimal hintereinander aus. Ein Ausrutscher ist ein Zufall. Zwei sind der Anfang einer neuen Gewohnheit.",
+"Willenskraft ist schwach und am Abend aufgebraucht. Die Umgebung ist stark. Wähle dein Zimmer, deinen Tagesablauf und deine Gesellschaft, dann wählen sie für dich. Frag dich, wer du sein willst. Dann gib dieser Person mit jeder kleinen Tat deine Stimme. Wandel fühlt sich erst langsam an und dann plötzlich. Die Arbeit in den stillen Monaten ist nicht verschwendet. Sie ist gespeichert."
+]},
+{t:"Mut und Angst", p:[
+"Mut heißt, richtig zu handeln, obwohl man Angst hat. Wer keine Angst spürt, ist bloß leichtsinnig. Angst ist ein nützlicher Alarm, aber sie schlägt bei den falschen Dingen an. Sie schlägt an bei Reden und Fremden und übersieht die langsamen Gefahren, die töten.",
+"Das meiste, wovor dir graut, wird nie geschehen. Und vieles, was geschieht, wird erträglich sein. Benenne den schlimmsten Fall klar. Frag dich, wie du damit fertigwürdest. Dann geh den ersten kleinen Schritt. Angst schrumpft, wenn man auf sie zugeht, und wächst, wenn man ihr ausweicht. Jedes Mal, wenn du zurückweichst, wird die Welt ein wenig kleiner.",
+"Es gibt körperlichen Mut, und es gibt den selteneren moralischen Mut. Es ist der Mut, nein zu sagen, allein zu stehen, einen Fehler zuzugeben, eine Frage zu stellen, die dumm klingt, und für jemanden zu sprechen, der nicht im Raum ist. Das meiste Unheil der Welt braucht nur das Schweigen anständiger Menschen. Du wirst nicht immer tapfer sein. Versuche, ein wenig tapferer zu sein, als es bequem ist, und das ein wenig öfter."
+]},
+{t:"Reden und Streiten", p:[
+"Die meisten Streitigkeiten drehen sich nicht um die Sache, über die gestritten wird. Darunter liegt das Bedürfnis, respektiert, gehört oder sicher zu sein. Finde das Bedürfnis, und der Streit löst sich oft auf.",
+"Beschreibe in einem Konflikt, was geschehen ist, ohne Schuld zuzuweisen. Sag, wie es auf dich gewirkt hat. Bitte um etwas Bestimmtes. Greif das Problem an und schone den Menschen. Streite nie, um gegen jemanden zu gewinnen, den du liebst. Denn wenn du gewinnst, verliert er, und du lebst mit dem Verlierer. Versuche zuerst zu verstehen. Menschen ändern selten ihre Meinung, wenn sie sich angegriffen fühlen. Sie ändern sie, wenn sie sich sicher fühlen.",
+"Sag weniger, als du weißt. Frag dich, ob deine Worte wahr, freundlich und nötig sind. Schick die Nachricht nicht ab, die du im Zorn geschrieben hast. Schlaf eine Nacht darüber. Bedanke dich oft und entschuldige dich oft, und meine beides ernst. Lerne, freundlich nein zu sagen, ohne lange Ausrede. Ein klares Nein ist ein Geschenk im Vergleich zu einem grollenden Ja. Und lerne, bei jemandem zu sitzen, der leidet, ohne etwas reparieren zu wollen. Oft ist deine Gegenwart alles, worum man dich bittet."
+]},
+{t:"Wie man lernt", p:[
+"Eine Seite noch einmal zu lesen, fühlt sich wie Lernen an. Meist ist es eine Täuschung. Was wirkt, ist, Wissen aus dem eigenen Kopf hervorzuholen. Schließ das Buch und versuche, dich zu erinnern. Prüfe dich, bevor du dich bereit fühlst. Die Mühe des Erinnerns ist es, die das Gedächtnis aufbaut.",
+"Verteile das Üben. Eine Stunde täglich, eine Woche lang, ist besser als sieben Stunden in einer Nacht. Vergiss ein wenig und lerne neu, dann kehrt die Erinnerung stärker zurück. Mische verschiedene Arten von Aufgaben. Schlaf darüber, denn in der Nacht legt das Gehirn ab, was es gelernt hat.",
+"Verknüpfe jede neue Tatsache mit etwas, das du schon weißt. Frag, warum sie wahr ist. Bring sie jemand anderem bei, und du findest die Lücken in deinem Verständnis. Such deine Fehler, denn sie zeigen dir genau, wo du arbeiten musst. Rechne mit Verwirrung. So fühlt es sich an, wenn ein Geist sich neu ordnet. Jeder kann fast alles lernen, mit Zeit, guter Methode und Geduld damit, anfangs schlecht zu sein. Bleib neugierig. Neugier ist der Motor, und sie muss nicht altern."
+]},
+{t:"Alleinsein und Stille", p:[
+"Pascal schrieb, dass viel von unserem Unglück daher kommt, dass wir nicht ruhig allein in einem Zimmer sitzen können. Er schrieb das vor mehr als dreihundert Jahren, lange vor dem Telefon.",
+"Alleinsein ist nicht Einsamkeit. Einsamkeit heißt, Gesellschaft zu wollen und keine zu haben. Alleinsein ist frei gewählte Zeit mit dem eigenen Geist. Darin findest du heraus, was du denkst, abseits dessen, was man dir gesagt hat. Langeweile ist die Tür dazu. Geh hindurch, und Ideen kommen.",
+"Jede Tradition der Weisheit kennt eine Übung der Stille, ob sie nun Gebet, Meditation oder Ruhetag heißt. Die Methode ist einfach. Setz dich. Achte auf deinen Atem. Wenn der Geist abschweift, hol ihn sanft zurück. Dieses Zurückholen ist die ganze Übung. Zehn Minuten am Tag verändern, wie du den übrigen Stunden begegnest. Lass jeden Tag etwas Zeit frei und mach jede Woche einen Tag leichter. Ein Leben ohne Pausen ist wie eine Rede ohne Abstände zwischen den Wörtern."
+]},
+{t:"Glück und Risiko", p:[
+"Vieles, was dir widerfährt, ist Glückssache. Wo du geboren wurdest, wer dich großgezogen hat und welchen Krankheiten du entgangen bist, war nicht dein Verdienst. Dieses Wissen sollte dich im Erfolg demütig machen. Und sanft zu denen, die schlechtere Karten bekommen haben.",
+"Beurteile eine Entscheidung nach dem, was du wusstest, als du sie getroffen hast. Eine kluge Wahl kann schlecht enden, und eine törichte kann sich auszahlen. Zieh aus einem einzelnen Ergebnis nicht die falsche Lehre. Denk in Wahrscheinlichkeiten. Frag nicht nur, was wahrscheinlich ist, sondern auch, was passiert, wenn du dich irrst.",
+"Riskiere nie, was du nicht verlieren darfst, für etwas, das du nicht brauchst. Zuerst musst du überleben, denn nur wer im Spiel bleibt, kann es gewinnen. Seltene Katastrophen sind häufiger, als es sich anfühlt. Halte also Reserven und mach dich nie von einer einzigen Sache abhängig. Geh trotzdem viele kleine Risiken ein, deren Gewinn groß sein kann und deren Verlust begrenzt ist. Schick den Brief ab. Stell die Frage. Fang das Projekt an. Das Glück findet die, die ihm viele Gelegenheiten dazu geben."
+]},
+{t:"Führen und Folgen", p:[
+"Früher oder später wirst du etwas führen, und sei es nur eine Familie, ein Team oder eine Schulklasse. Deine Aufgabe ist es, andere erfolgreich zu machen. Sag klar, wohin die Gruppe geht und warum. Dann räum weg, was ihr im Weg steht.",
+"Nimm die Schuld auf dich und teile das Lob. Lobe genau. Kritisiere unter vier Augen und bald. Hör am meisten auf den Leisesten und auf den, der widerspricht. Schlechte Nachrichten müssen dich schnell erreichen können. Danke also denen, die sie bringen. Wer als Anführer den Boten bestraft, ist bald von schmeichelndem Schweigen umgeben.",
+"Menschen tun, was du tust, egal was du sagst. Halte dich an die Regeln, die du aufstellst. Schenke zuerst Vertrauen, und die meisten werden es sich verdienen. Entscheide, wenn Entscheiden deine Aufgabe ist, und erkläre deine Gründe. Wisse auch, wann du folgen musst. Gute Gefolgsleute denken selbst. Sie tragen eine vernünftige Entscheidung voll mit und lehnen eine ungerechte offen ab. Halte Macht mit leichter Hand und bereite deine eigene Nachfolge vor. Die beste Prüfung für jemanden, der führt, ist, was die Gruppe kann, wenn er gegangen ist."
+]},
+{t:"Alt werden", p:[
+"Wenn du Glück hast, wirst du alt. Der Körper wird langsamer und schmerzt. Freunde sterben. Die Welt fragt nicht mehr nach deiner Meinung. Niemand ist darauf vorbereitet, und doch ist es besser als die Alternative.",
+"Das Alter nimmt Tempo und gibt Weitblick. Ältere Menschen sind im Durchschnitt ruhiger und zufriedener als junge. Denn sie warten nicht mehr darauf, dass das Leben beginnt, und haben gelernt, was man übergehen kann. Bleib in Bewegung, lerne weiter und pflege Freunde jeden Alters. Nützlich zu sein hält einen Menschen am Leben. Sorge dafür, dass jemand oder etwas dich braucht.",
+"Jeder Lebensabschnitt hat seine eigene Aufgabe. Die Jungen müssen wagen. Die in der Mitte müssen bauen und tragen. Die Alten müssen segnen, raten und loslassen. Erzähl deine Geschichten, sonst sterben sie mit dir. Bring in Ordnung, was sich in Ordnung bringen lässt, solange noch Zeit ist. Und nimm Hilfe mit Anmut an. Einst hast du andere getragen. Dich von ihnen tragen zu lassen, ist ein Geschenk an sie."
+]},
+{t:"Die Kurzfassung", p:[
+"Sei freundlich. Sag die Wahrheit. Halte dein Wort.",
+"Zweifle ein wenig an dir und prüfe nach.",
+"Kümmere dich um das, was du beeinflussen kannst. Lass den Rest los.",
+"Hüte deine Aufmerksamkeit. Sie ist dein Leben.",
+"Schlafe. Geh zu Fuß. Iss einfach.",
+"Gib weniger aus, als du verdienst. Kenne dein Genug.",
+"Tu die Arbeit. Bring sie zu Ende. Fang wieder an.",
+"Liebe die Menschen, solange sie da sind, und sag es ihnen.",
+"Gib mehr, als du nimmst.",
+"Denk daran, dass du stirbst. Dann geh und lebe.",
+"Das ist die Schriftrolle. Sie zu lesen hat Minuten gedauert. Sie zu leben dauert den Rest deines Lebens, und das ist der gute Teil."
+]}
+],
+ar:[
+{t:"قبل أن تبدأ", p:[
+"لا تستطيع لفافة أن تحوي كل شيء. ما يأتي خريطة مرسومة بمقياس صغير. تجمع ما وجده الناس صحيحا في عصور وأماكن كثيرة بعد أن دفعوا ثمنا غاليا ليتعلموه. اقرأها بسرعة لترى شكلها. واقرأها ببطء لتحفظها. الحكمة معرفة مرت عبر حياة، فالنصف الثاني من العمل عليك أنت."
+]},
+{t:"أين أنت", p:[
+"عمر الكون نحو أربعة عشر مليار سنة. وعمر الأرض أربعة مليارات ونصف. والحياة هنا منذ معظم ذلك الزمن. أما نوعنا فعمره نحو ثلاثمئة ألف سنة، والكتابة عمرها خمسة آلاف. كل ما تسميه تاريخا يقع في الرمشة الأخيرة.",
+"الهيدروجين في جسدك يعود إلى الدقائق الأولى من عمر الكون. ومعظم الذرات الأثقل صنعت داخل نجوم ماتت قبل أن تولد الشمس. أنت مصنوع من مادة قديمة جدا، رتبت لوقت قصير في شيء يستطيع أن يتعجب منها.",
+"السماء لا تدور حولك، وهذا خبر سار. أسوأ أيامك صغير. وإحراجك صغير. أما فرصة أن تكون مستيقظا أصلا، على صخرة دافئة فيها ماء وناس آخرون، فهي عظيمة. أمسك الحقيقتين معا. الصغر يمنحك السكينة. والندرة تمنحك الامتنان."
+]},
+{t:"ما أنت", p:[
+"أنت حيوان. تشترك في الأسلاف مع كل كائن حي، من شجرة البلوط إلى الأخطبوط. جسدك صاغته سلسلة طويلة من الناجين، وهو يحمل عاداتهم. يشتهي السكر، ويخاف الأفاعي، ويراقب الوجوه، ويريد أن ينتمي إلى جماعة. هذه الدوافع ضبطت لعالم زال معظمه.",
+"في دماغك نحو ستة وثمانين مليار خلية عصبية. وهو لا يريك العالم. بل يبني تخمينا نافعا عن العالم ويعدله حين يفاجأ. والذاكرة تعمل بالطريقة نفسها. كلما استعدت شيئا بنيته من جديد، فيتغير قليلا.",
+"فكن متواضعا في ما تظن أنك متأكد منه، ورفيقا بالمخلوق الذي تسكنه. إنه يبذل جهده بعدة قديمة. لا تستطيع أن تمحو غريزة، لكنك تستطيع أن تلاحظها وتسميها وتختار ما يحدث بعدها. في تلك الفسحة الصغيرة بين الدافع والفعل تصنع حياة الإنسان."
+]},
+{t:"كيف نعرف", p:[
+"في معظم التاريخ كان الناس يحكمون على الصدق بسؤال: من قال هذا؟ وجاء التحول العظيم حين بدأنا نسأل: كيف نتحقق منه؟ ضع تخمينا. استنتج ما يلزم عنه لو كان صحيحا. ثم انظر. فإن خالفه الواقع فالتخمين خاطئ، مهما كان جميلا ومهما كان صاحبه.",
+"القاعدة الأولى ألا تخدع نفسك، وأنت أسهل من يخدع. العقل يبحث عن الأدلة التي توافقه ويغض الطرف عن الباقي. فابحث أنت عن الحقيقة التي تثبت خطأك. واسأل ماذا يعرف الطرف الآخر مما لا تعرفه. واعرض حجته عرضا يشكرك عليه.",
+"اجعل اعتقادك درجات. لا شيء تقريبا يقيني، ولا شيء تقريبا ميؤوس منه. الدعاوى الكبيرة تحتاج إلى أدلة قوية. القصة الواحدة تثبت القليل، والرقم بلا مقارنة لا يثبت شيئا. وما يقع معا لا يكون أحده سببا للآخر دائما.",
+"قل لا أعرف بلا خجل. فهي الباب الذي دخل منه كل اكتشاف. وغير رأيك حين تتغير الوقائع. ليس ذلك ضعفا. بل هو الغاية من أن يكون لك عقل."
+]},
+{t:"كيف نفكر", p:[
+"الخريطة ليست الأرض. كل نظرية وخطة ورأي رسم للواقع ناقص في بعض أجزائه. استعمل الخرائط، وواصل مقارنتها بالأرض.",
+"قسم المسائل الصعبة إلى مسائل صغيرة. واسأل عما تعرفه حقا، لا عما سمعته فقط. ثم فكر بالعكس. اسأل ما الذي يضمن الفشل، وتجنبه. تجنب الحماقة أسهل في الغالب من بلوغ العبقرية.",
+"انظر إلى الحوافز. الناس يفعلون غالبا ما يكافؤون عليه، ويصدقون في النهاية ما ينفعهم تصديقه. وأنت منهم.",
+"احترم الصغير المتكرر. المال والمهارة والثقة والضرر كلها تتراكم. القليل كل يوم يغلب الكثير في النادر. ومعظم النتائج العظيمة حصيلة صبورة لأيام عادية.",
+"فكر في العواقب البعيدة. اسأل: وماذا بعد؟ الأثر الأول للفعل قلما يكون الأخير. اترك هامشا، فالعالم أخشن من خطتك. وفضل القرارات التي يمكن الرجوع عنها. أما التي لا رجوع عنها فاتخذها على مهل.",
+"اكتب لتعرف ما تفكر فيه. واشرح الفكرة لطفل لتعرف هل تفهمها. البسيط الواضح أصعب من المعقد، وأثمن منه."
+]},
+{t:"طقس العقل", p:[
+"بعض الأمور بيدك وبعضها ليس بيدك. أحكامك وجهدك وأفعالك لك. أما آراء الناس والماضي والطقس والنتيجة فليست لك. بنى الرواقيون فلسفة كاملة على هذا السطر. ضع قوتك حيث تملك الأمر، واستقبل الباقي برضا.",
+"ورأى بوذا الشيء نفسه من جهة أخرى. الألم جزء من الحياة. وكثير من المعاناة يضاف فوقه، بالتشبث بما لا بد أن يتغير ومقاومة ما هو واقع. أرخ قبضتك يخف الحمل.",
+"لست أفكارك. الأفكار تأتي مثل الطقس. تستطيع أن تراقب الفكرة وهي تأتي وتذهب دون أن تطيعها. والمشاعر حقيقية، لكنها شاهد ضعيف وسيد أسوأ. سم الشعور باسمه يفقد شيئا من سلطانه. وتمهل قبل أن تجيب وأنت غاضب. قلما يحتاج شيء إلى ردك الليلة.",
+"انتباهك هو حياتك. ما تنتبه إليه ساعة بعد ساعة هو ما ستكون عليه حياتك. وكثير من الأذكياء يعملون اليوم على انتزاعه منك. فاحرسه كما تحرس بيتك.",
+"المقارنة تسرق الفرح. هناك دائما من هو أغنى وأسرع وأكثر حظا بالمحبة. قس نفسك بمن كنته أمس. وتمرن على أن تريد ما عندك. الامتنان ليس مزاجا. إنه مهارة تنمو بالممارسة."
+]},
+{t:"كيف تعامل الآخرين", p:[
+"قاعدة واحدة تظهر في كل مكان تقريبا كتب فيه البشر شيئا. علمها كونفوشيوس، وعلمها هليل والمسيح وبوذا والنبي محمد، كل بكلماته. عامل الناس كما تحب أن يعاملوك. ولا تفعل بهم ما تكره أن يفعل بك. إن حفظت قاعدة واحدة فاحفظ هذه.",
+"كل من تلقاه يحمل شيئا ثقيلا لا تراه. افترض ذلك وقلما تخطئ. ابدأ باللطف. فهو يكلف القليل، وهو ما يذكره الناس حين ينسى كل شيء آخر.",
+"أنصت لتفهم، لا لترد. معظم الناس لا يجدون من يسمعهم حقا، وسماعهم هدية. اطرح الأسئلة. ودع الصمت يقوم ببعض العمل.",
+"قل الحق، وقله برفق. وأوف بوعدك، والصغير منه خاصة. الثقة تبنى قطرة قطرة وتضيع دفعة واحدة. امدح أمام الناس. وانصح على انفراد. وانسب الفضل إلى أهله بسخاء، فإنه يعود إليك.",
+"حين تخطئ فاعترف سريعا وبوضوح، دون كلمة لكن. وحين يخطئ الناس في حقك فاعف إن استطعت. العفو لا يعني أن الأذى كان مقبولا. إنه يضع عنك حملا كنت ستحمله. حاسب نفسك على أفعالك كما تحاسب الناس، وانظر إلى الناس بنياتهم كما تنظر إلى نفسك."
+]},
+{t:"الحب والانتماء", p:[
+"أطول دراسة أجريت عن حياة الراشدين تابعت أصحابها أكثر من ثمانين سنة. وأوضح نتائجها أن العلاقات الطيبة تبقينا أسعد وأصح مما يفعل المال أو الشهرة. الوحدة تؤذي الجسد. والروابط الدافئة تحميه. وليس في الدراسة نتيجة أثبت من هذه.",
+"الحب ممارسة أكثر منه شعورا. هو انتباه يعطى مرة بعد مرة. هو أن تلتفت إلى من يمد يده إليك في اللحظات الصغيرة التي تبدو بلا أهمية. تلك اللحظات هي العلاقة.",
+"اختر بعناية من تقضي أيامك معهم، فإنك تصير مثلهم. واحتفظ بأصدقاء قليلين يصدقونك القول. اتصل بهم. واحضر في العزاء وفي المستشفى ويوم الانتقال إلى بيت جديد. الحضور يبقى في الذاكرة طويلا بعد أن تنسى النصيحة.",
+"الأطفال يتعلمون مما تفعل، وقلما يتعلمون مما تقول. والوالدان يكبران أسرع مما تتوقع. قل الكلمة الحانية الآن، ما دام صاحبها يسمعها. لا أحد يتمنى في النهاية لو أنه كتمها."
+]},
+{t:"العمل والإتقان", p:[
+"المهارة تأتي من تمرين عند حدود قدرتك، مع نقد صادق، على مدى سنين. والموهبة في معظمها بداية متقدمة لا أكثر. أنجز الجزء الصعب أولا والنهار في أوله. واحفظ بضع ساعات من التركيز العميق المتصل، ففيها يتم العمل الحقيقي.",
+"ابدأ قبل أن تشعر أنك مستعد. الفعل يأتي بوضوح لا يأتي به التفكير. المسودة الرديئة يمكن تحسينها، والصفحة البيضاء لا يمكن. وأتم ما تبدؤه. عمل صغير منجز يعلمك أكثر من عمل عظيم متروك.",
+"أحب الطريق تتبعك النتائج. لك الحق في العمل، كما تقول الغيتا، وليس لك حق في ثماره. أتقنه لذاته، ودع النتيجة تقع حيث تقع.",
+"افشل مبكرا وبثمن قليل ومرات كثيرة، وادرس كل فشل بلا خجل. المعلم فشل مرات أكثر مما حاول المبتدئ. تعلم ممن سبقوك، وعلم من يأتون بعدك، وابق مبتدئا في شيء واحد على الأقل.",
+"العمل الذي ينفع الناس يبقى. اسأل ما المطلوب، وما الذي تحسنه، وما الذي تحبه حبا يكفي لتحتمل جوانبه المملة. حيث تلتقي الثلاثة فأقم. واسترح. الحقل الذي لا يراح أبدا يكف عن العطاء."
+]},
+{t:"المال والكفاية", p:[
+"أنفق أقل مما تكسب، وافعل ذلك زمنا طويلا. هذه الجملة تجمع معظم ما يعرف عن المال. وتجنب الدين لأجل أشياء تفقد قيمتها. واحتفظ بمدخر، فالشدائد لا تأخذ موعدا.",
+"المال حرية مخزونة. وخير ما يشترى به الوقت والهدوء والقدرة على أن تقول لا. وبعد حد الأمان والراحة لا يزيد الكثير منه إلا فرحا قليلا. أما الوقت مع الناس والصحة والعمل ذو المعنى فتزيد دائما.",
+"الكلمة التي ينبغي أن تتعلمها هي: يكفي. من عرف ما يكفيه كان غنيا بدخل متواضع. ومن لم يعرف كان فقيرا بأي دخل. حدد كفايتك عن قصد، وإلا حددها لك العالم، وسيضعها دائما أبعد قليلا من يدك.",
+"كن كريما. أعط شيئا في كل مستوى من الدخل. فذلك يذكرك من السيد ومن الأداة."
+]},
+{t:"الجسد", p:[
+"أنت جسد، والعقل راكب عليه. النوم ليس وقتا ضائعا. فيه تستقر الذاكرة ويصلح الجسد نفسه. احرس سبع ساعات أو ثمانيا كما تحرس أجرك. قلما تبدو مشكلة على حالها بعد ليلة كاملة.",
+"تحرك كل يوم. امش. وارفع شيئا ثقيلا بين حين وآخر. الجسد بني للحركة ويذبل بدونها. وكثير من أفضل الأفكار في التاريخ جاء أصحابها وهم يمشون.",
+"كل طعاما حقيقيا، أكثره من النبات، ولا تكثر. واشرب الماء. وخفف مما لا تستطيع أن تكف يدك عنه. واخرج إلى الشجر والسماء، ودع عينيك تستريحان على الأفق البعيد.",
+"حين يشتد الخوف فازفر ببطء، زفيرا أطول من الشهيق. يهدأ الجسد فيتبعه العقل. واعتن مبكرا بأسنانك وظهرك وصداقاتك. فحفظ الثلاثة أرخص كثيرا من إصلاحها."
+]},
+{t:"العيش معا", p:[
+"لم يعش إنسان قط وحده. قوتنا في تعاون الغرباء، وتسنده حكايات مشتركة وقواعد عادلة وثقة. احتاج بناء ذلك إلى آلاف السنين، ويمكن هدمه في سنوات قليلة. فارعه.",
+"السلطة تكشف الطبع وتميل إلى إفساده. فقسمها وقيدها واجعلها مسؤولة أمام من تحكمهم. واحكم على المجتمع بطريقة معاملته لأضعف أهله. واحم حرية القول والاختلاف، ولا سيما للآراء التي تكرهها، فبذلك تصحح الأخطاء.",
+"التاريخ لا يعيد نفسه بحذافيره، لكنه يتشابه. الجموع قد تفقد صوابها. والعدو السهل عدو زائف في الغالب. وأي شعب يمكن أن يقاد إلى القسوة إذا خاف وقيل له إن الآخرين أقل من بشر. تذكر هذا حين تخاف.",
+"معظم التقدم جاء من أناس عاديين حلوا مشكلة واحدة ونقلوا الحل إلى غيرهم. ورثت الماء النظيف والدواء والقانون عن غرباء لم يعرفوا اسمك. ازرع شجرا لن تجلس في ظله. واترك المكان أنظف مما وجدته."
+]},
+{t:"الزمن والنهايات", p:[
+"ستموت، وسيموت كل من تحب. والحكماء في كل تراث يوصون بتذكر ذلك كثيرا. يقصدون به مصباحا. يريك ما يهم ويحرق ما لا يهم.",
+"الحياة طويلة بما يكفي إن لم تبددها. معظمنا لا ينقصه الوقت. بل نهبه لأشياء ما كنا لنختارها لو انتبهنا. العمر المتوسط نحو أربعة آلاف أسبوع. فأنفقها عن قصد.",
+"من يقتربون من النهاية يذكرون الندم نفسه في أمور قليلة. يتمنون لو عاشوا أصدق مع أنفسهم، وعملوا أقل قليلا، وقالوا ما شعروا به، وحافظوا على أصدقائهم، وسمحوا لأنفسهم بسعادة أكثر. تستطيع أن تعمل بهذه القائمة اليوم.",
+"كل شيء يمضي. وهذا حزن في الأيام الطيبة ورحمة في الأيام الصعبة. وهذا أيضا سيمضي تصدق على النوعين. فلا تنتظر أن تبدأ الحياة. ليست بعد الامتحان ولا العرس ولا الترقية ولا الانتقال. هي هذا، الآن، اليوم العادي."
+]},
+{t:"الأعداد والبرهان", p:[
+"الرياضيات دراسة الأنماط التي لا بد أن تكون صحيحة. تبدأ بالعد والقياس، وتنتهي ببنى لا يستطيع أحد أن يتخيلها. وقوتها الخاصة هي البرهان. النظرية التي ثبتت تبقى ثابتة. ما أثبته إقليدس عن المثلثات قبل أكثر من ألفي سنة ما زال صحيحا، وسيبقى صحيحا إلى الأبد.",
+"بضع أفكار تحمل معظم الثقل. الصفر والقيمة المنزلية جعلا الحساب سهلا. والجبر يتيح لك أن تفكر في عدد قبل أن تعرفه. والهندسة تربط الشكل بالعدد. والتفاضل والتكامل يصف التغير، وبه نتنبأ بمسارات الكواكب وجريان الحرارة. والاحتمال يقيس عدم اليقين، والإحصاء يستخرج الإشارة من الضجيج.",
+"لا أحد يعرف تماما لماذا يطيع الكون الرياضيات بهذه الدقة، لكنه يطيعها. تعلم منها ما يكفي لتقرأ رسما بيانيا، وتقدر خطرا، وتحس بحجم الأعداد الكبيرة. مليون ثانية اثنا عشر يوما. ومليار ثانية اثنتان وثلاثون سنة. وكثير من الأخطاء العامة سببه أن الناس لا يحسون بهذا الفرق."
+]},
+{t:"المادة والطاقة", p:[
+"كل ما تستطيع أن تلمسه مصنوع من ذرات. والذرات في معظمها فراغ تشده القوة الكهربائية. الطاقة هي ما يجعل الأشياء تحدث. ولها صور كثيرة، كالحركة والحرارة والضوء، والطاقة المخزونة في الطعام والوقود. وتستطيع أن تتحول من صورة إلى صورة. لكنها لا تخلق من عدم ولا تفنى أبدا.",
+"تنساب الحرارة وحدها من الساخن إلى البارد، ولا تسير أبدا في الاتجاه الآخر. وإذا ترك النظام لحاله انحل إلى فوضى. يسمي الفيزيائيون مقياس هذه الفوضى الإنتروبيا، وارتفاعها الدائم يعطي الزمن اتجاهه. الكوب ينكسر ولا يعود سليما. ولكي تبني أي نظام أو تحفظه، ومنه الجسد الحي، لا بد أن تنفق طاقة.",
+"أربع قوى تدير كل شيء. الجاذبية تمسك الكواكب والمجرات. والكهرومغناطيسية تمسك الذرات والجزيئات، ومنها يأتي الضوء والكيمياء وكل لمسة. وقوتان نوويتان تعملان داخل نواة الذرة، وهما ما يجعل الشمس تضيء. وكل الطاقة التي استعملتها تقريبا بدأت ضوءا من الشمس."
+]},
+{t:"المكان والزمان والضوء", p:[
+"لا شيء أسرع من الضوء. فهو يقطع نحو ثلاثمئة ألف كيلومتر في كل ثانية. ضوء الشمس يحتاج ثماني دقائق ليصل إليك. وضوء أقرب نجم آخر يحتاج أكثر من أربع سنوات. فحين تنظر إلى سماء الليل فأنت تنظر إلى الماضي.",
+"بين أينشتاين أن المكان والزمان نسيج واحد، وأن الكتلة تحنيه. وهذا الانحناء هو الجاذبية. والساعات تبطئ حين تتحرك بسرعة أو تقبع عميقا في بئر جاذبية. والأقمار الصناعية التي توجه هاتفك تصحح لذلك كل يوم، وإلا انحرف موقعك كيلومترات.",
+"في أصغر المقاييس يصير العالم غريبا. الطاقة تأتي في حزم. والجسيم يسلك سلوك الموجة حتى يقاس، ولا نستطيع أن نتنبأ إلا باحتمالات ما سيفعله. لا أحد يجد هذا طبيعيا. ومع ذلك فنظرية الكم من أدق الأفكار اختبارا في العلم، وكل شريحة حاسوب تعتمد عليها.",
+"الكون يتمدد. المجرات تتباعد لأن المكان نفسه يتسع. أعد الشريط إلى الوراء تجد أن كل شيء كان يوما حارا كثيفا متقاربا. ومعظم ما يحويه الكون ما زال مجهولا لنا. والمادة العادية، مادة النجوم والناس، نحو جزء من عشرين من المجموع."
+]},
+{t:"الذرات والروابط", p:[
+"في الطبيعة نحو تسعين نوعا من الذرات. تسمى العناصر، والجدول الدوري يرتبها بحسب سلوكها. للذرة نواة صغيرة ثقيلة، وحولها سحابة من الإلكترونات. والكيمياء هي قصة ما تفعله الإلكترونات الخارجية.",
+"تترابط الذرات بأن تتشارك الإلكترونات أو تتبادلها. والذرات المترابطة تكون الجزيئات. ذرتا هيدروجين وذرة أكسجين تصنع الماء. غير الترتيب تتغير المادة. الألماس ورصاص القلم كلاهما كربون خالص، مرصوص بطريقتين مختلفتين.",
+"التفاعل الكيميائي يعيد ترتيب الذرات ولا يفقد منها شيئا. الاحتراق والصدأ والطبخ والتنفس كلها تفاعلات. والكربون هو البناء الأعظم، لأنه يتصل في سلاسل وحلقات طويلة، وعليه بنيت الحياة. وكل ما يصنع تقريبا، من الفولاذ والزجاج إلى الدواء والسماد، كيمياء تطبيقية. ونحو نصف النيتروجين في جسدك ثبت في مصنع، بعملية تطعم المليارات."
+]},
+{t:"الخلية الحية", p:[
+"كل حياة مصنوعة من خلايا. بعض الكائنات خلية واحدة. وأنت عشرات التريليونات منها، تعمل معا. كل خلية مدينة مسورة فيها محطات طاقة ومصانع ومكتبة.",
+"المكتبة هي الحمض النووي، جزيء طويل مكتوب بأبجدية من أربعة أحرف. والمقطع منه الذي يحمل تعليمة واحدة هو الجين. تقرأ الخلايا الجينات لتبني البروتينات، والبروتينات تؤدي معظم عمل الجسد تقريبا. وكل خلية تقريبا تحمل النص كاملا، نحو ثلاثة مليارات حرف. البكتيريا والأشجار والحيتان تستعمل كلها الشيفرة نفسها، وهذا دليل قوي على أن الحياة كلها عائلة واحدة.",
+"تعمل الحياة بطاقة الشمس. النباتات تلتقط الضوء وتستعمله لتبني السكر من الهواء والماء، وتطلق الأكسجين. والحيوانات تأكل السكر وتتنفس الأكسجين لتطلق تلك الطاقة من جديد. أنت تعمل بضوء شمس مخزون. ولست وحدك في جسدك. تريليونات من الميكروبات تعيش فيك وعليك، ومعظمها يعينك."
+]},
+{t:"التطور", p:[
+"الكائنات الحية تصنع نسخا من نفسها، والنسخ لا تكون كاملة تماما أبدا. بعض الفروق تساعد الكائن على أن يبقى ويتكاثر في محيطه. فتنتقل هذه الفروق أكثر من غيرها. كرر ذلك ملايين الأجيال تحصل على العيون والأجنحة والأدمغة. هذا هو التطور بالانتقاء الطبيعي، وقد اكتشفه داروين ووالاس.",
+"ليست له خطة ولا غاية. ولا يستطيع أن يرى ما هو آت. إنه يحفظ فقط ما نجح قبل لحظة. لذلك تمتلئ الأجساد بالتسويات، كعمود فقري يؤلم وحلق قد يغص. والصلاح للبقاء معناه أن تلائم المكان الحاضر. فلا يوجد سلم للتقدم يقف الإنسان على قمته.",
+"الأدلة تأتي من الأحافير، ومن تشريح الأنواع الحية، وفوق كل شيء من الحمض النووي، الذي يسجل صلات القرابة بين الكائنات. نشترك مع الشمبانزي في معظم جيناتنا، ومع الخميرة في عدد كبير منها. والتطور ما زال جاريا. البكتيريا تكتسب مقاومة لأدويتنا خلال سنوات. ولكي تفهم أي شيء في علم الأحياء، اسأل كيف ساعد سلفا على أن يترك ذرية."
+]},
+{t:"الأرض", p:[
+"الأرض تحتك تتحرك. قشرة الأرض مكسرة إلى صفائح عظيمة تنجرف بضعة سنتيمترات في السنة، بسرعة نمو الأظافر تقريبا. وحيث تلتقي ترفع الجبال، وتفتح المحيطات، وتسبب الزلازل والبراكين. كانت القارات متصلة يوما، وستتصل من جديد.",
+"يتحرك الماء في دورة، من البحر إلى السحاب إلى المطر إلى النهر ثم إلى البحر من جديد. والصخر يتحرك في دورة أبطأ، يبليه الطقس، ثم تعيد الحرارة والضغط صنعه. والهواء في معظمه نيتروجين، وخمسه أكسجين وضعته الكائنات الحية هناك.",
+"غطاء رقيق من الغازات يحبس بعض دفء الشمس. ولولاه لتجمد الكوكب. وبحرق الفحم والنفط والغاز جعلنا هذا الغطاء أسمك، فصار العالم يسخن بسرعة. لقد تغير المناخ من قبل، لكن نادرا بهذه السرعة، ولم يحدث قط وثمانية مليارات إنسان يعتمدون على سواحل ومحاصيل مستقرة. والفيزياء وراء ذلك مفهومة منذ القرن التاسع عشر."
+]},
+{t:"شبكة الحياة", p:[
+"لا كائن يعيش وحده. النباتات تتغذى بالضوء. والحيوانات تتغذى بالنباتات أو ببعضها. والفطريات والبكتيريا تحلل الموتى وتعيدهم ترابا. الطاقة تجري في هذه الشبكة مرة واحدة ثم تضيع حرارة. أما المادة فتدور وتدور.",
+"كل شيء مرتبط بشيء آخر. أزل الذئاب تتكاثر الأيائل وتجرد الأشجار الصغيرة، فتغير الأنهار مجراها. الأسباب الصغيرة قد تكون لها آثار كبيرة، ويصعب التنبؤ بها. فغير الأنظمة الحية بحذر وبخطوات صغيرة.",
+"كادت الحياة تمحى خمس مرات، بالجليد والبراكين، ومرة بكويكب. ويرى كثير من العلماء أننا نسبب خسارة كبرى سادسة، بتجريف الأرض، والصيد الجائر، والتلوث، وارتفاع حرارة المناخ. الطبيعة تتعافى، لكن على مدى ملايين السنين. وعلى أي مقياس زمني يهمنا، الانقراض أبدي. نحن نعتمد على الكائنات البرية في الهواء النقي والماء العذب والتربة الخصبة وتلقيح المحاصيل. وحمايتها مصلحة ذاتية واضحة."
+]},
+{t:"قصة البشر", p:[
+"في معظم زمننا على الأرض عاش الناس في جماعات صغيرة، يجمعون النبات ويصطادون. كان بعضهم يعرف بعضا بالوجه، ويملكون ما يستطيعون حمله. وتلك الحياة هي التي صاغت أجسادنا ومشاعرنا.",
+"قبل نحو اثني عشر ألف سنة بدأ الناس يزرعون، في أماكن عدة كل على حدة. أطعمت الزراعة أفواها أكثر بكثير، وجاءت معها القرى والثروة المخزونة والملوك والكهنة والجيوش والكتابة. وجاءت معها أيضا أعمال أشق، وأوبئة، وعدم مساواة. ونشأت المدن على ضفاف الأنهار الكبرى. وقامت إمبراطوريات وسقطت في الصين والهند وفارس وحوض المتوسط وأفريقيا والأمريكتين.",
+"سافرت الأفكار على طرق التجارة، وسافرت الأوبئة أيضا. الورق والطباعة والبوصلة والبارود انتشرت من الصين. وحفظ علماء كتبوا بالعربية علم اليونان وفارس والهند ووسعوه، ونقلوا الجبر والأرقام التي يستعملها العالم اليوم. وقبل نحو خمسمئة سنة وصلت السفن بين القارات، فجلبت الثراء لبعضهم والكارثة لكثيرين.",
+"ثم قبل نحو مئتين وخمسين سنة تعلم الناس أن يستعملوا الطاقة التي في الفحم. ومنذ ذلك الحين زاد عدد البشر من أقل من مليار إلى ثمانية مليارات، وصار متوسط العمر أطول من ضعفه. أنت تعيش داخل أسرع تغير عرفه نوعنا."
+]},
+{t:"اللغة والكتابة", p:[
+"لكل جماعة بشرية لغة، وكل لغة تستطيع أن تقول كل ما يحتاجه أهلها. والطفل يتعلم لغته بلا دروس، بالسماع وحده. يتكلم الناس اليوم نحو سبعة آلاف لغة، وتصمت واحدة منها كل بضعة أسابيع. وكل لغة تحمل طريقة في ترتيب العالم لا توجد في مكان آخر.",
+"الكلام يتيح لنا أن ننقل ما في عقل إلى عقل آخر. ويتيح لنا أن نتحدث عن الغائب، وعن الماضي، وعما لم يكن قط. به نخطط ونعد ونعلم ونغتاب ونكذب. ومعظم ما تعرفه أخبرك به غيرك.",
+"اخترعت الكتابة مرات قليلة فقط، أول الأمر لعد الحبوب والديون. وهي تتيح للموتى أن يعلموا الأحياء. وبالكتابة صارت المعرفة تتراكم فوق ما تطيقه ذاكرة واحدة. والأبجدية جعلت القراءة سهلة التعلم. والطباعة جعلت الكتب رخيصة. وكل خطوة وسعت دائرة من يسمح لهم بالمعرفة. والكلمات تشكل الفكر أيضا. سم الشيء تسمية جيدة تستطع أن تراه. فاقرأ كثيرا في كل باب، وتعلم لغة واحدة على الأقل غير لغتك."
+]},
+{t:"كيف يعمل الاقتصاد", p:[
+"لا يستطيع أحد أن يصنع قلم رصاص وحده. الخشب والجرافيت والطلاء والمعدن تأتي من بلدان مختلفة ومن آلاف الأيدي. يغتني الناس معا حين يتخصص كل منهم فيما يحسنه، ويبادل بالباقي. والتجارة ليست مباراة. يستطيع الطرفان أن يربحا، وإلا ما اتفقا عليها.",
+"السعر رسالة. يخبر الصانعين بما هو مطلوب، ويخبر المشترين بما هو نادر، دون أن يكون أحد مسؤولا عن ذلك. والأسواق تحسن هذا. لكنها تسيء التعامل مع أمور أخرى، كالهواء النقي والأمن العام ومصير من لا يملكون شيئا يبيعونه. وتلك تحتاج إلى قواعد وعمل مشترك.",
+"لكل شيء ثمن، والثمن الحقيقي للشيء هو ما تتخلى عنه لتحصل عليه. والمال وعد مشترك، ولا يعمل إلا ما دام الناس يثقون به. والثروة الدائمة تأتي من أدوات أفضل ومعرفة أفضل. السلع تستهلك حين تقتسم. أما الفكرة فلا. من يستعمل وصفة طبخ لا يأخذ شيئا ممن يستعملها بعده. لهذا لم يصطدم النمو بسقف، ولهذا كان التعليم أفضل استثمار يقوم به مجتمع."
+]},
+{t:"الآلات والطاقة", p:[
+"آلاف السنين لم تكن هناك محركات إلا العضلات والريح والماء المنحدر. ثم حول المحرك البخاري الحرارة إلى حركة، فصار شخص واحد يؤدي عمل المئات. وبعده جاءت الكهرباء، ومحرك النفط، وشبكة الطاقة. والراحة الحديثة في أصلها طاقة رخيصة.",
+"بضعة اختراعات غيرت كل ما جاء بعدها. العجلة والمحراث والشراع. والساعة والعدسة. والمطبعة. والماء النظيف والمجاري، التي أنقذت أرواحا أكثر من أي دواء. والمحرك الكهربائي والمصباح. والسماد الصناعي. والترانزستور.",
+"كل أداة تمد قوة من قوى الجسد أو العقل، وكل أداة يمكن أن تحول إلى أذى. الكيمياء نفسها تغذي الحقول وتملأ القنابل. والتقنية ليست مجرد شيء. إنها تعيد ترتيب طريقة عيش الناس، ومن يملك القوة، وما يتوقعونه. وعادة ما نتأخر في رؤية هذه الآثار. ومهمة هذا القرن أن نحتفظ بالطاقة ونتخلص من الدخان، بالشمس والريح والذرة وتخزين أفضل."
+]},
+{t:"المعلومات والحواسيب", p:[
+"يمكن كتابة أي رسالة برمزين فقط، واحد وصفر. والنص والصوت والصور والمال يمكن أن تخزن كلها سلاسل طويلة من هذه البتات. هذه الفكرة الواحدة صنعت العالم الرقمي.",
+"الحاسوب آلة تتبع التعليمات، بسرعة كبيرة ودون فهم. وقائمة الخطوات الدقيقة لحل مسألة تسمى خوارزمية، وهي كلمة تكرم العالم الخوارزمي. وقد تضاعفت قوة الشرائح كل عامين تقريبا طوال نصف قرن. والهاتف في جيبك أسرع ملايين المرات من الحواسيب التي وجهت أولى الرحلات إلى القمر.",
+"حين ترتبط الحواسيب معا تكون الإنترنت، وهي تتيح لأي أحد أن ينشر للجميع بلا كلفة تقريبا. وقد نشر ذلك المعرفة والهراء بالسرعة نفسها. وحين تصير المعلومات مجانية يصير الانتباه هو الشيء النادر. واليوم تتعلم الآلات الأنماط من أكوام هائلة من الأمثلة، فتكتب وترسم وتحاور. إنها قوية، وقد تخطئ وهي واثقة. عاملها كما تعامل غريبا لامعا. تحقق مما يهم. وواصل التفكير بنفسك."
+]},
+{t:"الطب والجراثيم", p:[
+"في معظم التاريخ مات نحو نصف الأطفال قبل أن يكبروا. وكثيرا ما كان الأطباء يضرون أكثر مما ينفعون. ثم في القرن التاسع عشر عرفنا أن كثيرا من الأمراض تسببها كائنات حية أصغر من أن ترى. فجاء غسل اليدين والماء النظيف والمجاري، وهبطت معدلات الوفاة.",
+"اللقاحات تعلم الجسد أن يعرف العدو قبل أن يصل. وقد محت الجدري، الذي قتل مئات الملايين. والمضادات الحيوية تقتل البكتيريا، وجعلت الجراحة والولادة أكثر أمانا بكثير. لكنها لا تفعل شيئا ضد الفيروسات، والإفراط في استعمالها يولد جراثيم مقاومة. والتخدير أخرج العذاب من غرفة العمليات.",
+"أثمن أداة في الطب هي الاختبار العادل. أعط مجموعة العلاج، وأعط مجموعة مشابهة دواء وهميا، ثم قارن. قصص الشفاء تخدعنا، لأن كثيرا من الناس يتعافون وحدهم، والأمل نفسه يخفف الأعراض. واليوم أكبر القتلة في معظم البلدان أمراض بطيئة، أمراض القلب والرئتين، والخلايا التي تنمو بلا ضابط. وكثير من هذا الخطر بيدك. لا تدخن. تحرك. أبق ضغط دمك منخفضا. وخذ لقاحاتك."
+]},
+{t:"العقل والسلوك", p:[
+"للعقل طريقتان في التفكير، سريعة وبطيئة. السريعة آلية بلا جهد. تقرأ الوجوه وتقفز إلى النتائج. والبطيئة تستدل خطوة خطوة وتتعب بسهولة. وفي معظم الوقت تكون السريعة هي الحاكمة، ثم تختلق البطيئة الأسباب بعد ذلك.",
+"نشعر بالخسارة بنحو ضعف ما نشعر بربح يساويها. ونحكم على شيوع الأمر بسهولة ما يحضر في الذهن من أمثلته، فتبدو المخاطر الصارخة أرجح من المملة. ونساير الجماعة أكثر مما نعترف. وحين نعرف كيف انتهى أمر ما، نوقن أننا كنا سنراه قادما.",
+"الناس تحركهم المواقف أكثر مما يظنون. الطيبون يؤذون حين يؤمرون أو حين يكونون في حشد، والعاديون يفعلون أفعالا شجاعة حين يتقدم شخص واحد أولا. والأطفال يحتاجون إلى حب ثابت وحرية في الاستكشاف. والعقول قد تنكسر كما تنكسر العظام، وقد تشفى. وطلب العون علامة على الحكمة. ما تكرره تصيره. والدماغ يظل يتغير بالاستعمال طوال الحياة."
+]},
+{t:"القانون والعدل", p:[
+"حيث يعيش كثير من الناس معا، يحتاجون إلى قواعد، وإلى طريقة عادلة لفض النزاعات بلا دم. أقدم القوانين المكتوبة عمرها نحو أربعة آلاف سنة. وكانت الخطوة العظيمة فكرة أن القانون فوق الحاكم، حتى إن الملك نفسه يجب أن يطيعه.",
+"بعض المبادئ كسبت ببطء وبثمن باهظ. القضايا المتشابهة تعامل معاملة واحدة. ولا يحكم أحد في قضيته. والمتهم بريء حتى تثبت إدانته، وله الحق في أن يسمع. والعقوبة على قدر الجرم. وأن يفلت بعض المذنبين خير من أن يظلم البريء.",
+"الحقوق وعود يقطعها المجتمع لكل فرد فيه، ومنهم من لا يحبهم الناس. وهي لا تقوى إلا بقوة المحاكم والصحافة والمواطنين الذين يدافعون عنها. القانون والعدل ليسا شيئا واحدا. فالعبودية كانت يوما قانونية. لذلك يطيع العادل القوانين الصالحة، ويعمل على تغيير الفاسدة، ويعرف الفرق بينهما. والعدل المتأخر، أو الذي يغلو ثمنه على الفقير، عدل مسلوب."
+]},
+{t:"الفن والجمال", p:[
+"صنع الناس الفن قبل أن يزرعوا. رسموا الحيوانات في أعماق الكهوف على ضوء السرج قبل أكثر من ثلاثين ألف سنة، ونحتوا التماثيل من العاج. ولم يعثر قط على مجتمع بشري بلا زينة وصورة وغناء. ومهما كانت غاية الفن، يبدو أننا لا نستطيع العيش بدونه.",
+"الفن يظهر ما لا يمكن قوله صراحة. يتيح لك أن تقف داخل حياة أخرى ساعة. ويجعل المألوف غريبا لتراه من جديد. واللوحة العظيمة أو البناء العظيم أو القصيدة العظيمة تحمل أكثر مما عرفه صانعها، وتعطيك شيئا جديدا كلما عدت إليها.",
+"الجمال ليس ترفا. من يعيش في محيط قبيح يتألم لذلك، ومن يتقن صنع الأشياء يشعر بفخر لا يعطيه أجر. والذوق يمكن تدريبه بالنظر طويلا وكثيرا إلى أفضل الأعمال. لا تحتاج إلى موهبة لترسم أو تغني أو تبني. تحتاج فقط أن تفعل، ولو بسوء في البداية. اصنع شيئا بيديك. معظم ما تصنعه سيزول، ومع ذلك كان يستحق أن يصنع."
+]},
+{t:"الموسيقى والحكاية", p:[
+"الموسيقى صوت منظم يتحرك عبر الزمن. ولبناتها بسيطة. الإيقاع نمط في الزمن. واللحن خط من النغمات. والتناغم نغمات تصدح معا. والنغمات التي تقوم اهتزازاتها على نسب بسيطة تبدو لنا عذبة، ويقال إن فيثاغورس هو من لاحظ ذلك. وكل ثقافة تغني لأطفالها وترقص في أعراسها.",
+"الموسيقى تبلغ المشاعر مباشرة، دون أن تمر بالكلمات. وتربط بين من يصنعونها معا. عليها يسير الجنود، ومعها يبكي المعزون، والطاعنون في السن يذكرون الأغاني بعد أن تذهب الأسماء.",
+"الحكايات طريقتنا في فهم الزمن. شخص يريد شيئا، فيلقى عناء، فيتغير. نحكي لنعلم، ولنحذر، ولنتذكر، ولننتمي. وأقدم ما لدينا منها، حكاية جلجامش، وأوديسيوس، وراما، ما زالت تأسرنا، لأن الناس لم يتغيروا. ونحن نعيش أيضا داخل حكايات عن أنفسنا وعن أممنا. فاخترها بعناية، لأنها توجه ما تفعله. وحين يحكي لك أحد حكاية كاملة، أبطالها أنقياء وأشرارها خالصون، فكن على حذر."
+]},
+{t:"الأسئلة الكبرى", p:[
+"تبدأ الفلسفة حين يطرح أحد سؤالا بسيطا ويرفض الجواب الكسول. ما الحقيقي؟ كيف أعرف؟ ماذا ينبغي أن أفعل؟ رأى سقراط أن الحياة التي لا تفحص لا تستحق أن تعاش، وأن الحكمة تبدأ بأن تعرف كم هو قليل ما تعرفه.",
+"بعض الأسئلة ظلت مفتوحة آلاف السنين. هل الإرادة حرة، إذا كان لكل حدث سبب؟ كيف ينشأ عن الدماغ عالم داخلي؟ هل الخير والشر يكتشفان أم يخترعان؟ لماذا يوجد شيء بدل لا شيء؟ المفكرون الصادقون ما زالوا يختلفون. لك أن تتبنى رأيا. لكن أمسكه بيد مفتوحة.",
+"في سؤال كيف نعيش، تعود ثلاثة أجوبة قديمة مرة بعد مرة. الأول يقول اطلب أفضل النتائج لكل من يتأثر. والثاني يقول اتبع واجبات تحب أن يتبعها الناس جميعا، ولا تعامل إنسانا أبدا كأنه مجرد أداة. والثالث يقول كن نوعا معينا من الناس، شجاعا عادلا معتدلا حكيما، والأفعال الصالحة ستتبع. وفي الحالات الصعبة جرب الثلاثة. أما المعنى فيبدو أنه شيء يصنع، بالحب والعمل والشجاعة في المعاناة."
+]},
+{t:"الإيمان والمقدس", p:[
+"معظم من عاشوا من البشر آمنوا بشيء أعظم منهم. والأديان الكبرى تختلف اختلافا عميقا فيما تعلمه عن الله والروح وما يأتي بعد الموت. وهذه الفروق تهم المؤمنين، ولا ينبغي أن تمحى.",
+"ومع ذلك تلتقي نصائحها العملية كثيرا. تواضع، فلست المركز. واشكر. واعتن بالفقير والغريب واليتيم. واملك شهواتك. وخصص وقتا منتظما للسكون أو الصلاة أو الراحة. وسامح. وتذكر أنك ستموت. واجعل بعض الأشياء مقدسة، فوق كل ثمن.",
+"بنت الأديان المستشفيات والمدارس، وحررت العبيد، وواست المحتضرين. وباركت أيضا الحروب وأسكتت الأسئلة. وهذا يصدق على كل حركة بشرية كبيرة. سواء آمنت أم لم تؤمن، تعلم ما تعلمه الأديان. ففيها آلاف السنين من الخبرة في الحزن والإغراء والجماعة والرهبة. ومهما كان ما تقدسه، فليجعلك ألطف. الإيمان الذي يجعل صاحبه قاسيا قد ضل في موضع ما."
+]},
+{t:"العادات والتغيير", p:[
+"لا ترتقي إلى مستوى أهدافك. بل تهبط إلى مستوى عاداتك. وجزء كبير مما تفعله كل يوم تفعله دون أن تقرر. فأضمن طريق لتغيير حياتك أن تغير ما تفعله تلقائيا.",
+"اجعل النافع سهلا والضار صعبا. ضع الكتاب على الوسادة والهاتف في غرفة أخرى. ابدأ صغيرا جدا حتى لا تستطيع أن تفشل، بتمرين ضغط واحد أو صفحة واحدة. واربط العادة الجديدة بعادة قديمة. ولا تفوت مرتين. الزلة الواحدة حادث. والثانية بداية عادة جديدة.",
+"قوة الإرادة ضعيفة، وتنفد عند المساء. أما المحيط فقوي. اختر غرفتك ونظام يومك ورفاقك، وهم سيختارون عنك. اسأل من تريد أن تكون، ثم أعط صوتك لذلك الشخص بكل فعل صغير. التغيير يبدو بطيئا ثم مفاجئا. والعمل الذي تؤديه في الشهور الهادئة لا يضيع. إنه يخزن."
+]},
+{t:"الشجاعة والخوف", p:[
+"الشجاعة أن تفعل الصواب وأنت خائف. من لا يشعر بالخوف متهور فحسب. والخوف جرس إنذار نافع، لكنه يرن للأشياء الخطأ. يرن للخطب والغرباء، ويتجاهل الأخطار البطيئة التي تقتل.",
+"معظم ما تخشاه لن يحدث أبدا، وكثير مما يحدث يمكن احتماله. سم أسوأ الاحتمالات بوضوح. واسأل كيف ستتدبر أمرك. ثم خذ الخطوة الصغيرة الأولى. الخوف يصغر حين تقترب منه ويكبر حين تتجنبه. وكلما تراجعت ضاق العالم قليلا.",
+"هناك شجاعة الجسد، وهناك شجاعة أخلاقية أندر. إنها الشجاعة في أن تقول لا، وأن تقف وحدك، وأن تعترف بخطأ، وأن تطرح سؤالا يبدو غبيا، وأن تتكلم دفاعا عن شخص ليس في الغرفة. معظم الأذى في العالم لا يحتاج إلا إلى صمت الطيبين. لن تكون شجاعا دائما. فاجعل همك أن تكون أشجع قليلا مما يريحك، ومرات أكثر قليلا."
+]},
+{t:"الكلام والخلاف", p:[
+"معظم الخصومات ليست على الشيء الذي يتجادل فيه. تحتها حاجة إلى الاحترام أو الإصغاء أو الأمان. اعثر على الحاجة، وكثيرا ما يذوب الجدال.",
+"في الخلاف صف ما حدث بلا لوم. وقل كيف أثر فيك. واطلب شيئا محددا. هاجم المشكلة وارحم الشخص. ولا تجادل لتنتصر على من تحب، لأنك إن انتصرت خسر هو، ثم تعيش مع الخاسر. اسع أولا إلى أن تفهم. قلما يغير الناس آراءهم حين يشعرون بالهجوم. إنهم يغيرونها حين يشعرون بالأمان.",
+"قل أقل مما تعرف. واسأل نفسك هل كلامك صادق ولطيف ولازم. لا ترسل الرسالة التي كتبتها غاضبا. نم عليها. قل شكرا وآسف كثيرا، واعن الكلمتين. وتعلم أن تقول لا بلطف ودون عذر طويل. اللا الواضحة هدية إذا قيست بنعم مستاءة. وتعلم أن تجلس مع من يتألم دون أن تحاول إصلاح شيء. فكثيرا ما يكون حضورك كل ما يطلب منك."
+]},
+{t:"كيف تتعلم", p:[
+"إعادة قراءة الصفحة تشعرك بأنك تتعلم، وهي في معظمها وهم. ما ينفع هو أن تستخرج المعرفة من رأسك. أغلق الكتاب وحاول أن تتذكر. اختبر نفسك قبل أن تشعر أنك مستعد. عناء التذكر هو ما يبني الذاكرة.",
+"وزع التمرين. ساعة في اليوم طوال أسبوع تغلب سبع ساعات في ليلة واحدة. انس قليلا ثم تعلم من جديد، فتعود الذاكرة أقوى. واخلط أنواعا مختلفة من المسائل. ونم بعد التعلم، لأن الدماغ يرتب ما تعلمه أثناء الليل.",
+"اربط كل حقيقة جديدة بشيء تعرفه من قبل. واسأل لماذا هي صحيحة. علمها لغيرك، تجد الثغرات في فهمك. وابحث عن أخطائك، فهي تريك بالضبط أين تعمل. توقع الحيرة. إنها شعور العقل وهو يعيد ترتيب نفسه. أي إنسان يستطيع أن يتعلم أي شيء تقريبا، إذا أعطي الوقت والطريقة الجيدة والصبر على ضعفه في البداية. ابق فضوليا. الفضول هو المحرك، ولا يلزمه أن يشيخ."
+]},
+{t:"العزلة والسكون", p:[
+"كتب باسكال أن كثيرا من متاعبنا يأتي من عجزنا عن الجلوس بهدوء وحدنا في غرفة. كتب ذلك قبل أكثر من ثلاثمئة سنة، قبل الهاتف بزمن طويل.",
+"العزلة غير الوحدة. الوحدة أن تريد صحبة ولا تجدها. والعزلة وقت مع عقلك، تختاره بحرية. فيها تكتشف ما تفكر فيه أنت، بعيدا عما قيل لك. والملل بابها. اعبره تأتك الأفكار.",
+"لكل تقليد من تقاليد الحكمة ممارسة للسكون، سواء سميت صلاة أو تأملا أو يوم راحة. والطريقة بسيطة. اجلس. انتبه إلى أنفاسك. وحين يشرد الذهن أعده برفق. هذه العودة هي التمرين كله. عشر دقائق في اليوم تغير الطريقة التي تلقى بها بقية الساعات. اترك كل يوم بعض الوقت فارغا، واترك كل أسبوع يوما أخف. الحياة بلا وقفات مثل كلام بلا مسافات بين الكلمات."
+]},
+{t:"الحظ والمخاطرة", p:[
+"كثير مما يحدث لك حظ. أين ولدت، ومن رباك، وأي الأمراض نجوت منها، لم يكن شيء من ذلك من صنعك. ومعرفة هذا ينبغي أن تجعلك متواضعا في النجاح، ورفيقا بمن جاءتهم أوراق أسوأ.",
+"احكم على القرار بما كنت تعرفه حين اتخذته. فالاختيار الحكيم قد ينتهي بسوء، والأحمق قد يؤتي ثمرا. لا تتعلم الدرس الخطأ من نتيجة واحدة. فكر بالاحتمالات. واسأل ماذا يحدث لو كنت مخطئا، لا ما هو مرجح فقط.",
+"لا تخاطر أبدا بما لا تحتمل خسارته من أجل شيء لا تحتاجه. ابق أولا، لأنك يجب أن تبقى في اللعبة لتربحها. والكوارث النادرة أكثر وقوعا مما تبدو، فاحتفظ باحتياطي ولا تعتمد أبدا على شيء واحد. ومع ذلك خض مخاطر صغيرة كثيرة، مكاسبها قد تكون كبيرة وخسائرها محدودة. أرسل الرسالة. اطرح السؤال. ابدأ المشروع. الحظ يحابي من يمنحه فرصا كثيرة ليجده."
+]},
+{t:"القيادة والاتباع", p:[
+"عاجلا أو آجلا ستقود شيئا، ولو كان أسرة أو فريقا أو صفا دراسيا. ومهمتك أن تجعل الآخرين ينجحون. قل بوضوح إلى أين تمضي الجماعة ولماذا. ثم أزل ما يعترض طريقهم.",
+"تحمل اللوم وشارك الفضل. امدح بتحديد. وصحح الخطأ على انفراد وبسرعة. وأصغ أكثر ما تصغي إلى أهدأ الحاضرين وإلى من يخالفك. يجب أن تصل إليك الأخبار السيئة بسرعة، فاشكر من يحملها. القادة الذين يعاقبون حامل الخبر سرعان ما يحيط بهم صمت متملق.",
+"الناس يفعلون ما تفعله، مهما قلت. التزم بالقواعد التي تضعها. ابدأ بالثقة، وسيستحقها معظمهم. وقرر حين يكون القرار عملك، واشرح أسبابك. واعرف أيضا متى تتبع. التابع الجيد يفكر بنفسه، ويدعم القرار السليم بكامله، ويرفض الظالم علنا. أمسك السلطة بخفة، وأعد من يخلفك. وخير اختبار للقائد هو ما تستطيع الجماعة أن تفعله بعد رحيله."
+]},
+{t:"الشيخوخة", p:[
+"إن كنت محظوظا فستشيخ. الجسد يبطئ ويؤلم. والأصدقاء يموتون. والعالم يكف عن سؤالك عن رأيك. لا أحد مستعد لذلك، ومع هذا فهو خير من البديل.",
+"العمر يأخذ السرعة ويعطي البصيرة. والكبار في المتوسط أهدأ وأكثر رضا من الشباب، لأنهم كفوا عن انتظار بداية الحياة، وتعلموا ما يمكن تجاهله. ابق متحركا، وابق متعلما، واحتفظ بأصدقاء من كل الأعمار. أن تكون نافعا يبقيك حيا. فليكن لك شخص أو شيء يحتاج إليك.",
+"لكل مرحلة من العمر مهمتها. على الشباب أن يجرؤوا. وعلى من في منتصف العمر أن يبنوا ويحملوا. وعلى الشيوخ أن يباركوا وينصحوا ويتركوا. احك قصصك، وإلا ماتت معك. أصلح ما يمكن إصلاحه ما دام في الوقت متسع. واقبل العون بلطف. لقد حملت غيرك يوما. وأن تدعهم يحملونك هدية لهم."
+]},
+{t:"الخلاصة", p:[
+"كن لطيفا. قل الحق. أوف بوعدك.",
+"شك في نفسك قليلا، وتحقق.",
+"اهتم بما تملك أمره. واترك الباقي.",
+"احرس انتباهك. فهو حياتك.",
+"نم. امش. كل طعاما بسيطا.",
+"أنفق أقل مما تكسب. واعرف ما يكفيك.",
+"اعمل. أتم العمل. ثم ابدأ من جديد.",
+"أحب الناس ما داموا هنا، وقل لهم ذلك.",
+"أعط أكثر مما تأخذ.",
+"تذكر أنك ستموت. ثم اذهب وعش.",
+"هذه هي اللفافة. قراءتها أخذت دقائق. أما العيش بها فيأخذ بقية عمرك، وهذا هو الجزء الجميل."
+]}
+]};
+
+const UI = {
+en:{title:"Scroll of Wisdom", sub:"One word at a time, at a fixed point. Your eyes stay still.", play:"Play", pause:"Pause", back:"← Sentence", fs:"Full screen", fsHint:"Tap to close", wps:"words/s", wpm:"wpm",
+  chunk:"Words per flash", breathe:"Pause at full stops", climb:"Climb: +1 word/s every 150 words", keys:"Space plays, ← → move by sentence, ↑ ↓ change speed",
+  mode:"Mode", auto:"Auto", light:"Light", dark:"Dark", cons:"Consonants", vowel:"Vowels", pivot:"Focus letter", reset:"Reset colours",
+  howT:"How fast can a person follow?",
+  how1:"Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. At 40 the words are visible and almost nothing sticks. A common screen draws 60 pictures per second, so 60 words per second is the ceiling of the hardware.",
+  how2:"To find your own limit, switch on Climb and press Play at 5. Stop when the meaning falls apart, then go back two steps. That is your speed today. It rises with practice.",
+  ownT:"Read your own text", ph:"Paste any text here", useOwn:"Read this text", useScroll:"Back to the scroll", yourText:"Your text", left:"left", min:"min", sec:"s"},
+de:{title:"Schriftrolle der Weisheit", sub:"Ein Wort nach dem anderen, an einem festen Punkt. Die Augen bleiben ruhig.", play:"Start", pause:"Pause", back:"← Satz", fs:"Vollbild", fsHint:"Tippen zum Schließen", wps:"Wörter/s", wpm:"Wörter/min",
+  chunk:"Wörter pro Einblendung", breathe:"Pause am Satzende", climb:"Steigern: +1 Wort/s alle 150 Wörter", keys:"Leertaste startet, ← → springt satzweise, ↑ ↓ ändert das Tempo",
+  mode:"Modus", auto:"Automatisch", light:"Hell", dark:"Dunkel", cons:"Konsonanten", vowel:"Vokale", pivot:"Fokusbuchstabe", reset:"Farben zurücksetzen",
+  howT:"Wie schnell kann ein Mensch folgen?",
+  how1:"Normales Lesen läuft mit 4 bis 5 Wörtern pro Sekunde. Mit ruhigen Augen folgen die meisten Menschen einfachem Text bei 8 bis 12. Ab etwa 15 erkennst du die Wörter noch, aber sie fügen sich nicht mehr zu Sätzen, die du behältst. Bei 40 sind die Wörter sichtbar, und fast nichts bleibt hängen. Ein üblicher Bildschirm zeichnet 60 Bilder pro Sekunde, also sind 60 Wörter pro Sekunde die Grenze der Technik.",
+  how2:"Um deine eigene Grenze zu finden, schalte Steigern ein und starte bei 5. Halte an, wenn der Sinn zerfällt, und geh zwei Stufen zurück. Das ist dein Tempo für heute. Mit Übung steigt es.",
+  ownT:"Eigenen Text lesen", ph:"Beliebigen Text hier einfügen", useOwn:"Diesen Text lesen", useScroll:"Zurück zur Schriftrolle", yourText:"Dein Text", left:"übrig", min:"min", sec:"s"},
+ar:{title:"لفافة الحكمة", sub:"كلمة واحدة في كل مرة، في نقطة ثابتة. وعيناك لا تتحركان.", play:"تشغيل", pause:"إيقاف", back:"الجملة السابقة", fs:"ملء الشاشة", fsHint:"انقر للإغلاق", wps:"كلمة/ث", wpm:"كلمة/د",
+  chunk:"كلمات في كل ومضة", breathe:"وقفة عند نهاية الجملة", climb:"تصاعد: +1 كلمة/ث كل 150 كلمة", keys:"المسافة للتشغيل، ← → للتنقل بين الجمل، ↑ ↓ لتغيير السرعة",
+  mode:"الوضع", auto:"تلقائي", light:"فاتح", dark:"داكن", cons:"الحروف الصامتة", vowel:"حروف المد", pivot:"حرف التركيز", reset:"إعادة الألوان",
+  howT:"ما أقصى سرعة يستطيع الإنسان متابعتها؟",
+  how1:"القراءة العادية تجري بأربع إلى خمس كلمات في الثانية. ومع ثبات العينين يتابع معظم الناس النص السهل بثماني إلى اثنتي عشرة كلمة. وبعد نحو خمس عشرة تبقى الكلمات مقروءة، لكنها لا تجتمع في جمل تبقى في الذاكرة. وعند الأربعين ترى الكلمات ولا يعلق منها شيء تقريبا. الشاشة المعتادة ترسم ستين صورة في الثانية، فستون كلمة في الثانية هي حد الجهاز.",
+  how2:"لتعرف حدك أنت، شغل التصاعد وابدأ من خمس كلمات. توقف حين يضيع المعنى، ثم ارجع درجتين. تلك سرعتك اليوم. وهي ترتفع بالتمرين.",
+  ownT:"اقرأ نصك أنت", ph:"الصق أي نص هنا", useOwn:"اقرأ هذا النص", useScroll:"العودة إلى اللفافة", yourText:"نصك", left:"متبقية", min:"د", sec:"ث"}
+};
+let lang='en';
+const T = k => UI[lang][k];
+
+const $ = id => document.getElementById(id);
+const store = { get(k,d){ try{ const v=localStorage.getItem('sow.'+k); return v===null?d:v }catch(e){ return d } },
+                set(k,v){ try{ localStorage.setItem('sow.'+k,v) }catch(e){} } };
+
+let tokens=[], chapters=[], pos=0, playing=false, isOwn=false;
+let wps=+store.get('wps',40)||40, chunk=+store.get('chunk',1)||1;
+let acc=0, last=0, curDelay=0, curCount=1, sinceStart=0, climbCount=0, raf=0, tmr=0, visibleAtPlay=true, lock=null, dirty=false;
+
+function build(doc){
+  tokens=[]; chapters=[];
+  const root=$('scroll'); root.textContent='';
+  doc.forEach((ch,ci)=>{
+    chapters.push({t:ch.t,start:tokens.length});
+    const h=document.createElement('h2'); addWords(h,ch.t,ci,true); root.appendChild(h);
+    ch.p.forEach(par=>{ const p=document.createElement('p'); addWords(p,par,ci,false); root.appendChild(p) });
+  });
+  const sel=$('chapter'); sel.textContent='';
+  chapters.forEach((c,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=c.t; sel.appendChild(o) });
+  $('seek').max=Math.max(1,tokens.length-1);
+}
+function addWords(el,text,ci,title){
+  const ws=text.split(/\s+/).filter(Boolean);
+  ws.forEach((w,k)=>{
+    const s=document.createElement('span'); s.textContent=w; s.dataset.i=tokens.length;
+    const lastOne=k===ws.length-1;
+    tokens.push({w,ci,title,el:s,
+      stop: lastOne || /[.!?؟]["')\]]?$/.test(w),
+      soft: /[,;:،؛]$/.test(w) || w==='—' || w==='–', block:lastOne});
+    el.appendChild(s); if(!lastOne) el.appendChild(document.createTextNode(' '));
+  });
+}
+
+function pivotIndex(w){ const n=w.replace(/[^\p{L}\p{N}]/gu,'').length; return n<=1?0:n<=5?1:n<=9?2:n<=13?3:4 }
+function chunkAt(i){ // how many words to flash from i: never across a sentence end or from title into text
+  let n=1; while(n<chunk && i+n<tokens.length && !tokens[i+n-1].stop && tokens[i+n].title===tokens[i].title) n++; return n }
+function delayFor(i,n){
+  const t=tokens[i+n-1]; let d=1000/wps*n;
+  if($('breathe').checked){ if(t.block) d*=(t.title?3:2.6); else if(t.stop) d*=2; else if(t.soft) d*=1.4; if(t.w.length>9) d*=1.15 }
+  if(sinceStart<12 && wps>10) d*=1+1.5*(12-sinceStart)/12; // ease in after pressing Play
+  return d }
+
+const VOWEL=/[aeiouyäöüàáâãåæèéêëìíîïòóôõøœùúûýÿاويىآ]/i, LETTER=/\p{L}/u, AR=/[ؠ-ي]/, NOJOIN=/[اأإآدذرزوؤءةى]/, ZWJ='‍';
+function paint(el,text,pivotAt=-1){ el.textContent=''; const runs=[]; let idx=0;
+  for(const ch of text){ const k=idx===pivotAt?'p':VOWEL.test(ch)?'v':LETTER.test(ch)?'c':''; idx+=ch.length;
+    const lastRun=runs[runs.length-1]; if(lastRun && lastRun.k===k && k!=='p') lastRun.s+=ch; else runs.push({k,s:ch}) }
+  for(let r=1;r<runs.length;r++){ const a=runs[r-1].s.slice(-1), b=runs[r].s[0]; // keep Arabic letters joined across spans
+    if(AR.test(a) && AR.test(b) && !NOJOIN.test(a)){ runs[r-1].s+=ZWJ; runs[r].s=ZWJ+runs[r].s } }
+  for(const r of runs){ if(r.k){ const sp=document.createElement('span'); sp.className=r.k; sp.textContent=r.s; el.appendChild(sp) } else el.appendChild(document.createTextNode(r.s)) } }
+
+// Theme and letter colours: one set of three colours per mode, remembered separately.
+const rootEl=document.documentElement, hostTheme=rootEl.getAttribute('data-theme');
+const COLS={cons:['--cons','colCons'],vowel:['--vowel','colVowel'],pivot:['--pivotc','colPivot']};
+function mode(){ return rootEl.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light') }
+function toHex(c){ const x=document.createElement('canvas').getContext('2d'); x.fillStyle=c; return x.fillStyle }
+function applyColours(){ const m=mode();
+  for(const k in COLS){ const [prop,id]=COLS[k], saved=store.get('col.'+m+'.'+k,'');
+    if(saved) rootEl.style.setProperty(prop,saved); else rootEl.style.removeProperty(prop);
+    const cs=getComputedStyle(rootEl); $(id).value=toHex(saved||cs.getPropertyValue(k==='pivot'?'--pivot':prop).trim()) } }
+function setTheme(t){ if(t==='auto'){ hostTheme?rootEl.setAttribute('data-theme',hostTheme):rootEl.removeAttribute('data-theme') } else rootEl.setAttribute('data-theme',t);
+  $('theme').value=t; store.set('theme',t); applyColours() }
+
+// Full screen starts reading at once. In the Android app it also hides the system bars.
+let fsOn=false;
+function enterFs(){ if(fsOn) return; fsOn=true; document.body.classList.add('fs');
+  try{ if(window.Android) Android.setFullscreen(true); else if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(()=>{}) }catch(e){}
+  render(); play() }
+function exitFs(){ if(!fsOn) return; fsOn=false; stop(); document.body.classList.remove('fs');
+  try{ if(window.Android) Android.setFullscreen(false); else if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}) }catch(e){}
+  render() }
+window.exitFs=exitFs;
+// Text handed over by another app (Android: mark text, choose "Scroll of Wisdom"): read it at once,
+// full screen, at 5 words per second, without changing the saved speed.
+window.readExternal=function(text){ text=(text||'').trim(); if(!text) return; stop(); if(fsOn) exitFs(); isOwn=true;
+  build([{t:T('yourText'),p:text.split(/\n+/).map(x=>x.trim()).filter(Boolean)}]);
+  const saved=store.get('wps',40); setSpeed(5); store.set('wps',saved);
+  let first=0; while(first<tokens.length-1 && tokens[first].title) first++;   // skip the "Your text" heading
+  goto(first); enterFs() };
+document.addEventListener('fullscreenchange',()=>{ if(!document.fullscreenElement && fsOn && !window.Android) exitFs() });
+
+let hereEl=null;
+function render(){
+  if(!tokens.length) return;
+  const n=curCount, parts=tokens.slice(pos,pos+n).map(t=>t.w), mid=Math.floor((n-1)/2);
+  let before=parts.slice(0,mid).join(' '); if(before) before+=' ';
+  let pw=parts[mid], lead=(pw.match(/^[^\p{L}\p{N}]*/u)||[''])[0].length, pi=Math.min(pw.length-1,lead+pivotIndex(pw));
+  const after=parts.slice(mid+1).join(' ');
+  const flow=lang==='ar'; $('word').classList.toggle('flow',flow);
+  if(flow){ paint($('wl'),before+pw+(after?' '+after:''),before.length+pi); $('wp').textContent=''; $('wr').textContent='' }
+  else{ $('wl').textContent=''; const b=document.createElement('bdi'); paint(b,before+pw.slice(0,pi)); $('wl').appendChild(b);
+    $('wp').textContent=pw[pi]; paint($('wr'),pw.slice(pi+1)+(after?' '+after:'')) }
+  const len=parts.join(' ').length, F=fsOn?[34,11,110,11]:[28,7,60,16]; // min px, vw, max px, longest text that fits unscaled
+  $('word').style.fontSize=len>F[3]?`clamp(${Math.round(F[0]*F[3]/len)}px,${(F[1]*F[3]/len).toFixed(2)}vw,${Math.round(F[2]*F[3]/len)}px)`:'';
+  $('word').classList.toggle('title',tokens[pos].title);
+  if(hereEl) hereEl.classList.remove('here'); hereEl=tokens[pos].el; hereEl.classList.add('here');
+  $('seek').value=pos; $('chapter').value=tokens[pos].ci;
+  const s=Math.round((tokens.length-pos)/wps*($('breathe').checked?1.25:1));
+  $('left').textContent=`${(pos+1).toLocaleString('en')} / ${tokens.length.toLocaleString('en')} · ${s>=60?Math.floor(s/60)+' '+T('min')+' '+(s%60)+' '+T('sec'):s+' '+T('sec')} ${T('left')}`;
+}
+function goto(i){ pos=Math.max(0,Math.min(tokens.length-1,i)); curCount=chunkAt(pos); curDelay=delayFor(pos,curCount); acc=0; render(); if(!isOwn) store.set('pos.'+lang,pos) }
+
+function setSpeed(v){ wps=Math.max(1,Math.min(60,Math.round(v))); $('speed').value=wps; $('wps').textContent=wps; $('wpm').textContent=(wps*60).toLocaleString('en')+' '+T('wpm');
+  document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===wps)); store.set('wps',wps); if(tokens.length){ curDelay=delayFor(pos,curCount); render() } }
+
+// The loop is driven by animation frames, with a timer as a second driver for viewers where frames never fire.
+function schedule(){ cancelAnimationFrame(raf); clearTimeout(tmr); raf=requestAnimationFrame(frame); tmr=setTimeout(frame,34) }
+function frame(){
+  cancelAnimationFrame(raf); clearTimeout(tmr);
+  if(!playing) return;
+  const now=performance.now();
+  acc+=Math.min(now-last,300); last=now; // cap one step, never the running total: slow speeds need pauses longer than 300 ms
+  while(acc>=curDelay){
+    acc-=curDelay;
+    if(pos+curCount>=tokens.length){ stop(); dirty=true; break }
+    pos+=curCount; sinceStart+=curCount; climbCount+=curCount;
+    if($('climb').checked && climbCount>=150){ climbCount=0; if(wps<60) setSpeed(wps+1) }
+    curCount=chunkAt(pos); curDelay=delayFor(pos,curCount); dirty=true;
+  }
+  if(dirty){ render(); dirty=false }
+  if(playing) schedule();
+}
+function play(){ if(playing||!tokens.length) return; if(pos+curCount>=tokens.length) goto(0);
+  playing=true; sinceStart=0; climbCount=0; acc=0; last=performance.now(); curDelay=delayFor(pos,curCount);
+  $('play').textContent=T('pause'); visibleAtPlay=!document.hidden; schedule(); }
+function stop(){ if(!playing) return; playing=false; cancelAnimationFrame(raf); clearTimeout(tmr); $('play').textContent=T('play'); if(!isOwn) store.set('pos.'+lang,pos);
+  try{ lock && lock.release(); lock=null }catch(e){} }
+let lastToggle=-1e9; // a second click arriving within 350 ms of the first is the same press, not a new one
+function toggle(){ const t=performance.now(); if(t-lastToggle<350) return; lastToggle=t; playing?stop():play() }
+function sentenceStart(i){ while(i>0 && !tokens[i-1].stop) i--; return i }
+function prevSentence(){ const s=sentenceStart(pos); goto(s<pos?s:sentenceStart(Math.max(0,pos-1))) }
+function nextSentence(){ let i=pos; while(i<tokens.length-1 && !tokens[i].stop) i++; goto(i+1) }
+
+$('play').onclick=toggle; $('stage').onclick=()=>{ fsOn?exitFs():toggle() }; $('fs').onclick=enterFs; $('back').onclick=prevSentence;
+$('speed').oninput=e=>setSpeed(+e.target.value);
+$('presets').onclick=e=>{ if(e.target.dataset.s) setSpeed(+e.target.dataset.s) };
+$('seek').oninput=e=>goto(+e.target.value);
+$('chapter').onchange=e=>goto(chapters[+e.target.value].start);
+$('chunk').onchange=e=>{ chunk=+e.target.value; store.set('chunk',chunk); goto(pos) };
+$('breathe').onchange=()=>goto(pos);
+$('scroll').onclick=e=>{ if(e.target.dataset.i!==undefined) goto(+e.target.dataset.i) };
+$('useOwn').onclick=()=>{ const t=$('own').value.trim(); if(!t) return; stop(); isOwn=true;
+  build([{t:T('yourText'),p:t.split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean)}]); goto(0); $('stage').focus() };
+$('useScroll').onclick=()=>{ stop(); isOwn=false; build(SCROLLS[lang]); goto(0) };
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && fsOn){ exitFs(); return }
+  const tag=e.target.tagName; if(tag==='TEXTAREA'||tag==='SELECT'||(tag==='INPUT'&&e.target.type!=='checkbox'&&e.target.type!=='range')) return;
+  if(e.code==='Space'){ if(tag==='BUTTON'||tag==='SUMMARY'||tag==='INPUT') return; e.preventDefault(); toggle() }
+  else if(tag==='INPUT') return;
+  else if(e.key==='ArrowLeft'){ e.preventDefault(); lang==='ar'?nextSentence():prevSentence() }
+  else if(e.key==='ArrowRight'){ e.preventDefault(); lang==='ar'?prevSentence():nextSentence() }
+  else if(e.key==='ArrowUp'){ e.preventDefault(); setSpeed(wps+1) }
+  else if(e.key==='ArrowDown'){ e.preventDefault(); setSpeed(wps-1) }
+});
+$('theme').onchange=e=>setTheme(e.target.value);
+for(const k in COLS) $(COLS[k][1]).oninput=e=>{ store.set('col.'+mode()+'.'+k,e.target.value); applyColours() };
+$('colReset').onclick=()=>{ for(const k in COLS){ try{ localStorage.removeItem('sow.col.'+mode()+'.'+k) }catch(e){} } applyColours() };
+try{ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyColours) }catch(e){}
+
+function applyUI(){ const u=UI[lang], d=document.querySelectorAll('details'), lead=(id,t)=>{ $(id).parentNode.firstChild.nodeValue=t+' ' }, trail=(id,t)=>{ $(id).parentNode.lastChild.nodeValue=' '+t };
+  $('ttl').textContent=u.title; $('sub').textContent=u.sub; $('play').textContent=playing?u.pause:u.play; $('back').textContent=u.back; $('fs').textContent=u.fs; $('stage').dataset.hint=u.fsHint;
+  document.querySelector('.speed .muted').textContent=u.wps; lead('chunk',u.chunk); trail('breathe',u.breathe); trail('climb',u.climb);
+  document.querySelector('.reader .bar:last-child .muted').textContent=u.keys;
+  lead('theme',u.mode); ['auto','light','dark'].forEach((k,i)=>{ $('theme').options[i].textContent=u[k] });
+  lead('colCons',u.cons); lead('colVowel',u.vowel); lead('colPivot',u.pivot); $('colReset').textContent=u.reset;
+  d[0].querySelector('summary').textContent=u.howT; const ps=d[0].querySelectorAll('p'); ps[0].textContent=u.how1; ps[1].textContent=u.how2;
+  d[1].querySelector('summary').textContent=u.ownT; $('own').placeholder=u.ph; $('useOwn').textContent=u.useOwn; $('useScroll').textContent=u.useScroll }
+function setLang(l,first){ if(!UI[l]) l='en'; stop(); const ci=tokens.length?tokens[pos].ci:0; lang=l; store.set('lang',l); $('lang').value=l;
+  const rtl=l==='ar'; $('wrap').dir=rtl?'rtl':'ltr'; $('wrap').lang=l; applyUI();
+  if(!isOwn){ build(SCROLLS[l]); goto(first?(+store.get('pos.'+l,0)||0):chapters[ci].start) } else render();
+  setSpeed(wps) }
+$('lang').onchange=e=>setLang(e.target.value);
+
+setTheme(store.get('theme','auto')); $('chunk').value=chunk; setLang(store.get('lang','en'),true);
+</script>

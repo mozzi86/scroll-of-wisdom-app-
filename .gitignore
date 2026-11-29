@@ -1,0 +1,21 @@
+# Signing key and its password: never publish. Without them updates cannot be installed over the app.
+android/release.keystore
+android/keystore.properties
+ios/team.local
+
+# Build output and generated copies of index.html
+build/
+android/assets/index.html
+ios/App/index.html
+ios/Share/index.html
+/ScrollOfWisdom.apk
+desktop/windows/ScrollOfWisdomReader.exe
+xcuserdata/
+
+# macOS and cloud-sync clutter
+.DS_Store
+Icon?
+.tmp.driveupload/
+
+# Finished apps are published as GitHub Release files, not in the repository
+Apps/

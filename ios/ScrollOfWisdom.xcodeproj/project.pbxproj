@@ -1,0 +1,123 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		5C0F00000000000000000001 /* ScrollOfWisdom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScrollOfWisdom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C0F00000000000000000002 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		5C0F00000000000000000011 /* Share.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Share.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C0F00000000000000000012 /* Share */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Share; sourceTree = "<group>"; };
+		5C0F00000000000000000013 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000014 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000015 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000016 /* Share */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C0F00000000000000000017;
+			buildPhases = (5C0F00000000000000000013 /* Sources */, 5C0F00000000000000000014 /* Frameworks */, 5C0F00000000000000000015 /* Resources */, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (5C0F00000000000000000012 /* Share */, );
+			name = Share;
+			productName = Share;
+			productReference = 5C0F00000000000000000011 /* Share.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5C0F00000000000000000017 /* Share configs */ = {isa = XCConfigurationList; buildConfigurations = (5C0F00000000000000000018, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5C0F00000000000000000018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Share-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Scroll of Wisdom";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks", );
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.scrollofwisdom.reader.ios.share;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5C0F00000000000000000019 /* Embed Foundation Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (5C0F00000000000000000020 /* Share.appex in Embed */, ); name = "Embed Foundation Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000020 /* Share.appex in Embed */ = {isa = PBXBuildFile; fileRef = 5C0F00000000000000000011 /* Share.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5C0F00000000000000000021 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 5C0F00000000000000000016 /* Share */; targetProxy = 5C0F00000000000000000022; };
+		5C0F00000000000000000022 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = 5C0F00000000000000000009 /* Project object */; proxyType = 1; remoteGlobalIDString = 5C0F00000000000000000016; remoteInfo = Share; };
+		5C0F00000000000000000003 = {isa = PBXGroup; children = (5C0F00000000000000000002 /* App */, 5C0F00000000000000000012 /* Share */, 5C0F00000000000000000004 /* Products */, ); sourceTree = "<group>"; };
+		5C0F00000000000000000004 /* Products */ = {isa = PBXGroup; children = (5C0F00000000000000000001 /* ScrollOfWisdom.app */, 5C0F00000000000000000011 /* Share.appex */, ); name = Products; sourceTree = "<group>"; };
+		5C0F00000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000006 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000007 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C0F00000000000000000008 /* ScrollOfWisdom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C0F0000000000000000000B;
+			buildPhases = (5C0F00000000000000000005 /* Sources */, 5C0F00000000000000000006 /* Frameworks */, 5C0F00000000000000000007 /* Resources */, 5C0F00000000000000000019 /* Embed Foundation Extensions */, );
+			buildRules = ();
+			dependencies = (5C0F00000000000000000021 /* PBXTargetDependency */, );
+			fileSystemSynchronizedGroups = (5C0F00000000000000000002 /* App */, );
+			name = ScrollOfWisdom;
+			productName = ScrollOfWisdom;
+			productReference = 5C0F00000000000000000001 /* ScrollOfWisdom.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5C0F00000000000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {5C0F00000000000000000008 = {CreatedOnToolsVersion = 16.0; }; 5C0F00000000000000000016 = {CreatedOnToolsVersion = 16.0; }; }; };
+			buildConfigurationList = 5C0F0000000000000000000A;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = 5C0F00000000000000000003;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5C0F00000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (5C0F00000000000000000008 /* ScrollOfWisdom */, 5C0F00000000000000000016 /* Share */, );
+		};
+		5C0F0000000000000000000A /* Project configs */ = {isa = XCConfigurationList; buildConfigurations = (5C0F0000000000000000000C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5C0F0000000000000000000B /* Target configs */ = {isa = XCConfigurationList; buildConfigurations = (5C0F0000000000000000000D, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		5C0F0000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5C0F0000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Scroll of Wisdom";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.scrollofwisdom.reader.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+	};
+	rootObject = 5C0F00000000000000000009 /* Project object */;
+}
