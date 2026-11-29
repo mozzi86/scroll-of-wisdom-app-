@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Scroll — Read at your pace</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #202b28;
+        background: #f6f5f0;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 86% 0%, rgb(200 218 188 / 38%), transparent 34rem),
+          #f6f5f0;
+      }
+
+      button,
+      textarea,
+      input {
+        font: inherit;
+      }
+
+      .page {
+        width: min(1120px, calc(100% - 48px));
+        margin: 0 auto;
+        padding: 28px 0 64px;
+      }
+
+      .topbar,
+      .brand,
+      .eyebrow,
+      .section-heading,
+      .reader-footer,
+      .range-heading,
+      .actions {
+        display: flex;
+        align-items: center;
+      }
+
+      .topbar {
+        justify-content: space-between;
+        margin-bottom: 70px;
+      }
+
+      .brand {
+        gap: 10px;
+        color: #24352f;
+        font-size: 15px;
+        font-weight: 750;
+        letter-spacing: -0.04em;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 30px;
+        height: 30px;
+        place-items: center;
+        border-radius: 10px;
+        background: #244b3b;
+        color: #d7edbd;
+        font-size: 16px;
+      }
+
+      .top-note {
+        color: #78817b;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .intro {
+        max-width: 680px;
+        margin: 0 auto 38px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        justify-content: center;
+        gap: 8px;
+        margin-bottom: 15px;
+        color: #587a50;
+        font-size: 11px;
+        font-weight: 750;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 19px;
+        height: 1px;
+        background: #8ba37d;
+        content: "";
+      }
+
+      h1 {
+        margin: 0;
+        color: #20342c;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(42px, 6vw, 66px);
+        font-weight: 500;
+        letter-spacing: -0.055em;
+        line-height: 1.04;
+      }
+
+      .intro p {
+        margin: 17px 0 0;
+        color: #748078;
+        font-size: 15px;
+        line-height: 1.65;
+      }
+
+      .workspace {
+        display: grid;
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 18px;
+        align-items: stretch;
+      }
+
+      .panel {
+        min-width: 0;
+        border: 1px solid #e6e7dd;
+        border-radius: 20px;
+        background: rgb(255 255 255 / 78%);
+        box-shadow: 0 12px 40px rgb(46 57 45 / 5%);
+      }
+
+      .input-panel {
+        display: flex;
+        flex-direction: column;
+        padding: 23px;
+      }
+
+      .section-heading {
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 17px;
+      }
+
+      h2 {
+        margin: 0;
+        color: #35433c;
+        font-size: 13px;
+        font-weight: 750;
+        letter-spacing: -0.01em;
+      }
+
+      .word-count {
+        color: #929b93;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+
+      textarea {
+        width: 100%;
+        min-height: 276px;
+        flex: 1;
+        resize: vertical;
+        padding: 15px;
+        border: 1px solid #e4e8df;
+        border-radius: 12px;
+        outline: none;
+        background: #fbfcf9;
+        color: #3d4942;
+        font-size: 14px;
+        line-height: 1.7;
+        transition: border-color 160ms ease, box-shadow 160ms ease;
+      }
+
+      textarea:focus {
+        border-color: #83a66f;
+        box-shadow: 0 0 0 3px rgb(131 166 111 / 15%);
+      }
+
+      textarea::placeholder {
+        color: #a4aca4;
+      }
+
+      .input-hint {
+        margin: 12px 1px 0;
+        color: #9aa198;
+        font-size: 11px;
+        line-height: 1.5;
+      }
+
+      .reader-panel {
+        display: flex;
+        flex-direction: column;
+        min-height: 410px;
+        padding: 23px;
+        background: #fff;
+      }
+
+      .reader-panel .section-heading {
+        margin-bottom: 0;
+      }
+
+      .live-indicator {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        color: #929b93;
+        font-size: 11px;
+      }
+
+      .live-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #c6ccc4;
+      }
+
+      .live-indicator[data-playing="true"] {
+        color: #62844e;
+      }
+
+      .live-indicator[data-playing="true"] .live-dot {
+        background: #8da969;
+        box-shadow: 0 0 0 3px rgb(141 169 105 / 15%);
+      }
+
+      .reading-window {
+        position: relative;
+        display: grid;
+        min-height: 220px;
+        flex: 1;
+        place-items: center;
+        overflow: hidden;
+      }
+
+      .reading-window::before,
+      .reading-window::after {
+        position: absolute;
+        top: 50%;
+        width: 30px;
+        height: 1px;
+        background: #e9ece5;
+        content: "";
+      }
+
+      .reading-window::before {
+        left: 18px;
+      }
+
+      .reading-window::after {
+        right: 18px;
+      }
+
+      .focus-mark {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 2px;
+        height: 14px;
+        transform: translate(-50%, -39px);
+        border-radius: 2px;
+        background: #94ae78;
+      }
+
+      .current-word {
+        max-width: calc(100% - 96px);
+        margin: 12px 0 0;
+        overflow: hidden;
+        color: #24372f;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(32px, 5vw, 52px);
+        font-weight: 500;
+        letter-spacing: -0.045em;
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+
+      .reading-window[data-active="true"] .current-word {
+        animation: arrive 120ms ease-out;
+      }
+
+      @keyframes arrive {
+        from {
+          opacity: 0.45;
+          transform: translateY(3px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .reader-footer {
+        justify-content: space-between;
+        gap: 16px;
+        margin: 0 4px 19px;
+        color: #8d968d;
+        font-size: 11px;
+      }
+
+      .progress-track {
+        height: 3px;
+        overflow: hidden;
+        border-radius: 3px;
+        background: #edf0e9;
+      }
+
+      .progress-fill {
+        width: 0;
+        height: 100%;
+        border-radius: inherit;
+        background: #8ba66d;
+        transition: width 180ms ease;
+      }
+
+      .controls {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 21px;
+        align-items: end;
+        padding-top: 20px;
+      }
+
+      .range-heading {
+        justify-content: space-between;
+        margin-bottom: 11px;
+        color: #78837a;
+        font-size: 11px;
+      }
+
+      .range-heading output {
+        color: #415047;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      input[type="range"] {
+        width: 100%;
+        height: 4px;
+        margin: 0;
+        appearance: none;
+        border-radius: 4px;
+        outline: none;
+        background: #e9ede5;
+        accent-color: #6f8d59;
+        cursor: pointer;
+      }
+
+      input[type="range"]::-webkit-slider-thumb {
+        width: 14px;
+        height: 14px;
+        appearance: none;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        background: #6f8d59;
+        box-shadow: 0 0 0 1px #6f8d59;
+      }
+
+      input[type="range"]::-moz-range-thumb {
+        width: 11px;
+        height: 11px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        background: #6f8d59;
+        box-shadow: 0 0 0 1px #6f8d59;
+      }
+
+      .actions {
+        gap: 8px;
+      }
+
+      button {
+        min-height: 38px;
+        padding: 0 14px;
+        border: 1px solid transparent;
+        border-radius: 9px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 150ms ease, transform 150ms ease, border-color 150ms ease;
+      }
+
+      button:hover:not(:disabled) {
+        transform: translateY(-1px);
+      }
+
+      button:focus-visible {
+        outline: 3px solid rgb(131 166 111 / 36%);
+        outline-offset: 2px;
+      }
+
+      button:disabled {
+        cursor: not-allowed;
+        opacity: 0.45;
+      }
+
+      .primary-button {
+        background: #284b3c;
+        color: #fff;
+      }
+
+      .primary-button:hover:not(:disabled) {
+        background: #1e3e31;
+      }
+
+      .secondary-button {
+        border-color: #e4e8df;
+        background: #fff;
+        color: #536157;
+      }
+
+      .secondary-button:hover:not(:disabled) {
+        border-color: #cdd7c7;
+        background: #f8faf6;
+      }
+
+      @media (max-width: 860px) {
+        .page {
+          width: min(600px, calc(100% - 32px));
+          padding-top: 20px;
+        }
+
+        .topbar {
+          margin-bottom: 52px;
+        }
+
+        .workspace {
+          grid-template-columns: 1fr;
+        }
+
+        .input-panel {
+          min-height: 340px;
+        }
+
+        .reader-panel {
+          min-height: 390px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .page {
+          width: calc(100% - 24px);
+        }
+
+        .top-note {
+          font-size: 10px;
+        }
+
+        .intro {
+          margin-bottom: 27px;
+        }
+
+        .intro p {
+          font-size: 13px;
+        }
+
+        .input-panel,
+        .reader-panel {
+          padding: 18px;
+        }
+
+        .controls {
+          grid-template-columns: 1fr;
+          gap: 19px;
+        }
+
+        .actions {
+          justify-content: flex-end;
+        }
+
+        .current-word {
+          font-size: 38px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">S</span> Scroll</div>
+        <div class="top-note">A quieter way to read</div>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow">Focused reading</div>
+        <h1 id="page-title">Read at the speed<br>of thought.</h1>
+        <p>One word at a time. Less eye travel, more room to think.<br>Paste something worth reading to get started.</p>
+      </section>
+
+      <section class="workspace" aria-label="Fast reader">
+        <div class="panel input-panel">
+          <div class="section-heading">
+            <h2 id="text-label">Your text</h2>
+            <span class="word-count" id="word-count">0 words</span>
+          </div>
+          <textarea id="source-text" aria-labelledby="text-label" placeholder="Paste an article, a chapter, or a few lines you want to remember…"></textarea>
+          <p class="input-hint">Your text stays right here in your browser.</p>
+        </div>
+
+        <div class="panel reader-panel">
+          <div class="section-heading">
+            <h2>Reading room</h2>
+            <span class="live-indicator" id="live-indicator" data-playing="false"><span class="live-dot" aria-hidden="true"></span><span id="reading-status">Ready when you are</span></span>
+          </div>
+          <div class="reading-window" id="reading-window" data-active="false">
+            <span class="focus-mark" aria-hidden="true"></span>
+            <p class="current-word" id="current-word" aria-live="polite">Your next idea starts here</p>
+          </div>
+          <div class="reader-footer">
+            <span id="position">0 / 0 words</span>
+            <span id="time-remaining">— min left</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="controls">
+            <div>
+              <label class="range-heading" for="speed">
+                <span>Reading speed</span>
+                <output id="speed-output" for="speed">300 WPM</output>
+              </label>
+              <input id="speed" type="range" min="100" max="800" step="25" value="300">
+            </div>
+            <div class="actions">
+              <button class="secondary-button" id="reset-button" type="button" disabled>Start over</button>
+              <button class="primary-button" id="play-button" type="button" disabled>Start reading</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const sourceText = document.querySelector("#source-text");
+      const wordCount = document.querySelector("#word-count");
+      const speed = document.querySelector("#speed");
+      const speedOutput = document.querySelector("#speed-output");
+      const currentWord = document.querySelector("#current-word");
+      const readingWindow = document.querySelector("#reading-window");
+      const readingStatus = document.querySelector("#reading-status");
+      const liveIndicator = document.querySelector("#live-indicator");
+      const position = document.querySelector("#position");
+      const timeRemaining = document.querySelector("#time-remaining");
+      const progressTrack = document.querySelector('[role="progressbar"]');
+      const progressFill = document.querySelector("#progress-fill");
+      const playButton = document.querySelector("#play-button");
+      const resetButton = document.querySelector("#reset-button");
+
+      let words = [];
+      let currentIndex = 0;
+      let timer = null;
+      let isPlaying = false;
+
+      function updateProgress() {
+        const total = words.length;
+        const percent = total ? Math.round((currentIndex / total) * 100) : 0;
+        position.textContent = `${currentIndex} / ${total} words`;
+        timeRemaining.textContent = total
+          ? `${Math.ceil(((total - currentIndex) / Number(speed.value)) * 60)} min left`
+          : "— min left";
+        progressFill.style.width = `${percent}%`;
+        progressTrack.setAttribute("aria-valuenow", String(percent));
+      }
+
+      function setPlaying(playing) {
+        isPlaying = playing;
+        liveIndicator.dataset.playing = String(playing);
+        readingStatus.textContent = playing ? "Reading…" : "Ready when you are";
+        playButton.textContent = playing ? "Pause" : "Start reading";
+        sourceText.disabled = playing;
+        if (playing) {
+          playButton.disabled = false;
+        }
+      }
+
+      function showWord() {
+        if (currentIndex >= words.length) {
+          clearTimeout(timer);
+          timer = null;
+          setPlaying(false);
+          readingStatus.textContent = "Finished — nicely done";
+          currentWord.textContent = "You made it to the end";
+          readingWindow.dataset.active = "false";
+          updateProgress();
+          return;
+        }
+
+        currentWord.textContent = words[currentIndex];
+        readingWindow.dataset.active = "true";
+        currentIndex += 1;
+        updateProgress();
+
+        const word = words[currentIndex - 1];
+        const pause = /[.!?]["')\]]?$/.test(word) ? 2.2 : /[,;:]["')\]]?$/.test(word) ? 1.5 : 1;
+        timer = window.setTimeout(showWord, (60000 / Number(speed.value)) * pause);
+      }
+
+      sourceText.addEventListener("input", () => {
+        words = sourceText.value.trim().split(/\s+/).filter(Boolean);
+        currentIndex = 0;
+        currentWord.textContent = words.length ? "Ready when you are" : "Your next idea starts here";
+        readingWindow.dataset.active = "false";
+        wordCount.textContent = `${words.length} ${words.length === 1 ? "word" : "words"}`;
+        playButton.disabled = words.length === 0;
+        resetButton.disabled = words.length === 0;
+        setPlaying(false);
+        updateProgress();
+      });
+
+      speed.addEventListener("input", () => {
+        speedOutput.textContent = `${speed.value} WPM`;
+        updateProgress();
+      });
+
+      playButton.addEventListener("click", () => {
+        if (isPlaying) {
+          clearTimeout(timer);
+          timer = null;
+          setPlaying(false);
+          readingStatus.textContent = "Paused";
+          return;
+        }
+
+        if (!words.length) {
+          return;
+        }
+
+        if (currentIndex >= words.length) {
+          currentIndex = 0;
+        }
+        setPlaying(true);
+        showWord();
+      });
+
+      resetButton.addEventListener("click", () => {
+        clearTimeout(timer);
+        timer = null;
+        currentIndex = 0;
+        setPlaying(false);
+        readingStatus.textContent = "Ready when you are";
+        currentWord.textContent = words.length ? "Ready when you are" : "Your next idea starts here";
+        readingWindow.dataset.active = "false";
+        updateProgress();
+      });
+    </script>
+  </body>
+</html>
