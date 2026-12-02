@@ -65,8 +65,8 @@ The German and Arabic texts are translations that no native speaker has reviewed
 | **Web** | The full scroll and reader in one HTML file. Works offline. | [`index.html`](index.html) |
 | **Android** | The scroll as an app, with full-screen mode. Select text in any app, tap **Scroll of Wisdom**, and it is read out at 5 words per second. | `ScrollOfWisdom-Android.apk` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
 | **iPhone / iPad** | The scroll as an app. Select text, **Share › Scroll of Wisdom**. | Build from [`ios/`](ios) with Xcode (see below) |
-| **macOS** | Select text anywhere and press **⌃ ⌥ W**. A small window follows the mouse and shows the words. **Esc** closes it. Lives in the menu bar. | `ScrollOfWisdomReader-Mac.zip` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
-| **Windows** | Select text anywhere and press **Ctrl + Alt + W**. Same window at the mouse, **Esc** closes it. Lives in the notification area and starts with Windows. | `ScrollOfWisdomReader.exe` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
+| **macOS** | Select text anywhere and press **⌃ ⌥ W**. A small window follows the mouse and shows the words. **↑ ↓** change the speed, **Space** pauses, **← →** jump by sentence, **R** starts again, **?** shows the keys, **Esc** closes it. Lives in the menu bar. | `ScrollOfWisdomReader-Mac.zip` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
+| **Windows** | Select text anywhere and press **Ctrl + Alt + W**. Same window at the mouse, with the same keys. Lives in the notification area and starts with Windows. | `ScrollOfWisdomReader.exe` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
 | **Linux** | Select text anywhere and press **Ctrl + Alt + W**. A small popup at the pointer shows the words, with keys for speed, pause and sentences. **Esc** closes it. For Wayland desktops such as Hyprland. | Build from [`desktop/linux/`](desktop/linux) (see below) |
 
 ### First start
@@ -127,8 +127,8 @@ logo/               the logo, drawn from code, and every icon size the apps need
 **Scroll of Wisdom** zeigt Text Wort für Wort an einer festen Stelle, damit die Augen stillhalten können. Enthalten ist eine Schriftrolle mit 42 Kapiteln über Wissen und Lebensweisheit, auf Deutsch, Englisch und Arabisch.
 
 - **Handy (Android, iPhone):** die Schriftrolle als App, mit Vollbild. Text in einer anderen App markieren und *Scroll of Wisdom* wählen (Android im Markier-Menü, iPhone über *Teilen*).
-- **Mac:** Text markieren, **Control + Option + W**. Ein kleines Fenster folgt der Maus, 5 Wörter pro Sekunde, **Escape** schließt.
-- **Windows:** Text markieren, **Strg + Alt + W**. Gleiches Fenster, startet mit Windows.
+- **Mac:** Text markieren, **Control + Option + W**. Ein kleines Fenster folgt der Maus, 5 Wörter pro Sekunde, **Pfeil hoch / runter** ändert das Tempo (1 bis 27), **Leertaste** pausiert, **Pfeil links / rechts** springt satzweise, **R** beginnt von vorn, **?** zeigt die Tasten, **Escape** schließt.
+- **Windows:** Text markieren, **Strg + Alt + W**. Gleiches Fenster und gleiche Tasten, startet mit Windows.
 - **Linux (Wayland):** Text markieren, **Strg + Alt + W**. Kleines Fenster am Mauszeiger; Pfeiltasten ändern das Tempo, **Escape** schließt. Wird aus [`desktop/linux/`](desktop/linux) gebaut.
 
 Die fertigen Apps für Android, Mac und Windows liegen unter [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest).
