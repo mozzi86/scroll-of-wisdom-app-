@@ -109,12 +109,12 @@ body.fs .stage::after{content:attr(data-hint);position:absolute;left:0;right:0;b
       <button id="back" type="button" title="Back one sentence (←)">← Sentence</button>
       <button id="fs" type="button">Full screen</button>
       <div class="speed">
-        <span class="num"><span id="wps">40</span> <span class="muted">words/s</span></span>
-        <input id="speed" type="range" min="1" max="60" step="1" value="40" aria-label="Words per second">
-        <span class="muted num" id="wpm">2,400 wpm</span>
+        <span class="num"><span id="wps">27</span> <span class="muted">words/s</span></span>
+        <input id="speed" type="range" min="1" max="27" step="1" value="27" aria-label="Words per second">
+        <span class="muted num" id="wpm">1,620 wpm</span>
       </div>
       <div class="presets" id="presets" aria-label="Speed presets">
-        <button type="button" data-s="5">5</button><button type="button" data-s="10">10</button><button type="button" data-s="20">20</button><button type="button" data-s="40">40</button><button type="button" data-s="60">60</button>
+        <button type="button" data-s="5">5</button><button type="button" data-s="10">10</button><button type="button" data-s="15">15</button><button type="button" data-s="20">20</button><button type="button" data-s="27">27</button>
       </div>
     </div>
     <div class="bar">
@@ -146,7 +146,7 @@ body.fs .stage::after{content:attr(data-hint);position:absolute;left:0;right:0;b
   <details>
     <summary>How fast can a person follow?</summary>
     <div>
-      <p>Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. At 40 the words are visible and almost nothing sticks. A common screen draws 60 pictures per second, so 60 words per second is the ceiling of the hardware.</p>
+      <p>Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. The reader goes up to 27 words per second.</p>
       <p>To find your own limit, switch on Climb and press Play at 5. Stop when the meaning falls apart, then go back two steps. That is your speed today. It rises with practice.</p>
     </div>
   </details>
@@ -875,21 +875,21 @@ en:{title:"Scroll of Wisdom", sub:"One word at a time, at a fixed point. Your ey
   chunk:"Words per flash", breathe:"Pause at full stops", climb:"Climb: +1 word/s every 150 words", keys:"Space plays, ← → move by sentence, ↑ ↓ change speed",
   mode:"Mode", auto:"Auto", light:"Light", dark:"Dark", cons:"Consonants", vowel:"Vowels", pivot:"Focus letter", reset:"Reset colours",
   howT:"How fast can a person follow?",
-  how1:"Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. At 40 the words are visible and almost nothing sticks. A common screen draws 60 pictures per second, so 60 words per second is the ceiling of the hardware.",
+  how1:"Normal reading runs at 4 to 5 words per second. With the eyes held still, most people follow easy prose at 8 to 12. Beyond about 15 you still recognise words, but they stop joining into sentences you remember. The reader goes up to 27 words per second.",
   how2:"To find your own limit, switch on Climb and press Play at 5. Stop when the meaning falls apart, then go back two steps. That is your speed today. It rises with practice.",
   ownT:"Read your own text", ph:"Paste any text here", useOwn:"Read this text", useScroll:"Back to the scroll", yourText:"Your text", left:"left", min:"min", sec:"s"},
 de:{title:"Schriftrolle der Weisheit", sub:"Ein Wort nach dem anderen, an einem festen Punkt. Die Augen bleiben ruhig.", play:"Start", pause:"Pause", back:"← Satz", fs:"Vollbild", fsHint:"Tippen zum Schließen", wps:"Wörter/s", wpm:"Wörter/min",
   chunk:"Wörter pro Einblendung", breathe:"Pause am Satzende", climb:"Steigern: +1 Wort/s alle 150 Wörter", keys:"Leertaste startet, ← → springt satzweise, ↑ ↓ ändert das Tempo",
   mode:"Modus", auto:"Automatisch", light:"Hell", dark:"Dunkel", cons:"Konsonanten", vowel:"Vokale", pivot:"Fokusbuchstabe", reset:"Farben zurücksetzen",
   howT:"Wie schnell kann ein Mensch folgen?",
-  how1:"Normales Lesen läuft mit 4 bis 5 Wörtern pro Sekunde. Mit ruhigen Augen folgen die meisten Menschen einfachem Text bei 8 bis 12. Ab etwa 15 erkennst du die Wörter noch, aber sie fügen sich nicht mehr zu Sätzen, die du behältst. Bei 40 sind die Wörter sichtbar, und fast nichts bleibt hängen. Ein üblicher Bildschirm zeichnet 60 Bilder pro Sekunde, also sind 60 Wörter pro Sekunde die Grenze der Technik.",
+  how1:"Normales Lesen läuft mit 4 bis 5 Wörtern pro Sekunde. Mit ruhigen Augen folgen die meisten Menschen einfachem Text bei 8 bis 12. Ab etwa 15 erkennst du die Wörter noch, aber sie fügen sich nicht mehr zu Sätzen, die du behältst. Der Leser geht bis 27 Wörter pro Sekunde.",
   how2:"Um deine eigene Grenze zu finden, schalte Steigern ein und starte bei 5. Halte an, wenn der Sinn zerfällt, und geh zwei Stufen zurück. Das ist dein Tempo für heute. Mit Übung steigt es.",
   ownT:"Eigenen Text lesen", ph:"Beliebigen Text hier einfügen", useOwn:"Diesen Text lesen", useScroll:"Zurück zur Schriftrolle", yourText:"Dein Text", left:"übrig", min:"min", sec:"s"},
 ar:{title:"لفافة الحكمة", sub:"كلمة واحدة في كل مرة، في نقطة ثابتة. وعيناك لا تتحركان.", play:"تشغيل", pause:"إيقاف", back:"الجملة السابقة", fs:"ملء الشاشة", fsHint:"انقر للإغلاق", wps:"كلمة/ث", wpm:"كلمة/د",
   chunk:"كلمات في كل ومضة", breathe:"وقفة عند نهاية الجملة", climb:"تصاعد: +1 كلمة/ث كل 150 كلمة", keys:"المسافة للتشغيل، ← → للتنقل بين الجمل، ↑ ↓ لتغيير السرعة",
   mode:"الوضع", auto:"تلقائي", light:"فاتح", dark:"داكن", cons:"الحروف الصامتة", vowel:"حروف المد", pivot:"حرف التركيز", reset:"إعادة الألوان",
   howT:"ما أقصى سرعة يستطيع الإنسان متابعتها؟",
-  how1:"القراءة العادية تجري بأربع إلى خمس كلمات في الثانية. ومع ثبات العينين يتابع معظم الناس النص السهل بثماني إلى اثنتي عشرة كلمة. وبعد نحو خمس عشرة تبقى الكلمات مقروءة، لكنها لا تجتمع في جمل تبقى في الذاكرة. وعند الأربعين ترى الكلمات ولا يعلق منها شيء تقريبا. الشاشة المعتادة ترسم ستين صورة في الثانية، فستون كلمة في الثانية هي حد الجهاز.",
+  how1:"القراءة العادية تجري بأربع إلى خمس كلمات في الثانية. ومع ثبات العينين يتابع معظم الناس النص السهل بثماني إلى اثنتي عشرة كلمة. وبعد نحو خمس عشرة تبقى الكلمات مقروءة، لكنها لا تجتمع في جمل تبقى في الذاكرة. ويصل القارئ إلى سبع وعشرين كلمة في الثانية.",
   how2:"لتعرف حدك أنت، شغل التصاعد وابدأ من خمس كلمات. توقف حين يضيع المعنى، ثم ارجع درجتين. تلك سرعتك اليوم. وهي ترتفع بالتمرين.",
   ownT:"اقرأ نصك أنت", ph:"الصق أي نص هنا", useOwn:"اقرأ هذا النص", useScroll:"العودة إلى اللفافة", yourText:"نصك", left:"متبقية", min:"د", sec:"ث"}
 };
@@ -901,7 +901,7 @@ const store = { get(k,d){ try{ const v=localStorage.getItem('sow.'+k); return v=
                 set(k,v){ try{ localStorage.setItem('sow.'+k,v) }catch(e){} } };
 
 let tokens=[], chapters=[], pos=0, playing=false, isOwn=false;
-let wps=+store.get('wps',40)||40, chunk=+store.get('chunk',1)||1;
+let wps=+store.get('wps',27)||27, chunk=+store.get('chunk',1)||1;
 let acc=0, last=0, curDelay=0, curCount=1, sinceStart=0, climbCount=0, raf=0, tmr=0, visibleAtPlay=true, lock=null, dirty=false;
 
 function build(doc){
@@ -970,7 +970,7 @@ window.exitFs=exitFs;
 // full screen, at 5 words per second, without changing the saved speed.
 window.readExternal=function(text){ text=(text||'').trim(); if(!text) return; stop(); if(fsOn) exitFs(); isOwn=true;
   build([{t:T('yourText'),p:text.split(/\n+/).map(x=>x.trim()).filter(Boolean)}]);
-  const saved=store.get('wps',40); setSpeed(5); store.set('wps',saved);
+  const saved=store.get('wps',27); setSpeed(5); store.set('wps',saved);
   let first=0; while(first<tokens.length-1 && tokens[first].title) first++;   // skip the "Your text" heading
   goto(first); enterFs() };
 document.addEventListener('fullscreenchange',()=>{ if(!document.fullscreenElement && fsOn && !window.Android) exitFs() });
@@ -996,7 +996,7 @@ function render(){
 }
 function goto(i){ pos=Math.max(0,Math.min(tokens.length-1,i)); curCount=chunkAt(pos); curDelay=delayFor(pos,curCount); acc=0; render(); if(!isOwn) store.set('pos.'+lang,pos) }
 
-function setSpeed(v){ wps=Math.max(1,Math.min(60,Math.round(v))); $('speed').value=wps; $('wps').textContent=wps; $('wpm').textContent=(wps*60).toLocaleString('en')+' '+T('wpm');
+function setSpeed(v){ wps=Math.max(1,Math.min(27,Math.round(v))); $('speed').value=wps; $('wps').textContent=wps; $('wpm').textContent=(wps*60).toLocaleString('en')+' '+T('wpm');
   document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===wps)); store.set('wps',wps); if(tokens.length){ curDelay=delayFor(pos,curCount); render() } }
 
 // The loop is driven by animation frames, with a timer as a second driver for viewers where frames never fire.
@@ -1010,7 +1010,7 @@ function frame(){
     acc-=curDelay;
     if(pos+curCount>=tokens.length){ stop(); dirty=true; break }
     pos+=curCount; sinceStart+=curCount; climbCount+=curCount;
-    if($('climb').checked && climbCount>=150){ climbCount=0; if(wps<60) setSpeed(wps+1) }
+    if($('climb').checked && climbCount>=150){ climbCount=0; if(wps<27) setSpeed(wps+1) }
     curCount=chunkAt(pos); curDelay=delayFor(pos,curCount); dirty=true;
   }
   if(dirty){ render(); dirty=false }

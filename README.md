@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Read with your eyes held still.</b><br>
-  One word at a time, at a fixed point, from 1 to 60 words per second.<br>
+  One word at a time, at a fixed point, from 1 to 27 words per second.<br>
   A 42-chapter scroll of human knowledge in English, German and Arabic, plus a reader for any text you select.
 </p>
 
@@ -33,15 +33,14 @@ Normal reading spends much of its time moving the eyes from word to word. Scroll
 - **Focus letter.** Every word is lined up on a highlighted letter between two tick marks, the point where the eye recognises a word fastest.
 - **Coloured letters.** Consonants, vowels and the focus letter each have their own colour, chosen separately for light and dark mode.
 - **Natural rhythm.** Full stops, commas and new paragraphs get a short extra pause, and long words stay a little longer.
-- **Your pace.** 1 to 60 words per second. *Climb* raises the speed by one word per second every 150 words, to find where meaning starts to fall apart.
+- **Your pace.** 1 to 27 words per second. *Climb* raises the speed by one word per second every 150 words, to find where meaning starts to fall apart.
 
 | Words per second | What it feels like |
 |---:|---|
 | 4–5 | Normal reading speed |
 | 8–12 | Most people still follow easy prose with the eyes held still |
 | ~15 | Words are recognised, but stop joining into sentences you remember |
-| 40 | Words are visible, almost nothing sticks |
-| 60 | A 60 Hz screen draws one word per frame: the hardware limit |
+| 27 | The top speed of the reader |
 
 ## The scroll
 
