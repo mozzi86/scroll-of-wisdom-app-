@@ -1,0 +1,12 @@
+{
+  "No text is selected.": "Es ist kein Text markiert.",
+  "The selection could not be read. Is wl-clipboard installed?": "Die Markierung konnte nicht gelesen werden. Ist wl-clipboard installiert?",
+  "Paused": "Pausiert",
+  "%1 words per second": "%1 Wörter pro Sekunde",
+  "close": "schließen",
+  "pause": "Pause",
+  "again": "von vorn",
+  "speed": "Tempo",
+  "sentence": "Satz",
+  "keys": "Tasten"
+}

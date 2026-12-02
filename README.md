@@ -67,14 +67,16 @@ The German and Arabic texts are translations that no native speaker has reviewed
 | **iPhone / iPad** | The scroll as an app. Select text, **Share › Scroll of Wisdom**. | Build from [`ios/`](ios) with Xcode (see below) |
 | **macOS** | Select text anywhere and press **⌃ ⌥ W**. A small window follows the mouse and shows the words. **Esc** closes it. Lives in the menu bar. | `ScrollOfWisdomReader-Mac.zip` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
 | **Windows** | Select text anywhere and press **Ctrl + Alt + W**. Same window at the mouse, **Esc** closes it. Lives in the notification area and starts with Windows. | `ScrollOfWisdomReader.exe` from [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest) |
+| **Linux** | Select text anywhere and press **Ctrl + Alt + W**. A small popup at the pointer shows the words, with keys for speed, pause and sentences. **Esc** closes it. For Wayland desktops such as Hyprland. | Build from [`desktop/linux/`](desktop/linux) (see below) |
 
 ### First start
 
 - **Android:** allow installing from this source when asked. Requires Android 10 or newer.
 - **macOS:** the app is not notarised by Apple. Right-click it › **Open** › **Open** the first time. For ⌃⌥W, allow it once under *System Settings › Privacy & Security › Accessibility*.
 - **Windows:** the exe is not signed. If SmartScreen appears: **More info** › **Run anyway**.
+- **Linux:** bind a key to the `wisdom` command in your compositor; [`desktop/linux/README.md`](desktop/linux/README.md) has the line for Hyprland.
 
-The desktop readers copy your selection with a simulated copy command and put your previous clipboard text back afterwards. Images on the clipboard are not restored.
+The macOS and Windows readers copy your selection with a simulated copy command and put your previous clipboard text back afterwards. Images on the clipboard are not restored. The Linux reader reads the selection directly and leaves the clipboard alone.
 
 ## Build it yourself
 
@@ -92,6 +94,9 @@ desktop/windows/build-on-mac.sh
 # or on Windows itself, with the compiler that ships with Windows:
 desktop/windows/build.bat
 
+# Linux: needs Qt 6 (base, declarative, wayland), layer-shell-qt and wl-clipboard
+desktop/linux/bin/build      # or bin/install, which builds an Arch package and installs it
+
 # iPhone: needs Xcode, your Apple team ID in ios/team.local, and the phone connected
 ios/build.sh device
 ```
@@ -107,6 +112,7 @@ android/            WebView wrapper with full-screen mode and the "process text"
 ios/                SwiftUI + WKWebView app with a share extension
 desktop/mac/        menu bar reader (Swift, AppKit)
 desktop/windows/    tray reader (C#, WinForms, .NET Framework 4.8)
+desktop/linux/      popup reader for Wayland (C++, Qt Quick, layer shell)
 logo/               the logo, drawn from code, and every icon size the apps need
 ```
 
@@ -123,5 +129,6 @@ logo/               the logo, drawn from code, and every icon size the apps need
 - **Handy (Android, iPhone):** die Schriftrolle als App, mit Vollbild. Text in einer anderen App markieren und *Scroll of Wisdom* wählen (Android im Markier-Menü, iPhone über *Teilen*).
 - **Mac:** Text markieren, **Control + Option + W**. Ein kleines Fenster folgt der Maus, 5 Wörter pro Sekunde, **Escape** schließt.
 - **Windows:** Text markieren, **Strg + Alt + W**. Gleiches Fenster, startet mit Windows.
+- **Linux (Wayland):** Text markieren, **Strg + Alt + W**. Kleines Fenster am Mauszeiger; Pfeiltasten ändern das Tempo, **Escape** schließt. Wird aus [`desktop/linux/`](desktop/linux) gebaut.
 
-Die fertigen Apps liegen unter [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest).
+Die fertigen Apps für Android, Mac und Windows liegen unter [Releases](https://github.com/mozzi86/scroll-of-wisdom-app-/releases/latest).

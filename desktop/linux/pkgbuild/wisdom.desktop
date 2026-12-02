@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Wisdom
+Name[de]=Wisdom
+Name[ar]=Wisdom
+Comment=Read the selected text one word at a time, at the pointer
+Comment[de]=Markierten Text Wort für Wort am Mauszeiger lesen
+Comment[ar]=اقرأ النص المحدد كلمة كلمة عند المؤشر
+Exec=wisdom
+Icon=wisdom
+Terminal=false
+Categories=Utility;
+StartupWMClass=wisdom

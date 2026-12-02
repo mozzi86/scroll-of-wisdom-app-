@@ -1,0 +1,12 @@
+{
+  "No text is selected.": "لم يتم تحديد أي نص.",
+  "The selection could not be read. Is wl-clipboard installed?": "تعذرت قراءة النص المحدد. هل wl-clipboard مثبت؟",
+  "Paused": "متوقف مؤقتًا",
+  "%1 words per second": "%1 كلمة في الثانية",
+  "close": "إغلاق",
+  "pause": "إيقاف مؤقت",
+  "again": "من البداية",
+  "speed": "السرعة",
+  "sentence": "جملة",
+  "keys": "المفاتيح"
+}
