@@ -9,62 +9,73 @@
   },
   "title": {
     "en": "Psychology 2e",
-    "de": "Psychologie 2e"
+    "de": "Psychologie 2e",
+    "ar": "علم النفس 2e"
   },
   "cards": [
     {
       "id": "bias",
       "title": {
         "en": "Fast thinking leaves fingerprints",
-        "de": "Schnelles Denken hinterlässt Fingerabdrücke"
+        "de": "Schnelles Denken hinterlässt Fingerabdrücke",
+        "ar": "التفكير السريع يترك بصمات"
       },
       "body": {
         "en": "Introductory psychology describes a mind that saves effort with shortcuts. Those shortcuts are useful and also biased. We notice evidence that fits a belief and underweight evidence that does not. We judge likelihood by how easily an example comes to mind. We explain other people's acts as character and our own acts as circumstances. None of this means the mind is broken. It means first impressions need a second pass. A simple defence is to ask what would change your view, and to look for that fact on purpose.",
-        "de": "Die einführende Psychologie beschreibt einen Geist, der mit Abkürzungen Mühe spart. Diese Abkürzungen sind nützlich und zugleich verzerrt. Wir bemerken Belege, die zu einer Überzeugung passen, und gewichten Belege darunter, die das nicht tun. Wahrscheinlichkeit schätzen wir danach, wie leicht uns ein Beispiel einfällt. Die Taten anderer erklären wir als Charakter, die eigenen als Umstände. Das heißt nicht, der Geist sei kaputt. Es heißt, erste Eindrücke brauchen einen zweiten Durchgang. Eine einfache Abwehr ist zu fragen, was deine Sicht ändern würde, und genau diese Tatsache mit Absicht zu suchen."
+        "de": "Die einführende Psychologie beschreibt einen Geist, der mit Abkürzungen Mühe spart. Diese Abkürzungen sind nützlich und zugleich verzerrt. Wir bemerken Belege, die zu einer Überzeugung passen, und gewichten Belege darunter, die das nicht tun. Wahrscheinlichkeit schätzen wir danach, wie leicht uns ein Beispiel einfällt. Die Taten anderer erklären wir als Charakter, die eigenen als Umstände. Das heißt nicht, der Geist sei kaputt. Es heißt, erste Eindrücke brauchen einen zweiten Durchgang. Eine einfache Abwehr ist zu fragen, was deine Sicht ändern würde, und genau diese Tatsache mit Absicht zu suchen.",
+        "ar": "يصف علم النفس التمهيدي عقلا يوفر الجهد باختصارات. تلك الاختصارات نافعة ومنحازة أيضا. نلاحظ الدليل الذي يوافق اعتقادا ونبخس الدليل الذي لا يوافقه. ونحكم على الاحتمال بسهولة حضور مثال في الذهن. ونفسر أفعال الآخرين طبعا وأفعالنا ظروفا. لا يعني هذا أن العقل مكسور. يعني أن الانطباعات الأولى تحتاج مرورا ثانيا. دفاع بسيط أن تسأل ما الذي سيغير رأيك، وأن تبحث عن تلك الواقعة عن قصد."
       }
     },
     {
       "id": "memory",
       "title": {
         "en": "Memory rebuilds, it does not replay",
-        "de": "Gedächtnis baut neu, es spielt nicht ab"
+        "de": "Gedächtnis baut neu, es spielt nicht ab",
+        "ar": "الذاكرة تعيد البناء ولا تعيد العرض"
       },
       "body": {
         "en": "Memory is not a video file. Encoding is selective, storage changes over time, and retrieval rebuilds the scene from pieces plus expectation. That is why confident recollection can still be wrong, and why leading questions can plant details that later feel remembered. Sleep, spacing, and retrieval practice help because they strengthen useful traces. Cramming feels productive and fades quickly. If you need a fact later, close the notes and try to pull it out. The strain of recall is part of the learning, not a sign that learning failed.",
-        "de": "Gedächtnis ist keine Videodatei. Das Einspeichern ist auswählend, das Speichern verändert sich mit der Zeit, und das Abrufen baut die Szene aus Stücken plus Erwartung neu. Darum kann selbstsichere Erinnerung trotzdem falsch sein, und darum können Suggestivfragen Einzelheiten pflanzen, die sich später wie Erinnerung anfühlen. Schlaf, Verteilung und Abrufübung helfen, weil sie nützliche Spuren stärken. Pauken fühlt sich produktiv an und verblasst schnell. Brauchst du eine Tatsache später, schließ die Notizen und versuche, sie hervorzuholen. Die Anstrengung des Erinnerns ist Teil des Lernens, kein Zeichen, dass das Lernen gescheitert ist."
+        "de": "Gedächtnis ist keine Videodatei. Das Einspeichern ist auswählend, das Speichern verändert sich mit der Zeit, und das Abrufen baut die Szene aus Stücken plus Erwartung neu. Darum kann selbstsichere Erinnerung trotzdem falsch sein, und darum können Suggestivfragen Einzelheiten pflanzen, die sich später wie Erinnerung anfühlen. Schlaf, Verteilung und Abrufübung helfen, weil sie nützliche Spuren stärken. Pauken fühlt sich produktiv an und verblasst schnell. Brauchst du eine Tatsache später, schließ die Notizen und versuche, sie hervorzuholen. Die Anstrengung des Erinnerns ist Teil des Lernens, kein Zeichen, dass das Lernen gescheitert ist.",
+        "ar": "الذاكرة ليست ملف فيديو. الترميز انتقائي، والتخزين يتغير مع الزمن، والاسترجاع يعيد بناء المشهد من قطع مع التوقع. لذلك قد تكون الذكرى الواثقة خاطئة مع ذلك، ولذلك تستطيع الأسئلة الموحية أن تزرع تفاصيل تشعر لاحقا أنها متذكرة. النوم والتباعد وممارسة الاسترجاع تعين لأنها تقوي الآثار النافعة. الحشو يبدو منتجا ويبهت سريعا. إذا احتجت واقعة لاحقا فأغلق الملاحظات وحاول إخراجها. مشقة التذكر جزء من التعلم، لا علامة أن التعلم فشل."
       }
     },
     {
       "id": "learning",
       "title": {
         "en": "Practice needs feedback and spacing",
-        "de": "Übung braucht Rückmeldung und Abstand"
+        "de": "Übung braucht Rückmeldung und Abstand",
+        "ar": "التمرين يحتاج تغذية راجعة وتباعدا"
       },
       "body": {
         "en": "Learning research in the textbook converges on a few sturdy habits. Distributed practice beats a single long session. Mixing problem types feels harder and transfers better. Feedback works when it is specific and soon enough to guide the next try. Passive rereading creates familiarity, which the mind mistakes for mastery. Teaching an idea to someone else exposes the holes. These findings are humble and powerful. They turn studying from a mood into a method: retrieve, space, mix, check, and sleep.",
-        "de": "Die Lernforschung im Lehrbuch läuft auf wenige feste Gewohnheiten hinaus. Verteiltes Üben schlägt eine einzige lange Sitzung. Gemischte Aufgabentypen fühlen sich schwerer an und übertragen sich besser. Rückmeldung wirkt, wenn sie genau ist und früh genug kommt, um den nächsten Versuch zu führen. Passives Wiederlesen erzeugt Vertrautheit, die der Geist mit Können verwechselt. Eine Idee jemand anderem zu erklären, legt die Löcher frei. Diese Befunde sind bescheiden und stark. Sie machen aus dem Lernen eine Methode statt einer Stimmung: abrufen, verteilen, mischen, prüfen und schlafen."
+        "de": "Die Lernforschung im Lehrbuch läuft auf wenige feste Gewohnheiten hinaus. Verteiltes Üben schlägt eine einzige lange Sitzung. Gemischte Aufgabentypen fühlen sich schwerer an und übertragen sich besser. Rückmeldung wirkt, wenn sie genau ist und früh genug kommt, um den nächsten Versuch zu führen. Passives Wiederlesen erzeugt Vertrautheit, die der Geist mit Können verwechselt. Eine Idee jemand anderem zu erklären, legt die Löcher frei. Diese Befunde sind bescheiden und stark. Sie machen aus dem Lernen eine Methode statt einer Stimmung: abrufen, verteilen, mischen, prüfen und schlafen.",
+        "ar": "تجتمع أبحاث التعلم في الكتاب على عادات قليلة ثابتة. الممارسة الموزعة تهزم جلسة طويلة واحدة. خلط أنواع المسائل يبدو أصعب وينتقل أفضل. التغذية الراجعة تعمل حين تكون محددة وقريبة بما يكفي لتوجيه المحاولة التالية. إعادة القراءة السلبية تصنع ألفة يخطئ العقل فيحسبها إتقانا. تعليم فكرة لشخص آخر يكشف الثقوب. هذه النتائج متواضعة وقوية. تحول الدراسة من مزاج إلى منهج: استرجع، وباعد، واخلط، وتحقق، ونم."
       }
     },
     {
       "id": "attention",
       "title": {
         "en": "Attention is a narrow gate",
-        "de": "Aufmerksamkeit ist ein enges Tor"
+        "de": "Aufmerksamkeit ist ein enges Tor",
+        "ar": "الانتباه بوابة ضيقة"
       },
       "body": {
         "en": "The mind cannot fully process every stream at once. Attention selects, and what is not selected often leaves only a thin trace. Multitasking usually means rapid switching, and switching has a cost in errors and time. Stress, hunger, and threat narrow the gate further. The practical lesson is environmental: protect a block of time, put the second screen away, and decide in advance what deserves the gate. Willpower is a poor substitute for a room that does not constantly bid for your eyes.",
-        "de": "Der Geist kann nicht jeden Strom zugleich voll verarbeiten. Aufmerksamkeit wählt aus, und was nicht gewählt wird, hinterlässt oft nur eine dünne Spur. Multitasking heißt meist schnelles Wechseln, und Wechseln kostet Fehler und Zeit. Stress, Hunger und Bedrohung verengen das Tor weiter. Die praktische Lehre ist eine der Umgebung: Schütze einen Zeitblock, leg den zweiten Bildschirm weg und entscheide vorher, was das Tor verdient. Willenskraft ist ein schlechter Ersatz für einen Raum, der nicht ständig um deine Augen bietet."
+        "de": "Der Geist kann nicht jeden Strom zugleich voll verarbeiten. Aufmerksamkeit wählt aus, und was nicht gewählt wird, hinterlässt oft nur eine dünne Spur. Multitasking heißt meist schnelles Wechseln, und Wechseln kostet Fehler und Zeit. Stress, Hunger und Bedrohung verengen das Tor weiter. Die praktische Lehre ist eine der Umgebung: Schütze einen Zeitblock, leg den zweiten Bildschirm weg und entscheide vorher, was das Tor verdient. Willenskraft ist ein schlechter Ersatz für einen Raum, der nicht ständig um deine Augen bietet.",
+        "ar": "لا يستطيع العقل معالجة كل مجرى معالجة كاملة في آن. الانتباه يختار، وما لا يختار كثيرا ما يترك أثرا رقيقا فقط. تعدد المهام يعني عادة تبديلا سريعا، والتبديل له كلفة في الخطأ والوقت. التوتر والجوع والتهديد تضيق البوابة أكثر. الدرس العملي بيئي: احم كتلة من الوقت، وضع الشاشة الثانية بعيدا، وقرر مسبقا ما يستحق البوابة. قوة الإرادة بديل ضعيف لغرفة لا تزايد باستمرار على عينيك."
       }
     },
     {
       "id": "stress",
       "title": {
         "en": "Stress is useful until it stays",
-        "de": "Stress ist nützlich, bis er bleibt"
+        "de": "Stress ist nützlich, bis er bleibt",
+        "ar": "التوتر نافع حتى يبقى"
       },
       "body": {
         "en": "A short stress response prepares the body to act. Heart rate rises, attention narrows, and energy is mobilised. Trouble begins when the alarm does not switch off. Chronic stress taxes sleep, immunity, and judgment. Psychology does not offer a single cure, but it does name levers that help many people: movement, social support, a sense of control over some part of the day, and practices that slow breathing. Naming the stressor is already a small recovery of control. An unnamed pressure tends to colour everything.",
-        "de": "Eine kurze Stressreaktion bereitet den Körper aufs Handeln vor. Der Puls steigt, die Aufmerksamkeit verengt sich, Energie wird bereitgestellt. Ärger beginnt, wenn der Alarm nicht abschaltet. Dauerstress belastet Schlaf, Abwehr und Urteil. Die Psychologie bietet kein einziges Heilmittel, doch sie nennt Hebel, die vielen Menschen helfen: Bewegung, soziale Stütze, ein Gefühl von Kontrolle über einen Teil des Tages und Übungen, die den Atem verlangsamen. Den Auslöser zu benennen, ist schon eine kleine Rückgewinnung von Kontrolle. Ein unbenannter Druck färbt gern alles."
+        "de": "Eine kurze Stressreaktion bereitet den Körper aufs Handeln vor. Der Puls steigt, die Aufmerksamkeit verengt sich, Energie wird bereitgestellt. Ärger beginnt, wenn der Alarm nicht abschaltet. Dauerstress belastet Schlaf, Abwehr und Urteil. Die Psychologie bietet kein einziges Heilmittel, doch sie nennt Hebel, die vielen Menschen helfen: Bewegung, soziale Stütze, ein Gefühl von Kontrolle über einen Teil des Tages und Übungen, die den Atem verlangsamen. Den Auslöser zu benennen, ist schon eine kleine Rückgewinnung von Kontrolle. Ein unbenannter Druck färbt gern alles.",
+        "ar": "استجابة التوتر القصيرة تهيئ الجسد للعمل. يرتفع النبض، ويضيق الانتباه، وتتعبأ الطاقة. يبدأ الضرر حين لا ينطفئ الإنذار. التوتر المزمن يثقل النوم والمناعة والحكم. لا يقدم علم النفس علاجا واحدا، لكنه يسمي روافع تعين كثيرين: الحركة، والدعم الاجتماعي، وإحساس بالسيطرة على جزء من اليوم، وممارسات تبطئ النفس. تسمية مصدر التوتر استرداد صغير للسيطرة. الضغط غير المسمى يميل إلى تلوين كل شيء."
       }
     }
   ]

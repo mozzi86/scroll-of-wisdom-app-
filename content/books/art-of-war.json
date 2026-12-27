@@ -9,62 +9,73 @@
   },
   "title": {
     "en": "The Art of War",
-    "de": "Die Kunst des Krieges"
+    "de": "Die Kunst des Krieges",
+    "ar": "فن الحرب"
   },
   "cards": [
     {
       "id": "know",
       "title": {
         "en": "Know the ground before you move",
-        "de": "Kenne das Gelände, bevor du dich bewegst"
+        "de": "Kenne das Gelände, bevor du dich bewegst",
+        "ar": "اعرف الأرض قبل أن تتحرك"
       },
       "body": {
         "en": "The book treats conflict as a problem of information. A leader who knows the other side and also knows his own limits can act without gambling the whole store. A leader who knows neither is already late. Knowledge here is plain: numbers, terrain, morale, supply, and timing. Guesswork dressed as confidence is still guesswork. Before a hard contest, map what can be checked and refuse the romance of a blind charge. Strategy begins as seeing. Force is what you use after seeing has done its cheaper work.",
-        "de": "Das Buch behandelt den Konflikt als ein Problem der Information. Wer die andere Seite kennt und auch die eigenen Grenzen, kann handeln, ohne den ganzen Vorrat zu verspielen. Wer keines von beiden kennt, ist schon zu spät. Wissen ist hier schlicht: Zahlen, Gelände, Moral, Nachschub und Zeitpunkt. Vermutung im Gewand der Zuversicht bleibt Vermutung. Vor einem harten Wettstreit kartiere, was sich prüfen lässt, und verweigere die Romantik des blinden Sturms. Strategie beginnt als Sehen. Kraft ist das, was du nutzt, nachdem das Sehen seine billigere Arbeit getan hat."
+        "de": "Das Buch behandelt den Konflikt als ein Problem der Information. Wer die andere Seite kennt und auch die eigenen Grenzen, kann handeln, ohne den ganzen Vorrat zu verspielen. Wer keines von beiden kennt, ist schon zu spät. Wissen ist hier schlicht: Zahlen, Gelände, Moral, Nachschub und Zeitpunkt. Vermutung im Gewand der Zuversicht bleibt Vermutung. Vor einem harten Wettstreit kartiere, was sich prüfen lässt, und verweigere die Romantik des blinden Sturms. Strategie beginnt als Sehen. Kraft ist das, was du nutzt, nachdem das Sehen seine billigere Arbeit getan hat.",
+        "ar": "يعامل الكتاب الصراع مسألة معلومات. القائد الذي يعرف الطرف الآخر ويعرف حدوده هو يستطيع أن يعمل دون أن يقامر بالمخزون كله. ومن لا يعرف أيا منهما قد تأخر أصلا. المعرفة هنا واضحة: الأعداد والتضاريس والمعنويات والإمداد والتوقيت. التخمين في ثوب الثقة يبقى تخمينا. قبل نزال صعب ارسم ما يمكن التحقق منه وارفض رومانسية الاندفاع الأعمى. الاستراتيجية تبدأ رؤية. والقوة ما تستخدمه بعد أن تؤدي الرؤية عملها الأرخص."
       }
     },
     {
       "id": "win-cheap",
       "title": {
         "en": "The cheapest victory is the one that avoids ruin",
-        "de": "Der billigste Sieg vermeidet den Ruin"
+        "de": "Der billigste Sieg vermeidet den Ruin",
+        "ar": "أرخص نصر هو الذي يتجنب الخراب"
       },
       "body": {
         "en": "Sun Tzu ranks outcomes. Breaking the other side's plan can be better than breaking its army. A long struggle drains both camps, even the one that later claims a win. The practical lesson travels well beyond battlefields: do not spend a fortune of time, trust, and health to prove a point that a cleaner move could settle. Seek the position where the contest becomes unnecessary or brief. Pride likes a loud clash. Strategy likes a result that leaves you able to work the next day.",
-        "de": "Sun Tzu ordnet die Ergebnisse. Den Plan der anderen Seite zu brechen kann besser sein, als ihr Heer zu brechen. Ein langer Kampf zehrt beide Lager aus, auch das, das später den Sieg beansprucht. Die praktische Lehre reicht weit über Schlachtfelder hinaus: Gib kein Vermögen an Zeit, Vertrauen und Gesundheit aus, um einen Punkt zu beweisen, den ein klarerer Zug klären könnte. Suche die Lage, in der der Wettstreit unnötig oder kurz wird. Stolz mag den lauten Zusammenstoß. Strategie mag ein Ergebnis, nach dem du am nächsten Tag noch arbeiten kannst."
+        "de": "Sun Tzu ordnet die Ergebnisse. Den Plan der anderen Seite zu brechen kann besser sein, als ihr Heer zu brechen. Ein langer Kampf zehrt beide Lager aus, auch das, das später den Sieg beansprucht. Die praktische Lehre reicht weit über Schlachtfelder hinaus: Gib kein Vermögen an Zeit, Vertrauen und Gesundheit aus, um einen Punkt zu beweisen, den ein klarerer Zug klären könnte. Suche die Lage, in der der Wettstreit unnötig oder kurz wird. Stolz mag den lauten Zusammenstoß. Strategie mag ein Ergebnis, nach dem du am nächsten Tag noch arbeiten kannst.",
+        "ar": "يرتب سون تزو النتائج. كسر خطة الطرف الآخر قد يكون أفضل من كسر جيشه. الصراع الطويل يستنزف المعسكرين، حتى الذي يدعي النصر لاحقا. الدرس العملي يتجاوز ساحات القتال: لا تنفق ثروة من الوقت والثقة والصحة لتثبت نقطة كان يمكن لخطوة أنظف أن تحسمها. اطلب الموضع الذي يصير فيه النزال غير لازم أو قصيرا. الكبرياء يحب الصدام العالي. والاستراتيجية تحب نتيجة تتركك قادرا على العمل في اليوم التالي."
       }
     },
     {
       "id": "form",
       "title": {
         "en": "Stay formless until the moment is clear",
-        "de": "Bleib formlos, bis der Moment klar ist"
+        "de": "Bleib formlos, bis der Moment klar ist",
+        "ar": "ابق بلا شكل حتى يتضح الوقت"
       },
       "body": {
         "en": "A rigid plan is easy to read and easy to trap. The text praises a force that can change shape: hold when the ground is poor, move when the opening appears, and avoid becoming predictable. In ordinary work the same habit helps. Keep options, keep reserves, and do not announce every intention to people who gain by blocking you. Flexibility is not vagueness. It is the ability to match the real situation instead of defending yesterday's diagram. The person who must always look decisive often becomes the easiest person to outmanoeuvre.",
-        "de": "Ein starrer Plan ist leicht zu lesen und leicht zu fangen. Der Text lobt eine Kraft, die die Gestalt wechseln kann: halten, wenn das Gelände schlecht ist, ziehen, wenn sich die Öffnung zeigt, und vermeiden, berechenbar zu werden. In gewöhnlicher Arbeit hilft dieselbe Gewohnheit. Halte Optionen, halte Reserven und verkünde nicht jede Absicht Leuten, die gewinnen, wenn sie dich blockieren. Beweglichkeit ist keine Unklarheit. Sie ist die Fähigkeit, der wirklichen Lage zu entsprechen, statt das Diagramm von gestern zu verteidigen. Wer immer entschlossen aussehen muss, wird oft am leichtesten ausmanövriert."
+        "de": "Ein starrer Plan ist leicht zu lesen und leicht zu fangen. Der Text lobt eine Kraft, die die Gestalt wechseln kann: halten, wenn das Gelände schlecht ist, ziehen, wenn sich die Öffnung zeigt, und vermeiden, berechenbar zu werden. In gewöhnlicher Arbeit hilft dieselbe Gewohnheit. Halte Optionen, halte Reserven und verkünde nicht jede Absicht Leuten, die gewinnen, wenn sie dich blockieren. Beweglichkeit ist keine Unklarheit. Sie ist die Fähigkeit, der wirklichen Lage zu entsprechen, statt das Diagramm von gestern zu verteidigen. Wer immer entschlossen aussehen muss, wird oft am leichtesten ausmanövriert.",
+        "ar": "الخطة الجامدة سهلة القراءة وسهلة الإيقاع. يمدح النص قوة تستطيع تغيير شكلها: تثبت حين تكون الأرض سيئة، وتتحرك حين تظهر الفتحة، وتتجنب أن تصير متوقعة. في العمل العادي تنفع العادة نفسها. احتفظ بخيارات واحتياط، ولا تعلن كل نية لمن يكسب إذا أعاقك. المرونة ليست غموضا. إنها القدرة على مطابقة الوضع الحقيقي بدل الدفاع عن رسم الأمس. من يجب أن يبدو حاسما دائما يصير غالبا أسهل من يناور حوله."
       }
     },
     {
       "id": "morale",
       "title": {
         "en": "Treat people as the real supply line",
-        "de": "Behandle Menschen als die eigentliche Nachschublinie"
+        "de": "Behandle Menschen als die eigentliche Nachschublinie",
+        "ar": "عامل الناس خط الإمداد الحقيقي"
       },
       "body": {
         "en": "Weapons and walls matter, yet the book keeps returning to the human line. Tired, hungry, or humiliated people do not carry out clever plans. A leader who spends lives carelessly soon has no instrument left. Care here is not softness for its own sake. It is maintenance of the only force that can think. Give clear orders, share hardship, and do not waste courage on empty displays. Morale is a store. You draw on it in the hard hour, so you must fill it in the quiet ones.",
-        "de": "Waffen und Mauern zählen, doch das Buch kehrt immer wieder zur menschlichen Linie zurück. Müde, hungrige oder gedemütigte Menschen führen kluge Pläne nicht aus. Wer Leben achtlos ausgibt, hat bald kein Werkzeug mehr. Fürsorge ist hier keine Sanftheit um ihrer selbst willen. Sie ist Pflege der einzigen Kraft, die denken kann. Gib klare Befehle, teile die Härte und verschwende Mut nicht an leere Schau. Moral ist ein Vorrat. Du greifst in der schweren Stunde darauf zurück, also musst du ihn in den stillen füllen."
+        "de": "Waffen und Mauern zählen, doch das Buch kehrt immer wieder zur menschlichen Linie zurück. Müde, hungrige oder gedemütigte Menschen führen kluge Pläne nicht aus. Wer Leben achtlos ausgibt, hat bald kein Werkzeug mehr. Fürsorge ist hier keine Sanftheit um ihrer selbst willen. Sie ist Pflege der einzigen Kraft, die denken kann. Gib klare Befehle, teile die Härte und verschwende Mut nicht an leere Schau. Moral ist ein Vorrat. Du greifst in der schweren Stunde darauf zurück, also musst du ihn in den stillen füllen.",
+        "ar": "السلاح والأسوار تهم، لكن الكتاب يعود دائما إلى الخط البشري. المتعبون أو الجائعون أو المهانون لا ينفذون خططا ذكية. القائد الذي ينفق الأرواح بلا حساب سرعان ما لا يبقى له أداة. الرعاية هنا ليست ليونة لذاتها. إنها صيانة القوة الوحيدة التي تفكر. أعط أوامر واضحة، وشارك المشقة، ولا تبدد الشجاعة في استعراض فارغ. المعنويات مخزون. تسحب منه في الساعة الصعبة، لذلك يجب أن تملأه في الساعات الهادئة."
       }
     },
     {
       "id": "timing",
       "title": {
         "en": "Wait for the joint, then act cleanly",
-        "de": "Warte auf die Fuge, dann handle klar"
+        "de": "Warte auf die Fuge, dann handle klar",
+        "ar": "انتظر المفصل ثم اعمل بنظافة"
       },
       "body": {
         "en": "Much of the art is patience joined to suddenness. Strike too early and you spend strength on a closed door. Strike too late and the opening belongs to someone else. The trained eye watches for the moment when effort will travel far. In negotiation, craft, and conflict alike, timing is a form of economy. Prepare in the dull hours so that the brief hour does not find you improvising. Then, when the joint is visible, move without theatre. Half-action after a long wait is how good positions are wasted.",
-        "de": "Viel von der Kunst ist Geduld, verbunden mit Plötzlichkeit. Schlägst du zu früh, gibst du Kraft an eine geschlossene Tür. Schlägst du zu spät, gehört die Öffnung jemand anderem. Das geübte Auge wartet auf den Moment, in dem Mühe weit trägt. In Verhandlung, Handwerk und Konflikt gleichermaßen ist Timing eine Form von Sparsamkeit. Bereite dich in den stumpfen Stunden vor, damit die kurze Stunde dich nicht beim Improvisieren findet. Wenn die Fuge sichtbar ist, zieh ohne Theater. Halbes Handeln nach langem Warten ist der Weg, gute Stellungen zu verschwenden."
+        "de": "Viel von der Kunst ist Geduld, verbunden mit Plötzlichkeit. Schlägst du zu früh, gibst du Kraft an eine geschlossene Tür. Schlägst du zu spät, gehört die Öffnung jemand anderem. Das geübte Auge wartet auf den Moment, in dem Mühe weit trägt. In Verhandlung, Handwerk und Konflikt gleichermaßen ist Timing eine Form von Sparsamkeit. Bereite dich in den stumpfen Stunden vor, damit die kurze Stunde dich nicht beim Improvisieren findet. Wenn die Fuge sichtbar ist, zieh ohne Theater. Halbes Handeln nach langem Warten ist der Weg, gute Stellungen zu verschwenden.",
+        "ar": "كثير من الفن صبر مقرون بالمفاجأة. إذا ضربت مبكرا أنفقت القوة على باب مغلق. وإذا ضربت متأخرا صارت الفتحة لغيرك. العين المدربة تراقب اللحظة التي يسافر فيها الجهد بعيدا. في التفاوض والحرفة والصراع على السواء التوقيت شكل من الاقتصاد. استعد في الساعات الباهتة حتى لا تجدك الساعة القصيرة ترتجل. ثم حين يظهر المفصل تحرك بلا مسرح. نصف الفعل بعد انتظار طويل هو طريق إضاعة المواقع الجيدة."
       }
     }
   ]

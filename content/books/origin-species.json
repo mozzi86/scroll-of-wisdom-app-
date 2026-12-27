@@ -9,51 +9,60 @@
   },
   "title": {
     "en": "On the Origin of Species",
-    "de": "Über die Entstehung der Arten"
+    "de": "Über die Entstehung der Arten",
+    "ar": "أصل الأنواع"
   },
   "cards": [
     {
       "id": "variation",
       "title": {
         "en": "Small differences are the raw material",
-        "de": "Kleine Unterschiede sind der Rohstoff"
+        "de": "Kleine Unterschiede sind der Rohstoff",
+        "ar": "الفروق الصغيرة هي المادة الخام"
       },
       "body": {
         "en": "Darwin begins from a fact breeders already knew: offspring are not perfect copies. In the wild, those small differences meet hunger, climate, and rivals. Traits that help a creature leave descendants become more common over many generations. The process needs no foresight. It only keeps what worked well enough in the last round. That is why living forms look designed and still carry odd leftovers. Variation plus inheritance plus unequal survival is a slow engine, and deep time is the fuel that lets the engine redraw a whole lineage.",
-        "de": "Darwin beginnt bei einer Tatsache, die Züchter schon kannten: Nachkommen sind keine vollkommenen Kopien. In der Wildnis treffen diese kleinen Unterschiede auf Hunger, Klima und Rivalen. Merkmale, die einem Geschöpf helfen, Nachkommen zu hinterlassen, werden über viele Generationen häufiger. Der Vorgang braucht keine Voraussicht. Er behält nur, was in der letzten Runde gut genug funktionierte. Darum sehen lebende Formen gestaltet aus und tragen trotzdem seltsame Reste. Variation plus Vererbung plus ungleiches Überleben ist ein langsamer Motor, und tiefe Zeit ist der Brennstoff, mit dem der Motor eine ganze Linie neu zeichnen kann."
+        "de": "Darwin beginnt bei einer Tatsache, die Züchter schon kannten: Nachkommen sind keine vollkommenen Kopien. In der Wildnis treffen diese kleinen Unterschiede auf Hunger, Klima und Rivalen. Merkmale, die einem Geschöpf helfen, Nachkommen zu hinterlassen, werden über viele Generationen häufiger. Der Vorgang braucht keine Voraussicht. Er behält nur, was in der letzten Runde gut genug funktionierte. Darum sehen lebende Formen gestaltet aus und tragen trotzdem seltsame Reste. Variation plus Vererbung plus ungleiches Überleben ist ein langsamer Motor, und tiefe Zeit ist der Brennstoff, mit dem der Motor eine ganze Linie neu zeichnen kann.",
+        "ar": "يبدأ داروين من واقعة عرفها المربون: النسل ليس نسخا كاملة. في البرية تلقى هذه الفروق الصغيرة الجوع والمناخ والمنافسين. الصفات التي تساعد المخلوق على ترك ذرية تصير أكثر شيوعا عبر أجيال كثيرة. العملية لا تحتاج بصيرة مسبقة. إنها تبقي فقط ما نجح بما يكفي في الجولة الأخيرة. لذلك تبدو الأشكال الحية مصممة وتحمل مع ذلك بقايا غريبة. التباين مع الوراثة مع البقاء غير المتساوي محرك بطيء، والزمن العميق هو الوقود الذي يسمح للمحرك بإعادة رسم سلالة كاملة."
       }
     },
     {
       "id": "struggle",
       "title": {
         "en": "Life presses against limits",
-        "de": "Leben drängt gegen Grenzen"
+        "de": "Leben drängt gegen Grenzen",
+        "ar": "الحياة تضغط على الحدود"
       },
       "body": {
         "en": "More young are born than the land can feed. That pressure is not a moral drama. It is arithmetic. Where resources are finite, not every life continues, and the differences among individuals start to matter. Darwin uses the phrase struggle widely: plant against drought, bird against winter, one seed against another for a patch of soil. Seeing this does not require cruelty. It requires honesty about scarcity. Cooperation also evolves, because groups and partners can be a survival tool. The web of life is competition and dependence woven together.",
-        "de": "Es werden mehr Junge geboren, als das Land ernähren kann. Dieser Druck ist kein moralisches Drama. Er ist Arithmetik. Wo Mittel endlich sind, geht nicht jedes Leben weiter, und die Unterschiede zwischen den Einzelnen beginnen zu zählen. Darwin nutzt das Wort Kampf weit: die Pflanze gegen die Dürre, der Vogel gegen den Winter, ein Same gegen den anderen um ein Stück Boden. Das zu sehen verlangt keine Grausamkeit. Es verlangt Ehrlichkeit über Knappheit. Auch Zusammenarbeit entwickelt sich, weil Gruppen und Partner ein Werkzeug des Überlebens sein können. Das Netz des Lebens ist Wettbewerb und Abhängigkeit, ineinander gewoben."
+        "de": "Es werden mehr Junge geboren, als das Land ernähren kann. Dieser Druck ist kein moralisches Drama. Er ist Arithmetik. Wo Mittel endlich sind, geht nicht jedes Leben weiter, und die Unterschiede zwischen den Einzelnen beginnen zu zählen. Darwin nutzt das Wort Kampf weit: die Pflanze gegen die Dürre, der Vogel gegen den Winter, ein Same gegen den anderen um ein Stück Boden. Das zu sehen verlangt keine Grausamkeit. Es verlangt Ehrlichkeit über Knappheit. Auch Zusammenarbeit entwickelt sich, weil Gruppen und Partner ein Werkzeug des Überlebens sein können. Das Netz des Lebens ist Wettbewerb und Abhängigkeit, ineinander gewoben.",
+        "ar": "يولد من الصغار أكثر مما تطعم الأرض. هذا الضغط ليس دراما أخلاقية. إنه حساب. حيث الموارد محدودة لا يستمر كل حي، وتبدأ الفروق بين الأفراد في الأهمية. يستخدم داروين كلمة الصراع استخداما واسعا: النبات ضد الجفاف، والطائر ضد الشتاء، وبذرة ضد أخرى على رقعة تراب. رؤية هذا لا تطلب قسوة. تطلب صدقا بشأن الندرة. التعاون يتطور أيضا، لأن الجماعات والشركاء قد يكونون أداة بقاء. شبكة الحياة تنافس واعتماد منسوجان معا."
       }
     },
     {
       "id": "evidence",
       "title": {
         "en": "Many quiet clues point the same way",
-        "de": "Viele stille Hinweise zeigen in dieselbe Richtung"
+        "de": "Viele stille Hinweise zeigen in dieselbe Richtung",
+        "ar": "أدلة هادئة كثيرة تشير إلى جهة واحدة"
       },
       "body": {
         "en": "Darwin builds the case from several rooms of evidence. Fossils show forms that appear, change, and vanish. Anatomy shows shared plans under different uses, as if a common toolkit had been edited. Geography shows related creatures split by islands and mountains. Embryos briefly echo older stages. None of these clues is a slogan. Together they make separate creation of every species a harder story to keep. The scientific habit on display is patience: collect, compare, and let the pattern become difficult to ignore.",
-        "de": "Darwin baut den Fall aus mehreren Räumen von Belegen. Fossilien zeigen Formen, die erscheinen, sich wandeln und verschwinden. Die Anatomie zeigt gemeinsame Baupläne unter verschiedener Nutzung, als wäre ein gemeinsamer Werkzeugkasten überarbeitet worden. Die Geografie zeigt verwandte Geschöpfe, getrennt durch Inseln und Gebirge. Embryonen hallen kurz ältere Stufen wider. Keiner dieser Hinweise ist ein Slogan. Zusammen machen sie die getrennte Erschaffung jeder Art zu einer schwerer haltbaren Geschichte. Die wissenschaftliche Gewohnheit, die hier sichtbar wird, ist Geduld: sammeln, vergleichen und das Muster schwer ignorierbar werden lassen."
+        "de": "Darwin baut den Fall aus mehreren Räumen von Belegen. Fossilien zeigen Formen, die erscheinen, sich wandeln und verschwinden. Die Anatomie zeigt gemeinsame Baupläne unter verschiedener Nutzung, als wäre ein gemeinsamer Werkzeugkasten überarbeitet worden. Die Geografie zeigt verwandte Geschöpfe, getrennt durch Inseln und Gebirge. Embryonen hallen kurz ältere Stufen wider. Keiner dieser Hinweise ist ein Slogan. Zusammen machen sie die getrennte Erschaffung jeder Art zu einer schwerer haltbaren Geschichte. Die wissenschaftliche Gewohnheit, die hier sichtbar wird, ist Geduld: sammeln, vergleichen und das Muster schwer ignorierbar werden lassen.",
+        "ar": "يبني داروين الحجة من غرف عدة من الأدلة. المستحاثات تظهر أشكالا تظهر وتتغير وتختفي. التشريح يظهر خططا مشتركة تحت استخدامات مختلفة، كأن صندوق أدوات مشتركا قد حرر. الجغرافيا تظهر مخلوقات قريبة فرقتها الجزر والجبال. الأجنة تردد قليلا مراحل أقدم. ليس أي من هذه الأدلة شعارا. معا تجعل الخلق المنفصل لكل نوع قصة أصعب إبقاء. العادة العلمية الظاهرة هنا صبر: اجمع، وقارن، ودع النمط يصير صعب التجاهل."
       }
     },
     {
       "id": "no-ladder",
       "title": {
         "en": "There is no throne at the top",
-        "de": "Es gibt keinen Thron an der Spitze"
+        "de": "Es gibt keinen Thron an der Spitze",
+        "ar": "لا عرش في القمة"
       },
       "body": {
         "en": "Evolution is not a staircase with humans on the last step. Fitness means fitting a place and a time. A bacterium can be superbly fitted and still be simple. A complex animal can vanish when the climate turns. Darwin's picture removes the comfort of a destined rank and replaces it with kinship. We are one branch among many, related to the oak and the whale by history, not by a ladder of worth. That view can humble vanity and also deepen care: the living world is family, not a warehouse built for one species.",
-        "de": "Evolution ist keine Treppe mit dem Menschen auf der letzten Stufe. Fitness heißt, zu einem Ort und einer Zeit zu passen. Ein Bakterium kann hervorragend passen und trotzdem einfach sein. Ein komplexes Tier kann verschwinden, wenn das Klima kippt. Darwins Bild nimmt den Trost eines bestimmten Ranges und setzt Verwandtschaft an seine Stelle. Wir sind ein Zweig unter vielen, mit der Eiche und dem Wal durch Geschichte verbunden, nicht durch eine Leiter des Wertes. Diese Sicht kann Eitelkeit demütigen und auch die Sorge vertiefen: Die lebende Welt ist Familie, kein Lagerhaus für eine einzige Art."
+        "de": "Evolution ist keine Treppe mit dem Menschen auf der letzten Stufe. Fitness heißt, zu einem Ort und einer Zeit zu passen. Ein Bakterium kann hervorragend passen und trotzdem einfach sein. Ein komplexes Tier kann verschwinden, wenn das Klima kippt. Darwins Bild nimmt den Trost eines bestimmten Ranges und setzt Verwandtschaft an seine Stelle. Wir sind ein Zweig unter vielen, mit der Eiche und dem Wal durch Geschichte verbunden, nicht durch eine Leiter des Wertes. Diese Sicht kann Eitelkeit demütigen und auch die Sorge vertiefen: Die lebende Welt ist Familie, kein Lagerhaus für eine einzige Art.",
+        "ar": "التطور ليس درجا يقف الإنسان على آخر درجاته. اللياقة تعني ملاءمة مكان وزمان. البكتيريا قد تكون ملائمة بإتقان وتبقى بسيطة. والحيوان المعقد قد يختفي حين ينقلب المناخ. صورة داروين تنزع راحة المرتبة المقدرة وتضع القرابة مكانها. نحن فرع بين فروع كثيرة، قريبون من السنديانة والحوت بالتاريخ لا بسلم القيمة. هذه الرؤية تستطيع أن تواضع الغرور وأن تعمق الرعاية أيضا: العالم الحي أسرة، لا مستودعا بني لنوع واحد."
       }
     }
   ]

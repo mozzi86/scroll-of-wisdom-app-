@@ -9,51 +9,60 @@
   },
   "title": {
     "en": "The Prince",
-    "de": "Der Fürst"
+    "de": "Der Fürst",
+    "ar": "الأمير"
   },
   "cards": [
     {
       "id": "see-power",
       "title": {
         "en": "Look at power as it behaves",
-        "de": "Sieh die Macht, wie sie sich verhält"
+        "de": "Sieh die Macht, wie sie sich verhält",
+        "ar": "انظر إلى السلطة كما تتصرف"
       },
       "body": {
         "en": "Machiavelli writes for people who must keep a state from falling apart. He refuses to describe rulers as they wish to be praised. He describes what tends to hold when rivals, fear, and luck are in the room. The book is unsettling because it separates moral hope from political weather. You do not have to copy every hard counsel to use the method: watch incentives, watch who can actually enforce a promise, and do not build a plan on the assumption that everyone will act nobly. Clear sight is the first defence against surprise.",
-        "de": "Machiavelli schreibt für Menschen, die einen Staat vor dem Zerfall bewahren müssen. Er weigert sich, Herrscher so zu beschreiben, wie sie gelobt werden möchten. Er beschreibt, was zu halten pflegt, wenn Rivalen, Furcht und Glück im Raum sind. Das Buch beunruhigt, weil es moralische Hoffnung vom politischen Wetter trennt. Du musst nicht jeden harten Rat kopieren, um die Methode zu nutzen: Achte auf Anreize, achte darauf, wer ein Versprechen wirklich durchsetzen kann, und baue keinen Plan auf der Annahme, alle würden edel handeln. Klares Sehen ist die erste Verteidigung gegen Überraschung."
+        "de": "Machiavelli schreibt für Menschen, die einen Staat vor dem Zerfall bewahren müssen. Er weigert sich, Herrscher so zu beschreiben, wie sie gelobt werden möchten. Er beschreibt, was zu halten pflegt, wenn Rivalen, Furcht und Glück im Raum sind. Das Buch beunruhigt, weil es moralische Hoffnung vom politischen Wetter trennt. Du musst nicht jeden harten Rat kopieren, um die Methode zu nutzen: Achte auf Anreize, achte darauf, wer ein Versprechen wirklich durchsetzen kann, und baue keinen Plan auf der Annahme, alle würden edel handeln. Klares Sehen ist die erste Verteidigung gegen Überraschung.",
+        "ar": "يكتب مكيافيلي لمن يجب أن يمنع دولة من التفكك. يرفض أن يصف الحكام كما يحبون أن يمدحوا. يصف ما يميل إلى الصمود حين يكون الخصوم والخوف والحظ في الغرفة. الكتاب مقلق لأنه يفصل الأمل الأخلاقي عن الطقس السياسي. لست مضطرا لنسخ كل نصيحة قاسية كي تستخدم المنهج: راقب الحوافز، وراقب من يستطيع فعلا إنفاذ وعد، ولا تبن خطة على افتراض أن الجميع سيتصرف بنبل. الرؤية الواضحة أول دفاع ضد المفاجأة."
       }
     },
     {
       "id": "fortune",
       "title": {
         "en": "Prepare for luck before luck arrives",
-        "de": "Bereite dich auf das Glück vor, bevor es kommt"
+        "de": "Bereite dich auf das Glück vor, bevor es kommt",
+        "ar": "استعد للحظ قبل أن يصل"
       },
       "body": {
         "en": "Fortune, in this book, is a river that floods. In calm years you can build banks and channels. In the flood you can only endure what you failed to prepare. Machiavelli respects boldness, yet he mocks the person who trusts a winning streak as if it were a law. Skill is the part you can train: alliances, reserves, reputation for competence, and the habit of deciding before panic decides for you. Luck still moves the board. Preparation decides how much of the board you still hold when it does.",
-        "de": "Das Glück ist in diesem Buch ein Fluss, der über die Ufer tritt. In ruhigen Jahren kannst du Dämme und Kanäle bauen. In der Flut kannst du nur ertragen, was du nicht vorbereitet hast. Machiavelli achtet Kühnheit, doch er verspottet den, der einer Siegesserie traut, als wäre sie ein Gesetz. Können ist der Teil, den du üben kannst: Bündnisse, Reserven, der Ruf der Tüchtigkeit und die Gewohnheit zu entscheiden, bevor die Panik für dich entscheidet. Das Glück bewegt das Brett weiter. Vorbereitung entscheidet, wie viel vom Brett du noch hältst, wenn es das tut."
+        "de": "Das Glück ist in diesem Buch ein Fluss, der über die Ufer tritt. In ruhigen Jahren kannst du Dämme und Kanäle bauen. In der Flut kannst du nur ertragen, was du nicht vorbereitet hast. Machiavelli achtet Kühnheit, doch er verspottet den, der einer Siegesserie traut, als wäre sie ein Gesetz. Können ist der Teil, den du üben kannst: Bündnisse, Reserven, der Ruf der Tüchtigkeit und die Gewohnheit zu entscheiden, bevor die Panik für dich entscheidet. Das Glück bewegt das Brett weiter. Vorbereitung entscheidet, wie viel vom Brett du noch hältst, wenn es das tut.",
+        "ar": "الحظ في هذا الكتاب نهر يفيض. في السنوات الهادئة تستطيع بناء ضفاف وقنوات. في الفيضان لا تملك إلا احتمال ما قصرت في إعداده. يحترم مكيافيلي الجرأة، لكنه يسخر ممن يثق بسلسلة انتصارات كأنها قانون. المهارة هي الجزء الذي تدربه: التحالفات والاحتياط وسمعة الكفاءة وعادة القرار قبل أن يقرر الذعر عنك. الحظ ما زال يحرك الرقعة. والإعداد يقرر كم من الرقعة يبقى في يدك حين يفعل."
       }
     },
     {
       "id": "fear-love",
       "title": {
         "en": "Do not spend cruelty as theatre",
-        "de": "Verschwende Grausamkeit nicht als Theater"
+        "de": "Verschwende Grausamkeit nicht als Theater",
+        "ar": "لا تنفق القسوة مسرحا"
       },
       "body": {
         "en": "A famous passage weighs fear and affection. Being loved is pleasant and unreliable if it is only a mood. Being feared can hold order, but hatred is a trap that invites conspiracy. The usable lesson is narrower than the slogan. Keep your word when you can, punish rarely and for cause, and never humiliate people for sport. A leader who needs to be adored becomes easy to manipulate. A leader who enjoys terror creates enemies faster than any guard can count them. Steadiness beats both vanity and cruelty.",
-        "de": "Eine berühmte Stelle wägt Furcht und Zuneigung. Geliebt zu werden ist angenehm und unzuverlässig, wenn es nur eine Stimmung ist. Gefürchtet zu werden kann Ordnung halten, doch Hass ist eine Falle, die Verschwörung einlädt. Die brauchbare Lehre ist enger als der Slogan. Halte dein Wort, wenn du kannst, strafe selten und aus Grund, und demütige Menschen nie zum Spaß. Wer angebetet werden muss, wird leicht lenkbar. Wer Terror genießt, schafft Feinde schneller, als jede Wache sie zählen kann. Beständigkeit schlägt sowohl Eitelkeit als auch Grausamkeit."
+        "de": "Eine berühmte Stelle wägt Furcht und Zuneigung. Geliebt zu werden ist angenehm und unzuverlässig, wenn es nur eine Stimmung ist. Gefürchtet zu werden kann Ordnung halten, doch Hass ist eine Falle, die Verschwörung einlädt. Die brauchbare Lehre ist enger als der Slogan. Halte dein Wort, wenn du kannst, strafe selten und aus Grund, und demütige Menschen nie zum Spaß. Wer angebetet werden muss, wird leicht lenkbar. Wer Terror genießt, schafft Feinde schneller, als jede Wache sie zählen kann. Beständigkeit schlägt sowohl Eitelkeit als auch Grausamkeit.",
+        "ar": "تزن فقرة مشهورة الخوف والمودة. أن تكون محبوبا ممتع وغير موثوق إذا كان مجرد مزاج. أن تكون مخوفا قد يحفظ النظام، لكن الكراهية فخ يدعو إلى المؤامرة. الدرس الصالح أضيق من الشعار. احفظ وعدك حين تستطيع، وعاقب نادرا ولسبب، ولا تهن الناس للفرجة. القائد الذي يحتاج أن يعبد يصير سهل التلاعب. والقائد الذي يستمتع بالإرهاب يصنع أعداء أسرع مما تعدهم أي حراسة. الثبات يهزم الغرور والقسوة معا."
       }
     },
     {
       "id": "appearances",
       "title": {
         "en": "Reputation is a working tool",
-        "de": "Ruf ist ein Arbeitswerkzeug"
+        "de": "Ruf ist ein Arbeitswerkzeug",
+        "ar": "السمعة أداة عمل"
       },
       "body": {
         "en": "Machiavelli notes that most people judge by what they can see. A ruler who looks scattered, weak, or ridiculous loses the ability to settle disputes without force. Appearance here is not a call to empty fraud. It is a reminder that competence must be visible enough for others to coordinate around it. Keep promises that matter, speak with measure, and do not confess every private doubt to a crowd that needs a decision. Inner honesty and public steadiness can live together. Chaos in the face of the work is a luxury few shared projects can afford.",
-        "de": "Machiavelli bemerkt, dass die meisten Menschen nach dem urteilen, was sie sehen können. Wer zerstreut, schwach oder lächerlich wirkt, verliert die Fähigkeit, Streit ohne Gewalt zu schlichten. Erscheinung ist hier kein Aufruf zu leerem Betrug. Sie ist eine Erinnerung, dass Tüchtigkeit sichtbar genug sein muss, damit andere sich um sie ordnen können. Halte Versprechen, die zählen, sprich mit Maß und beichte nicht jeden privaten Zweifel einer Menge, die eine Entscheidung braucht. Innere Ehrlichkeit und öffentliche Beständigkeit können zusammenleben. Chaos im Angesicht der Arbeit ist ein Luxus, den sich wenige gemeinsame Vorhaben leisten können."
+        "de": "Machiavelli bemerkt, dass die meisten Menschen nach dem urteilen, was sie sehen können. Wer zerstreut, schwach oder lächerlich wirkt, verliert die Fähigkeit, Streit ohne Gewalt zu schlichten. Erscheinung ist hier kein Aufruf zu leerem Betrug. Sie ist eine Erinnerung, dass Tüchtigkeit sichtbar genug sein muss, damit andere sich um sie ordnen können. Halte Versprechen, die zählen, sprich mit Maß und beichte nicht jeden privaten Zweifel einer Menge, die eine Entscheidung braucht. Innere Ehrlichkeit und öffentliche Beständigkeit können zusammenleben. Chaos im Angesicht der Arbeit ist ein Luxus, den sich wenige gemeinsame Vorhaben leisten können.",
+        "ar": "يلاحظ مكيافيلي أن معظم الناس يحكمون بما يرونه. الحاكم الذي يبدو مشتتا أو ضعيفا أو مثيرا للسخرية يفقد القدرة على فض النزاع بلا قوة. المظهر هنا ليس دعوة إلى خداع فارغ. إنه تذكير بأن الكفاءة يجب أن تكون ظاهرة بما يكفي لينتظم الآخرون حولها. احفظ الوعود التي تهم، وتكلم بقدر، ولا تعترف بكل شك خاص لجمهور يحتاج قرارا. الصدق الداخلي والثبات العلني يمكن أن يعيشا معا. الفوضى أمام العمل ترف لا تحتمله مشاريع مشتركة كثيرة."
       }
     }
   ]

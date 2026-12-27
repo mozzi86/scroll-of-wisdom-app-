@@ -50,8 +50,8 @@ def validate_deck(deck: dict, origin: str) -> list[str]:
     if deck.get("topic") not in TOPICS:
         errors.append(f"{origin}: topic must be one of {sorted(TOPICS)}")
     title = deck.get("title")
-    if not isinstance(title, dict) or not title.get("en") or not title.get("de"):
-        errors.append(f"{origin}: title.en and title.de are required")
+    if not isinstance(title, dict) or not title.get("en") or not title.get("de") or not title.get("ar"):
+        errors.append(f"{origin}: title.en, title.de and title.ar are required")
     source = deck.get("source")
     if not isinstance(source, dict) or source.get("id") not in SOURCES or not source.get("name"):
         errors.append(f"{origin}: source.id must be one of {sorted(SOURCES)} and source.name is required")
@@ -75,9 +75,9 @@ def validate_deck(deck: dict, origin: str) -> list[str]:
         for field in ("title", "body"):
             block = card.get(field)
             if not isinstance(block, dict):
-                errors.append(f"{where}: {field}.en and {field}.de are required")
+                errors.append(f"{where}: {field}.en, {field}.de and {field}.ar are required")
                 continue
-            for lang in ("en", "de"):
+            for lang in ("en", "de", "ar"):
                 text = block.get(lang)
                 if not isinstance(text, str) or not text.strip():
                     errors.append(f"{where}: {field}.{lang} is required")
