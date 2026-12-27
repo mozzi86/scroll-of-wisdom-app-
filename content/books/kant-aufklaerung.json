@@ -16,53 +16,121 @@
     {
       "id": "sapere",
       "title": {
-        "en": "Dare to use your own understanding",
-        "de": "Wage, dich deines eigenen Verstandes zu bedienen",
-        "ar": "تجرأ على استخدام فهمك"
+        "en": "Dare to use your own mind",
+        "de": "Wage, den eigenen Verstand zu nutzen",
+        "ar": "تجرأ على استخدام عقلك"
       },
-      "body": {
-        "en": "Kant's short essay answers a public question with a famous demand: have the courage to use your own mind. Enlightenment, for him, is not a pile of clever opinions. It is an exit from self-imposed immaturity, the habit of letting a book, a priest, or a doctor do all the thinking. Guidance can be useful. Permanent dependence is not. The first step is small and uncomfortable. Read, weigh, and speak a judgment that you can defend, even when repeating the official sentence would be easier.",
-        "de": "Kants kurzer Essay beantwortet eine öffentliche Frage mit einer berühmten Forderung: Habe Mut, dich deines eigenen Verstandes zu bedienen. Aufklärung ist für ihn kein Haufen kluger Meinungen. Sie ist ein Ausgang aus selbstverschuldeter Unmündigkeit, der Gewohnheit, ein Buch, einen Priester oder einen Arzt das ganze Denken tun zu lassen. Führung kann nützlich sein. Dauerhafte Abhängigkeit ist es nicht. Der erste Schritt ist klein und unbequem. Lies, wäge und sprich ein Urteil, das du vertreten kannst, auch wenn das Wiederholen des amtlichen Satzes leichter wäre.",
-        "ar": "يجيب مقال كانط القصير عن سؤال عام بمطلب مشهور: لتكن لك الشجاعة لاستخدام عقلك. التنوير عنده ليس كومة آراء ذكية. إنه خروج من قصور فرضه المرء على نفسه، عادة ترك كتاب أو كاهن أو طبيب يقوم بالتفكير كله. الإرشاد قد ينفع. والاعتماد الدائم لا ينفع. الخطوة الأولى صغيرة ومزعجة. اقرأ، وزن، وانطق حكما تستطيع الدفاع عنه، حتى حين يكون تكرار الجملة الرسمية أسهل."
+      "points": {
+        "en": [
+          "Do not let a book, priest, or expert do all the thinking.",
+          "Guidance can help. Permanent dependence cannot.",
+          "Read, weigh, and say a judgment you can defend."
+        ],
+        "de": [
+          "Lass nicht ein Buch, einen Priester oder Fachmann das ganze Denken tun.",
+          "Führung kann helfen. Dauerhafte Abhängigkeit nicht.",
+          "Lies, wäge und sag ein Urteil, das du vertreten kannst."
+        ],
+        "ar": [
+          "لا تدع كتابا أو كاهنا أو خبيرا يقوم بالتفكير كله.",
+          "الإرشاد قد يعين والاعتماد الدائم لا.",
+          "اقرأ وزن وانطق حكما تستطيع الدفاع عنه."
+        ]
+      },
+      "takeaway": {
+        "en": "The first step is small and uncomfortable.",
+        "de": "Der erste Schritt ist klein und unbequem.",
+        "ar": "الخطوة الأولى صغيرة ومزعجة."
       }
     },
     {
       "id": "laziness",
       "title": {
         "en": "Comfort keeps people immature",
-        "de": "Bequemlichkeit hält Menschen unmündig",
+        "de": "Bequemlichkeit hält Menschen unreif",
         "ar": "الراحة تبقي الناس قاصرين"
       },
-      "body": {
-        "en": "Kant blames not only rulers and guardians. He also blames the comfort of remaining a pupil. Thinking is effort. Following a formula saves energy and avoids blame. Once a person has handed over the work of judgment, the guardians need only keep the path smooth. The essay is therefore a moral demand as much as a political one. Freedom of thought begins when you stop enjoying the ease of not deciding. A society can print books and still remain immature if nobody opens them with a mind of their own.",
-        "de": "Kant beschuldigt nicht nur Herrscher und Vormünder. Er beschuldigt auch die Bequemlichkeit, Schüler zu bleiben. Denken ist Anstrengung. Einer Formel zu folgen spart Kraft und vermeidet Tadel. Hat ein Mensch die Arbeit des Urteilens einmal abgegeben, müssen die Vormünder den Weg nur glatt halten. Der Essay ist darum ebenso eine moralische wie eine politische Forderung. Freiheit des Denkens beginnt, wenn du aufhörst, die Leichtigkeit des Nichtentscheidens zu genießen. Eine Gesellschaft kann Bücher drucken und trotzdem unmündig bleiben, wenn niemand sie mit eigenem Verstand öffnet.",
-        "ar": "لا يلوم كانط الحكام والأوصياء وحدهم. يلوم أيضا راحة البقاء تلميذا. التفكير جهد. واتباع صيغة يوفر الطاقة ويتجنب اللوم. متى سلم الشخص عمل الحكم، لم يحتج الأوصياء إلا إلى إبقاء الطريق أملس. المقال لذلك مطلب أخلاقي بقدر ما هو سياسي. حرية الفكر تبدأ حين تكف عن الاستمتاع بسهولة عدم القرار. المجتمع قد يطبع كتبا ويبقى قاصرا إذا لم يفتحها أحد بعقل خاص."
+      "points": {
+        "en": [
+          "Thinking is effort. A formula saves energy and blame.",
+          "Once you hand over judgment, others only keep the path smooth.",
+          "A society can print books and still stay unripe."
+        ],
+        "de": [
+          "Denken ist Anstrengung. Eine Formel spart Kraft und Tadel.",
+          "Hast du das Urteil abgegeben, halten andere den Weg nur glatt.",
+          "Eine Gesellschaft kann Bücher drucken und trotzdem unreif bleiben."
+        ],
+        "ar": [
+          "التفكير جهد والصيغة توفر الطاقة واللوم.",
+          "متى سلمت الحكم أبقى الآخرون الطريق أملس فقط.",
+          "المجتمع قد يطبع كتبا ويبقى غير ناضج."
+        ]
+      },
+      "takeaway": {
+        "en": "Freedom starts when you stop enjoying not deciding.",
+        "de": "Freiheit beginnt, wenn du aufhörst, das Nichtentscheiden zu genießen.",
+        "ar": "الحرية تبدأ حين تكف عن الاستمتاع بعدم القرار."
       }
     },
     {
       "id": "public-use",
       "title": {
-        "en": "Public reason needs room to speak",
-        "de": "Öffentliche Vernunft braucht Raum zum Sprechen",
-        "ar": "العقل العام يحتاج مكانا للكلام"
+        "en": "Public reason needs room",
+        "de": "Öffentliche Vernunft braucht Raum",
+        "ar": "العقل العام يحتاج مكانا"
       },
-      "body": {
-        "en": "Kant draws a careful line. In some offices a person must follow orders so that shared work can proceed. In public argument, as a scholar addressing readers, the same person should be free to test ideas and propose reforms. The distinction protects both duty and criticism. A clerk may carry out a rule at noon and still write, in the evening, that the rule deserves debate. Enlightenment needs that evening space. Without it, private obedience hardens into a culture that cannot correct itself.",
-        "de": "Kant zieht eine sorgfältige Linie. In manchen Ämtern muss ein Mensch Befehlen folgen, damit gemeinsame Arbeit weitergeht. Im öffentlichen Streit, als Gelehrter vor Lesern, soll derselbe Mensch Ideen prüfen und Reformen vorschlagen dürfen. Die Unterscheidung schützt sowohl Pflicht als auch Kritik. Ein Beamter mag mittags eine Regel ausführen und abends trotzdem schreiben, dass die Regel Debatte verdient. Aufklärung braucht diesen Abendraum. Ohne ihn verhärtet sich privater Gehorsam zu einer Kultur, die sich nicht selbst berichtigen kann.",
-        "ar": "يرسم كانط خطا حذرا. في بعض المناصب يجب على الشخص اتباع الأوامر كي يستمر العمل المشترك. وفي الجدل العام، عالما يخاطب القراء، ينبغي أن يكون الشخص نفسه حرا في اختبار الأفكار واقتراح الإصلاح. التمييز يحمي الواجب والنقد معا. الموظف قد ينفذ قاعدة ظهرا ويكتب مساء أن القاعدة تستحق النقاش. التنوير يحتاج مكان ذلك المساء. بدونه يتصلب الطاعة الخاصة ثقافة لا تستطيع تصحيح نفسها."
+      "points": {
+        "en": [
+          "In some jobs you must follow orders so shared work continues.",
+          "In open argument you should be free to test ideas.",
+          "A clerk can obey at noon and still debate in the evening."
+        ],
+        "de": [
+          "In manchen Ämtern musst du folgen, damit gemeinsame Arbeit weitergeht.",
+          "Im offenen Streit sollst du Ideen prüfen dürfen.",
+          "Ein Beamter kann mittags gehorchen und abends trotzdem streiten."
+        ],
+        "ar": [
+          "في بعض الأعمال تتبع الأوامر كي يستمر العمل المشترك.",
+          "في الجدل المفتوح ينبغي أن تختبر الأفكار بحرية.",
+          "الموظف قد يطيع ظهرا ويجادل مساء."
+        ]
+      },
+      "takeaway": {
+        "en": "Without that evening space, a culture cannot correct itself.",
+        "de": "Ohne diesen Abendraum kann eine Kultur sich nicht selbst berichtigen.",
+        "ar": "بلا مكان ذلك المساء لا تصحح الثقافة نفسها."
       }
     },
     {
       "id": "slow-age",
       "title": {
-        "en": "An age can grow up slowly",
-        "de": "Ein Zeitalter kann langsam erwachsen werden",
-        "ar": "العصر قد يكبر ببطء"
+        "en": "An age grows up slowly",
+        "de": "Ein Zeitalter wird langsam erwachsen",
+        "ar": "العصر يكبر ببطء"
       },
-      "body": {
-        "en": "Kant doubts that a single person, or a sudden decree, can finish enlightenment. Habits of dependence sit deep. What a public can do is widen the freedom to argue, so that more people practise judgment in the open. Progress here is uneven and patient. Mockery of the immature is less useful than institutions that reward honest speech. The essay remains sharp because the temptation it names is current: hand the hard questions to an authority, a feed, or a fashion, and call the relief wisdom.",
-        "de": "Kant bezweifelt, dass ein einzelner Mensch oder ein plötzlicher Erlass die Aufklärung vollenden kann. Gewohnheiten der Abhängigkeit sitzen tief. Was eine Öffentlichkeit tun kann, ist, die Freiheit zum Streit zu weiten, damit mehr Menschen das Urteilen öffentlich üben. Fortschritt ist hier ungleich und geduldig. Spott über die Unmündigen nützt weniger als Einrichtungen, die ehrliche Rede belohnen. Der Essay bleibt scharf, weil die Versuchung, die er nennt, gegenwärtig ist: Gib die schweren Fragen an eine Autorität, einen Strom oder eine Mode ab und nenne die Erleichterung Weisheit.",
-        "ar": "يشك كانط أن شخصا واحدا أو مرسوما مفاجئا يستطيع إتمام التنوير. عادات الاعتماد عميقة. ما تستطيعه جماعة عامة هو توسيع حرية الجدل، حتى يمارس مزيد من الناس الحكم في العلن. التقدم هنا غير متساو وصبور. السخرية من القاصرين أقل نفعا من مؤسسات تكافئ الكلام الصادق. يبقى المقال حادا لأن الإغراء الذي يسميه حاضر: سلم الأسئلة الصعبة إلى سلطة أو سيل أو موضة، وسم الراحة حكمة."
+      "points": {
+        "en": [
+          "One person or one sudden decree cannot finish enlightenment.",
+          "A public can widen the freedom to argue.",
+          "Honest speech helps more than mockery of the unripe."
+        ],
+        "de": [
+          "Ein Mensch oder ein plötzlicher Erlass kann die Aufklärung nicht vollenden.",
+          "Eine Öffentlichkeit kann die Freiheit zum Streit weiten.",
+          "Ehrliche Rede hilft mehr als Spott über die Unreifen."
+        ],
+        "ar": [
+          "شخص واحد أو مرسوم مفاجئ لا يتم التنوير.",
+          "الجماعة تستطيع توسيع حرية الجدل.",
+          "الكلام الصادق أنفع من السخرية من غير الناضجين."
+        ]
+      },
+      "takeaway": {
+        "en": "Do not hand hard questions to a feed and call the relief wisdom.",
+        "de": "Gib schwere Fragen nicht an einen Strom ab und nenne die Erleichterung Weisheit.",
+        "ar": "لا تسلم الأسئلة الصعبة لسيل وتسم الراحة حكمة."
       }
     }
   ]

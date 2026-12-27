@@ -16,14 +16,31 @@
     {
       "id": "do-next",
       "title": {
-        "en": "The next doable thing is the door",
-        "de": "Das nächste machbare Ding ist die Tür",
-        "ar": "الشيء التالي الممكن هو الباب"
+        "en": "Do the next doable thing",
+        "de": "Tu das nächste machbare Ding",
+        "ar": "افعل الشيء التالي الممكن"
       },
-      "body": {
-        "en": "Goethe's short notes keep returning from grand theory to the nearest task. Knowing is not yet doing, and a beautiful plan that never touches material stays a dream. He respects wide culture, yet he distrusts talk that replaces the day's work. The maxim is almost plain enough to miss: take the next step that is actually available. Skill grows by contact with resistance, whether the resistance is stone, language, or a stubborn experiment. Action clarifies what speculation only circles.",
-        "de": "Goethes kurze Notizen kehren immer wieder von der großen Theorie zur nächsten Aufgabe zurück. Wissen ist noch kein Tun, und ein schöner Plan, der nie Stoff berührt, bleibt ein Traum. Er achtet weite Bildung, doch er misstraut dem Gerede, das die Arbeit des Tages ersetzt. Die Maxime ist fast schlicht genug, um sie zu übersehen: Nimm den nächsten Schritt, der wirklich offensteht. Können wächst durch Berührung mit Widerstand, sei der Widerstand Stein, Sprache oder ein störrischer Versuch. Handeln klärt, was Spekulation nur umkreist.",
-        "ar": "تعود ملاحظات غوته القصيرة دائما من النظرية الكبرى إلى أقرب مهمة. المعرفة ليست بعد فعلا، والخطة الجميلة التي لا تمس مادة تبقى حلما. يحترم الثقافة الواسعة، لكنه يرتاب في الكلام الذي يحل محل عمل اليوم. الحكمة تكاد تكون أبسط من أن تلاحظ: خذ الخطوة التالية المتاحة فعلا. المهارة تنمو بملامسة المقاومة، سواء كانت المقاومة حجرا أو لغة أو تجربة عنيدة. الفعل يوضح ما لا تفعل التأملات إلا الدوران حوله."
+      "points": {
+        "en": [
+          "A beautiful plan that never touches material stays a dream.",
+          "Knowing is not yet doing.",
+          "Skill grows by contact with real resistance."
+        ],
+        "de": [
+          "Ein schöner Plan, der nie Stoff berührt, bleibt ein Traum.",
+          "Wissen ist noch kein Tun.",
+          "Können wächst durch Berührung mit echtem Widerstand."
+        ],
+        "ar": [
+          "الخطة الجميلة التي لا تمس مادة تبقى حلما.",
+          "المعرفة ليست بعد فعلا.",
+          "المهارة تنمو بملامسة مقاومة حقيقية."
+        ]
+      },
+      "takeaway": {
+        "en": "The next available step is the door.",
+        "de": "Der nächste offene Schritt ist die Tür.",
+        "ar": "الخطوة التالية المتاحة هي الباب."
       }
     },
     {
@@ -33,23 +50,57 @@
         "de": "Kenne den Rand deiner Begabung",
         "ar": "اعرف حد موهبتك"
       },
-      "body": {
-        "en": "Several reflections warn against scattering. A person who tries to be everything becomes a visitor in every craft. Goethe advises finding the work that fits your measure and then going deep enough to meet real difficulty. Limits are not an insult. They are a map. Once you know where your strength actually sits, you can cooperate with others instead of competing in rooms where you will only be loud. Mastery is less a pose than a long conversation with one chosen resistance.",
-        "de": "Mehrere Reflexionen warnen vor dem Zerstreuen. Wer alles sein will, wird in jedem Handwerk zum Besucher. Goethe rät, die Arbeit zu finden, die zu deinem Maß passt, und dann tief genug zu gehen, um echter Schwierigkeit zu begegnen. Grenzen sind keine Beleidigung. Sie sind eine Karte. Weißt du einmal, wo deine Kraft wirklich sitzt, kannst du mit anderen zusammenarbeiten, statt in Räumen zu konkurrieren, in denen du nur laut wirst. Meisterschaft ist weniger eine Pose als ein langes Gespräch mit einem gewählten Widerstand.",
-        "ar": "تحذر تأملات عدة من التشتت. من يحاول أن يكون كل شيء يصير زائرا في كل حرفة. ينصح غوته بإيجاد العمل الذي يناسب قدرك ثم الذهاب عميقا بما يكفي للقاء صعوبة حقيقية. الحدود ليست إهانة. إنها خريطة. متى عرفت أين تجلس قوتك حقا استطعت التعاون مع الآخرين بدل المنافسة في غرف لن تكون فيها إلا صاخبا. الإتقان أقل وضعا وأكثر حديثا طويلا مع مقاومة مختارة واحدة."
+      "points": {
+        "en": [
+          "Trying to be everything makes you a visitor in every craft.",
+          "Find the work that fits your measure, then go deep.",
+          "Limits are a map, not an insult."
+        ],
+        "de": [
+          "Alles sein zu wollen macht dich in jedem Handwerk zum Besucher.",
+          "Finde die Arbeit, die zu deinem Maß passt, und geh dann tief.",
+          "Grenzen sind eine Karte, keine Beleidigung."
+        ],
+        "ar": [
+          "محاولة أن تكون كل شيء تجعلك زائرا في كل حرفة.",
+          "جد العمل الذي يناسب قدرك ثم اذهب عميقا.",
+          "الحدود خريطة لا إهانة."
+        ]
+      },
+      "takeaway": {
+        "en": "Mastery is a long talk with one chosen resistance.",
+        "de": "Meisterschaft ist ein langes Gespräch mit einem gewählten Widerstand.",
+        "ar": "الإتقان حديث طويل مع مقاومة مختارة."
       }
     },
     {
       "id": "error",
       "title": {
-        "en": "Error is part of the path",
+        "en": "Error belongs on the path",
         "de": "Irrtum gehört zum Weg",
         "ar": "الخطأ جزء من الطريق"
       },
-      "body": {
-        "en": "Goethe treats mistakes as companions of anyone who actually tries. A person who never errs has usually never left the safe sentence. The useful response is not shame that freezes the hand. It is attention that learns the shape of the miss and returns to the work. He also knows a second danger: falling in love with one's own error because it has become familiar. Correction requires both courage to continue and honesty to drop a favourite mistake. Growth is a rhythm of attempt, bruise, and cleaner attempt.",
-        "de": "Goethe behandelt Fehler als Begleiter jedes Menschen, der wirklich versucht. Wer nie irrt, hat meist den sicheren Satz nie verlassen. Die nützliche Antwort ist nicht Scham, die die Hand einfriert. Es ist Aufmerksamkeit, die die Gestalt des Fehlgriffs lernt und zur Arbeit zurückkehrt. Er kennt auch eine zweite Gefahr: sich in den eigenen Irrtum zu verlieben, weil er vertraut geworden ist. Berichtigung braucht sowohl Mut zum Weitermachen als auch Ehrlichkeit, einen Lieblingsfehler fallen zu lassen. Wachstum ist ein Rhythmus aus Versuch, Blessur und klarerem Versuch.",
-        "ar": "يعامل غوته الأخطاء رفاقا لكل من يحاول فعلا. من لا يخطئ أبدا غالبا لم يغادر الجملة الآمنة ولم يختبر عمله على أرض الواقع. الرد النافع ليس خجلا يجمد اليد ويمنع المحاولة التالية. إنه انتباه يتعلم شكل الإخفاق ويعود إلى العمل بهدوء. ويعرف خطرا ثانيا: الوقوع في حب خطئك لأنه صار مألوفا ومريحا. التصحيح يحتاج شجاعة المواصلة وصدقا في إسقاط خطأ محبوب. النمو إيقاع من محاولة وكدمة ومحاولة أنظف."
+      "points": {
+        "en": [
+          "A person who never errs usually never left the safe sentence.",
+          "Shame that freezes the hand wastes the lesson.",
+          "Do not fall in love with a mistake just because it feels familiar."
+        ],
+        "de": [
+          "Wer nie irrt, hat meist den sicheren Satz nie verlassen.",
+          "Scham, die die Hand einfriert, verschwendet die Lehre.",
+          "Verliebe dich nicht in einen Fehler, nur weil er vertraut ist."
+        ],
+        "ar": [
+          "من لا يخطئ غالبا لم يغادر الجملة الآمنة.",
+          "الخجل الذي يجمد اليد يهدر الدرس.",
+          "لا تقع في حب خطأ لأنه صار مألوفا."
+        ]
+      },
+      "takeaway": {
+        "en": "Growth is attempt, bruise, and a cleaner attempt.",
+        "de": "Wachstum ist Versuch, Blessur und klarerer Versuch.",
+        "ar": "النمو محاولة وكدمة ومحاولة أنظف."
       }
     },
     {
@@ -59,10 +110,27 @@
         "de": "Sieh den Teil und das Ganze",
         "ar": "انظر الجزء والكل"
       },
-      "body": {
-        "en": "The maxims often ask for a double vision. Lose yourself only in details and you miss the form. Stare only at the grand idea and you botch the joint that holds it. Goethe's scientific and artistic eye wants both: the leaf and the plant, the line and the poem. In ordinary judgment the same habit helps. Ask what this fact is, and also what pattern it belongs to. People who can move between scales make fewer foolish absolutes. They can honour a small duty without forgetting the larger life it serves.",
-        "de": "Die Maximen verlangen oft einen doppelten Blick. Verlierst du dich nur in Einzelheiten, verpasst du die Form. Starrst du nur auf die große Idee, verdirbst du die Fuge, die sie hält. Goethes wissenschaftliches und künstlerisches Auge will beides: das Blatt und die Pflanze, die Zeile und das Gedicht. Im gewöhnlichen Urteil hilft dieselbe Gewohnheit. Frag, was diese Tatsache ist, und auch, zu welchem Muster sie gehört. Wer zwischen den Maßstäben wechseln kann, macht weniger törichte Absolutheiten. Er kann eine kleine Pflicht ehren, ohne das größere Leben zu vergessen, dem sie dient.",
-        "ar": "تطلب الحكم كثيرا رؤية مزدوجة. إذا ضعت في التفاصيل وحدها فاتك الشكل. وإذا حدقت في الفكرة الكبرى وحدها أفسدت المفصل الذي يمسكها. عين غوته العلمية والفنية تريد الاثنين: الورقة والنبات، والسطر والقصيدة. في الحكم العادي تنفع العادة نفسها. اسأل ما هذه الواقعة، وأيضا إلى أي نمط تنتمي. من يستطيع التنقل بين المقاييس يصنع مطلقات حمقاء أقل. يستطيع إكرام واجب صغير دون نسيان الحياة الأكبر التي يخدمها."
+      "points": {
+        "en": [
+          "Details alone lose the form.",
+          "A grand idea alone botches the joint that holds it.",
+          "Ask what this fact is, and what pattern it belongs to."
+        ],
+        "de": [
+          "Einzelheiten allein verlieren die Form.",
+          "Eine große Idee allein verdirbt die Fuge, die sie hält.",
+          "Frag, was diese Tatsache ist und zu welchem Muster sie gehört."
+        ],
+        "ar": [
+          "التفاصيل وحدها تضيع الشكل.",
+          "الفكرة الكبرى وحدها تفسد المفصل الذي يمسكها.",
+          "اسأل ما هذه الواقعة وإلى أي نمط تنتمي."
+        ]
+      },
+      "takeaway": {
+        "en": "Move between scales and you make fewer foolish absolutes.",
+        "de": "Wechsle die Maßstäbe, und du machst weniger törichte Absolutheiten.",
+        "ar": "تنقل بين المقاييس تصنع مطلقات حمقاء أقل."
       }
     }
   ]

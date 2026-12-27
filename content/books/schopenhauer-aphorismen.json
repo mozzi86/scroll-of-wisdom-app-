@@ -16,14 +16,31 @@
     {
       "id": "what-you-are",
       "title": {
-        "en": "What you are outweighs what you have",
-        "de": "Was du bist, wiegt schwerer als das, was du hast",
-        "ar": "ما أنت أثقل مما تملك"
+        "en": "What you are beats what you own",
+        "de": "Was du bist, schlägt, was du besitzt",
+        "ar": "ما أنت يهزم ما تملك"
       },
-      "body": {
-        "en": "Schopenhauer sorts the sources of a life into three heaps: what a person is, what a person has, and how a person stands in the eyes of others. He argues that the first heap does the most work. Health, temperament, and the quality of attention travel with you into every room. Possessions help, yet they cannot repair a restless or bitter inner weather. Reputation is the most fragile heap, because it lives in other minds. A practical wisdom begins by investing in the part that cannot be stolen at the door.",
-        "de": "Schopenhauer ordnet die Quellen eines Lebens in drei Haufen: was einer ist, was einer hat und wie einer in den Augen anderer dasteht. Er legt dar, dass der erste Haufen die meiste Arbeit tut. Gesundheit, Temperament und die Qualität der Aufmerksamkeit gehen mit dir in jeden Raum. Besitz hilft, doch er kann ein unruhiges oder bitteres inneres Wetter nicht reparieren. Der Ruf ist der zerbrechlichste Haufen, weil er in fremden Köpfen lebt. Eine praktische Lebensweisheit beginnt damit, in den Teil zu investieren, der an der Tür nicht gestohlen werden kann.",
-        "ar": "يرتب شوبنهاور مصادر الحياة في ثلاث كومات: ما يكونه الشخص، وما يملكه، وكيف يقف في أعين الآخرين. ويرى أن الكومة الأولى تؤدي أكثر العمل. الصحة والمزاج وجودة الانتباه تسافر معك إلى كل غرفة. الممتلكات تعين، لكنها لا تصلح طقسا داخليا قلقا أو مرا. السمعة أضعف الكومات لأنها تعيش في عقول الآخرين. الحكمة العملية تبدأ بالاستثمار في الجزء الذي لا يسرق عند الباب."
+      "points": {
+        "en": [
+          "Health, mood, and attention travel into every room.",
+          "Possessions cannot repair a bitter inner weather.",
+          "Reputation lives in other minds and breaks easily."
+        ],
+        "de": [
+          "Gesundheit, Stimmung und Aufmerksamkeit gehen in jeden Raum.",
+          "Besitz kann ein bitteres inneres Wetter nicht reparieren.",
+          "Der Ruf lebt in fremden Köpfen und zerbricht leicht."
+        ],
+        "ar": [
+          "الصحة والمزاج والانتباه تدخل كل غرفة.",
+          "الممتلكات لا تصلح طقسا داخليا مرا.",
+          "السمعة تعيش في عقول الآخرين وتنكسر بسهولة."
+        ]
+      },
+      "takeaway": {
+        "en": "Invest first in the part no one can steal at the door.",
+        "de": "Investiere zuerst in den Teil, den niemand an der Tür stehlen kann.",
+        "ar": "استثمر أولا في الجزء الذي لا يسرق عند الباب."
       }
     },
     {
@@ -33,23 +50,57 @@
         "de": "Steuere zwischen Schmerz und Langeweile",
         "ar": "سر بين الألم والملل"
       },
-      "body": {
-        "en": "He describes ordinary life as a swing between two discomforts. Need hurts. When need is quiet, emptiness arrives and people invent noise to escape it. The wise course is not constant stimulation. It is a measured inner richness: reading that feeds the mind, work that uses skill, and solitude that does not immediately beg for distraction. A person who cannot sit with a quiet hour will spend money and company to outrun himself. The aphorisms treat boredom as a test. Pass it, and many expensive mistakes become unnecessary.",
-        "de": "Er beschreibt das gewöhnliche Leben als Schwung zwischen zwei Unbehagen. Mangel tut weh. Ist der Mangel still, kommt die Leere, und Menschen erfinden Lärm, um ihr zu entkommen. Der weise Weg ist nicht ständige Reizung. Es ist ein maßvoller innerer Reichtum: Lesen, das den Geist nährt, Arbeit, die Können nutzt, und Alleinsein, das nicht sofort nach Ablenkung ruft. Wer eine stille Stunde nicht aushält, gibt Geld und Gesellschaft aus, um sich selbst davonzulaufen. Die Aphorismen behandeln Langeweile als Prüfung. Bestehe sie, und viele teure Fehler werden unnötig.",
-        "ar": "يصف الحياة العادية تأرجحا بين ضيقين. الحاجة تؤلم. وحين تهدأ الحاجة تصل الفراغ ويخترع الناس ضجيجا للهرب منه. الطريق الحكيم ليس إثارة دائمة. إنه غنى داخلي موزون: قراءة تغذي العقل، وعمل يستخدم المهارة، وخلوة لا تتوسل فورا إلى التسلية. من لا يطيق ساعة هادئة ينفق المال والصحبة ليهرب من نفسه. تعامل الحكم الملل اختبارا. اجتزه، وتصير أخطاء مكلفة كثيرة غير لازمة."
+      "points": {
+        "en": [
+          "Need hurts. When need is quiet, emptiness arrives.",
+          "Constant noise is a poor cure for an empty hour.",
+          "Reading, skill, and chosen solitude fill the inner room."
+        ],
+        "de": [
+          "Mangel tut weh. Ist der Mangel still, kommt die Leere.",
+          "Ständiger Lärm ist ein schlechtes Mittel gegen eine leere Stunde.",
+          "Lesen, Können und gewähltes Alleinsein füllen den inneren Raum."
+        ],
+        "ar": [
+          "الحاجة تؤلم وحين تهدأ يصل الفراغ.",
+          "الضجيج الدائم علاج رديء لساعة فارغة.",
+          "القراءة والمهارة والخلوة المختارة تملأ الغرفة الداخلية."
+        ]
+      },
+      "takeaway": {
+        "en": "If you cannot sit with a quiet hour, you will buy escape.",
+        "de": "Kannst du eine stille Stunde nicht aushalten, kaufst du Flucht.",
+        "ar": "إذا لم تطق ساعة هادئة فستشتري الهرب."
       }
     },
     {
       "id": "envy",
       "title": {
-        "en": "Comparison is a rented misery",
+        "en": "Comparison is rented misery",
         "de": "Vergleich ist gemietetes Elend",
         "ar": "المقارنة شقاء مستأجر"
       },
-      "body": {
-        "en": "Schopenhauer is sharp about envy and vanity. Looking sideways at another person's rank can poison a life that would otherwise be tolerable. The gaze outward never finishes, because there is always someone with a louder success. He advises a cooler measure: ask whether your own needs are met and whether your own faculties are in use. Courtesy toward others remains necessary. Dependence on their applause does not. A mind that must be envied in return is never at home, even in a full house.",
-        "de": "Schopenhauer ist scharf gegen Neid und Eitelkeit. Der Seitenblick auf den Rang eines anderen kann ein Leben vergiften, das sonst erträglich wäre. Der Blick nach außen endet nie, weil es immer jemanden mit lauterem Erfolg gibt. Er rät zu einem kühleren Maß: Frag, ob die eigenen Bedürfnisse gedeckt sind und ob die eigenen Kräfte im Gebrauch sind. Höflichkeit gegenüber anderen bleibt nötig. Abhängigkeit von ihrem Beifall nicht. Ein Geist, der selbst beneidet werden muss, ist nie zu Hause, auch nicht in einem vollen Haus.",
-        "ar": "شوبنهاور حاد في أمر الحسد والغرور. النظر جانبا إلى مرتبة شخص آخر يستطيع تسميم حياة كانت لتكون محتملة. النظرة إلى الخارج لا تنتهي، لأن هناك دائما من نجاحه أعلى صوتا. ينصح بمقياس أبرد: اسأل هل حاجاتك ملبّاة وهل قواك مستخدمة. اللطف نحو الآخرين يبقى لازما. والاعتماد على تصفيقهم ليس كذلك. العقل الذي يجب أن يحسد بدوره لا يكون في بيته أبدا، حتى في بيت ممتلئ."
+      "points": {
+        "en": [
+          "Looking sideways at another rank can poison a decent life.",
+          "There is always someone with a louder success.",
+          "Ask whether your own needs are met and your own powers used."
+        ],
+        "de": [
+          "Der Seitenblick auf einen anderen Rang kann ein ordentliches Leben vergiften.",
+          "Es gibt immer jemanden mit lauterem Erfolg.",
+          "Frag, ob die eigenen Bedürfnisse gedeckt und die eigenen Kräfte genutzt sind."
+        ],
+        "ar": [
+          "النظر جانبا إلى مرتبة أخرى قد يسمم حياة لائقة.",
+          "هناك دائما من نجاحه أعلى صوتا.",
+          "اسأل هل حاجاتك ملبّاة وقواك مستخدمة."
+        ]
+      },
+      "takeaway": {
+        "en": "Be polite. Do not live on other people's applause.",
+        "de": "Sei höflich. Lebe nicht vom Beifall anderer.",
+        "ar": "كن مهذبا ولا تعش على تصفيق الآخرين."
       }
     },
     {
@@ -59,10 +110,27 @@
         "de": "Ein voller Geist macht Alleinsein brauchbar",
         "ar": "العقل الممتلئ يجعل الخلوة صالحة"
       },
-      "body": {
-        "en": "The aphorisms do not romanticise loneliness. They distinguish empty isolation from chosen solitude. If the inner room is bare, being alone feels like punishment and the person flees into chatter. If the inner room holds interests, memory, and thought, solitude becomes a workshop. Schopenhauer values conversation, yet he warns that constant company can keep a person from ever meeting himself. The practical counsel is to furnish the mind on purpose, so that a free evening is not an emergency.",
-        "de": "Die Aphorismen romantisieren Einsamkeit nicht. Sie unterscheiden leere Isolation von gewähltem Alleinsein. Ist der innere Raum kahl, fühlt sich Alleinsein wie Strafe an, und der Mensch flieht ins Gerede. Hält der innere Raum Interessen, Erinnerung und Gedanken, wird Alleinsein zur Werkstatt. Schopenhauer schätzt Gespräch, doch er warnt, dass ständige Gesellschaft einen Menschen davon abhalten kann, sich je selbst zu begegnen. Der praktische Rat ist, den Geist mit Absicht einzurichten, damit ein freier Abend kein Notfall ist.",
-        "ar": "لا ترومنس الحكم الوحدة. تميز العزلة الفارغة عن الخلوة المختارة. إذا كانت الغرفة الداخلية عارية بدا البقاء وحدك عقابا وهرب الشخص إلى الثرثرة. وإذا حملت الغرفة الداخلية اهتمامات وذاكرة وفكرا صارت الخلوة ورشة. يقدر شوبنهاور الحديث، لكنه يحذر أن الصحبة الدائمة قد تمنع الإنسان من لقاء نفسه أبدا. النصح العملي أن تؤثث العقل عن قصد، حتى لا يكون المساء الحر حالة طوارئ."
+      "points": {
+        "en": [
+          "Empty isolation feels like punishment.",
+          "A mind with interests turns solitude into a workshop.",
+          "Constant company can keep you from ever meeting yourself."
+        ],
+        "de": [
+          "Leere Isolation fühlt sich wie Strafe an.",
+          "Ein Geist mit Interessen macht Alleinsein zur Werkstatt.",
+          "Ständige Gesellschaft kann dich davon abhalten, dir je zu begegnen."
+        ],
+        "ar": [
+          "العزلة الفارغة تشعر كعقاب.",
+          "العقل ذو الاهتمامات يحول الخلوة إلى ورشة.",
+          "الصحبة الدائمة قد تمنعك من لقاء نفسك."
+        ]
+      },
+      "takeaway": {
+        "en": "Furnish the mind so a free evening is not an emergency.",
+        "de": "Richte den Geist ein, damit ein freier Abend kein Notfall ist.",
+        "ar": "أثث العقل حتى لا يكون المساء الحر طوارئ."
       }
     }
   ]

@@ -20,23 +20,57 @@
         "de": "Trenne die Behauptung vom Gefühl",
         "ar": "افصل الدعوى عن الشعور"
       },
-      "body": {
-        "en": "A clear mind first writes the claim in one plain sentence. Not the mood around it, not the tribe that likes it, just the claim. Then it asks what would have to be true for the sentence to hold, and what observation would wound it. Feelings can start the inquiry. They cannot finish it. Many arguments stay muddy because nobody will say the actual proposition. Once the proposition is visible, you can test it, narrow it, or drop it. Fog is comfortable. It is also how errors travel.",
-        "de": "Ein klarer Geist schreibt die Behauptung zuerst in einem schlichten Satz. Nicht die Stimmung darum, nicht den Stamm, der sie mag, nur die Behauptung. Dann fragt er, was wahr sein müsste, damit der Satz hält, und welche Beobachtung ihn verwunden würde. Gefühle können die Untersuchung beginnen. Beenden können sie sie nicht. Viele Streite bleiben trüb, weil niemand den eigentlichen Satz sagen will. Ist der Satz sichtbar, kannst du ihn prüfen, eingrenzen oder fallen lassen. Nebel ist bequem. Er ist auch der Weg, auf dem Irrtümer reisen.",
-        "ar": "العقل الواضح يكتب الدعوى أولا في جملة واحدة صريحة. لا المزاج حولها، ولا الجماعة التي تحبها، بل الدعوى فقط. ثم يسأل ما الذي يجب أن يكون صحيحا كي تصمد الجملة، وأي ملاحظة تجرحها. المشاعر تستطيع بدء التحقيق. ولا تستطيع إنهاؤه. كثير من الجدل يبقى عكرا لأن أحدا لا يقول القضية الفعلية. متى صارت القضية مرئية استطعت اختبارها أو تضييقها أو إسقاطها. الضباب مريح. وهو أيضا طريق سفر الأخطاء."
+      "points": {
+        "en": [
+          "Write the claim in one plain sentence.",
+          "Ask what must be true, and what would wound it.",
+          "Feelings can start the inquiry. They cannot finish it."
+        ],
+        "de": [
+          "Schreib die Behauptung in einem schlichten Satz.",
+          "Frag, was wahr sein muss und was sie verwunden würde.",
+          "Gefühle können die Untersuchung beginnen. Beenden können sie sie nicht."
+        ],
+        "ar": [
+          "اكتب الدعوى في جملة واحدة صريحة.",
+          "اسأل ما يجب أن يصح وما الذي يجرحها.",
+          "المشاعر تبدأ التحقيق ولا تنهيه."
+        ]
+      },
+      "takeaway": {
+        "en": "Fog is comfortable, and it is how errors travel.",
+        "de": "Nebel ist bequem, und so reisen Irrtümer.",
+        "ar": "الضباب مريح وهو طريق سفر الأخطاء."
       }
     },
     {
       "id": "steel",
       "title": {
-        "en": "State the other side so well they nod",
-        "de": "Trag die andere Seite so gut vor, dass sie nickt",
-        "ar": "اعرض الطرف الآخر حتى يومئ"
+        "en": "State the other side fairly",
+        "de": "Trag die andere Seite fair vor",
+        "ar": "اعرض الطرف الآخر بإنصاف"
       },
-      "body": {
-        "en": "A cheap debate wins by flattening the opponent. Clear thinking does the opposite. It rebuilds the strongest version of the other view, including the evidence that makes decent people hold it. If you cannot pass that test, you do not yet understand the disagreement. You only understand your caricature. This habit is slow and slightly humiliating, which is why it works. After you can state the other case fairly, your own case either grows sharper or honestly shrinks. Both outcomes are gains.",
-        "de": "Eine billige Debatte gewinnt, indem sie den Gegner platt macht. Klares Denken tut das Gegenteil. Es baut die stärkste Fassung der anderen Sicht neu, einschließlich der Belege, die anständige Menschen dazu bringen, sie zu halten. Bestehst du diese Prüfung nicht, verstehst du den Streit noch nicht. Du verstehst nur deine Karikatur. Diese Gewohnheit ist langsam und ein wenig demütigend, darum wirkt sie. Kannst du den anderen Fall fair vortragen, wird der eigene Fall entweder schärfer oder schrumpft ehrlich. Beide Ergebnisse sind Gewinn.",
-        "ar": "الجدل الرخيص يكسب بتسطيح الخصم. التفكير الواضح يفعل العكس. يعيد بناء أقوى صورة للرأي الآخر، بما فيها الدليل الذي يجعل أناسا لائقين يمسكونه. إذا لم تجتز هذا الاختبار فأنت لم تفهم الخلاف بعد. فهمت صورتك الساخرة فقط. هذه العادة بطيئة ومهينة قليلا، ولذلك تعمل. بعد أن تستطيع عرض قضية الآخر بإنصاف، إما أن تصير قضيتك أحد أو أن تنكمش بصدق. النتيجتان مكسب."
+      "points": {
+        "en": [
+          "A cheap debate wins by flattening the opponent.",
+          "Rebuild the strongest version of the other view.",
+          "If they would not nod, you do not understand the disagreement yet."
+        ],
+        "de": [
+          "Eine billige Debatte gewinnt, indem sie den Gegner platt macht.",
+          "Bau die stärkste Fassung der anderen Sicht neu.",
+          "Wenn sie nicht nicken würden, verstehst du den Streit noch nicht."
+        ],
+        "ar": [
+          "الجدل الرخيص يكسب بتسطيح الخصم.",
+          "أعد بناء أقوى صورة للرأي الآخر.",
+          "إذا لم يومئوا فأنت لم تفهم الخلاف بعد."
+        ]
+      },
+      "takeaway": {
+        "en": "A fair statement either sharpens your case or honestly shrinks it.",
+        "de": "Ein fairer Vortrag macht deine Sache schärfer oder lässt sie ehrlich schrumpfen.",
+        "ar": "العرض المنصف يشحذ قضيتك أو ينكمشها بصدق."
       }
     },
     {
@@ -46,10 +80,27 @@
         "de": "Frag nach dem Vergleich",
         "ar": "اسأل عن المقارنة"
       },
-      "body": {
-        "en": "A number without a baseline is a costume. Ten cases, a two percent rise, a million users: each figure needs a denominator, a time span, and a comparison. Compared with what? Since when? Out of how many? Clear thinking treats naked statistics as unfinished sentences. It also remembers that vivid stories stick harder than rates. One dramatic anecdote can outweigh a dull table in the imagination. Ask for the table anyway. Policy, money, and health decisions deserve arithmetic, not only atmosphere.",
-        "de": "Eine Zahl ohne Grundlinie ist ein Kostüm. Zehn Fälle, ein Anstieg um zwei Prozent, eine Million Nutzer: Jede Größe braucht einen Nenner, eine Zeitspanne und einen Vergleich. Verglichen womit? Seit wann? Von wie vielen? Klares Denken behandelt nackte Statistiken als unfertige Sätze. Es erinnert sich auch daran, dass lebendige Geschichten stärker haften als Raten. Eine dramatische Anekdote kann in der Vorstellung eine stumpfe Tabelle überwiegen. Frag trotzdem nach der Tabelle. Entscheidungen über Politik, Geld und Gesundheit verdienen Arithmetik, nicht nur Atmosphäre.",
-        "ar": "الرقم بلا خط أساس زي. عشر حالات، وارتفاع اثنان في المئة، ومليون مستخدم: كل مقدار يحتاج مقاما ومدة ومقارنة. مقارنة بماذا؟ منذ متى؟ من كم؟ يعامل التفكير الواضح الإحصاء العاري جملا غير مكتملة. ويتذكر أيضا أن القصص الحية تلتصق أقوى من المعدلات. حكاية درامية واحدة قد ترجح جدولا باهتا في الخيال. اطلب الجدول على أي حال. قرارات السياسة والمال والصحة تستحق الحساب، لا الجو وحده."
+      "points": {
+        "en": [
+          "A number without a baseline is a costume.",
+          "Ask compared with what, since when, and out of how many.",
+          "One vivid story can outweigh a dull table in the imagination."
+        ],
+        "de": [
+          "Eine Zahl ohne Grundlinie ist ein Kostüm.",
+          "Frag: verglichen womit, seit wann, von wie vielen?",
+          "Eine lebendige Geschichte kann in der Vorstellung eine stumpfe Tabelle überwiegen."
+        ],
+        "ar": [
+          "الرقم بلا خط أساس زي.",
+          "اسأل مقارنة بماذا ومنذ متى ومن كم.",
+          "قصة حية قد ترجح جدولا باهتا في الخيال."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask for the table anyway.",
+        "de": "Frag trotzdem nach der Tabelle.",
+        "ar": "اطلب الجدول على أي حال."
       }
     },
     {
@@ -59,10 +110,27 @@
         "de": "Zusammen ist nicht dasselbe wie weil",
         "ar": "المعية ليست هي السبب"
       },
-      "body": {
-        "en": "Two things can move together because one causes the other, because a third thing moves both, or because the pairing is a coincidence that a busy mind decorated. Clear thinking lists those options before it tells a causal story. It also looks for a mechanism: how, exactly, would A produce B? If no mechanism can be named, the story is still a guess. Experiments, natural comparisons, and time order help. Confidence does not. A confident causal tale is often just a plot that arrived early.",
-        "de": "Zwei Dinge können sich gemeinsam bewegen, weil eines das andere verursacht, weil ein drittes beide bewegt oder weil die Paarung ein Zufall ist, den ein beschäftigter Geist geschmückt hat. Klares Denken listet diese Möglichkeiten, bevor es eine Ursachsgeschichte erzählt. Es sucht auch nach einem Mechanismus: Wie genau würde A B erzeugen? Lässt sich kein Mechanismus nennen, bleibt die Geschichte eine Vermutung. Versuche, natürliche Vergleiche und die Zeitfolge helfen. Zuversicht nicht. Eine zuversichtliche Ursachserzählung ist oft nur eine Handlung, die zu früh kam.",
-        "ar": "قد يتحرك شيئان معا لأن أحدهما يسبب الآخر، أو لأن شيئا ثالثا يحركهما، أو لأن الاقتران مصادفة زينها عقل مشغول. التفكير الواضح يسرد هذه الاحتمالات قبل أن يحكي قصة سببية. ويبحث أيضا عن آلية: كيف بالضبط ينتج أ ب؟ إذا لم تسم آلية بقيت القصة تخمينا. التجارب والمقارنات الطبيعية وترتيب الزمن تعين. الثقة لا تعين. الحكاية السببية الواثقة كثيرا ما تكون مجرد حبكة وصلت مبكرا."
+      "points": {
+        "en": [
+          "Two things can move together for several reasons.",
+          "Look for a mechanism: how would A produce B?",
+          "Confidence is not evidence."
+        ],
+        "de": [
+          "Zwei Dinge können aus mehreren Gründen gemeinsam wandern.",
+          "Such eine Mechanik: wie würde A B erzeugen?",
+          "Zuversicht ist kein Beleg."
+        ],
+        "ar": [
+          "قد يتحرك شيئان معا لعدة أسباب.",
+          "ابحث عن آلية كيف ينتج أ ب.",
+          "الثقة ليست دليلا."
+        ]
+      },
+      "takeaway": {
+        "en": "If you cannot name the how, the story is still a guess.",
+        "de": "Kannst du das Wie nicht nennen, bleibt die Geschichte eine Vermutung.",
+        "ar": "إذا لم تسم الكيف بقيت القصة تخمينا."
       }
     },
     {
@@ -72,10 +140,27 @@
         "de": "Schreib, bis die Löcher erscheinen",
         "ar": "اكتب حتى تظهر الثقوب"
       },
-      "body": {
-        "en": "Thinking in the head feels smoother than it is. The mind skips steps and fills gaps with familiarity. Writing forces the steps onto a line where missing joints become visible. Explain the idea as if the reader is intelligent and uninformed. Where you wave your hand, you do not yet know. Revision is not cosmetic. It is the second half of thought. A short clear paragraph is harder to produce than a long cloudy one, and it is the form in which an idea can finally be shared, tested, and used.",
-        "de": "Denken im Kopf fühlt sich glatter an, als es ist. Der Geist überspringt Schritte und füllt Lücken mit Vertrautheit. Schreiben zwingt die Schritte auf eine Linie, auf der fehlende Fugen sichtbar werden. Erkläre die Idee, als wäre der Leser klug und uninformiert. Wo du mit der Hand wedelst, weißt du es noch nicht. Überarbeiten ist keine Kosmetik. Es ist die zweite Hälfte des Denkens. Ein kurzer klarer Absatz ist schwerer herzustellen als ein langer wolkiger, und er ist die Form, in der eine Idee endlich geteilt, geprüft und genutzt werden kann.",
-        "ar": "التفكير في الرأس يبدو أملس مما هو. العقل يتجاوز خطوات ويملأ الفجوات بالألفة. الكتابة تجبر الخطوات على سطر تصير فيه المفاصل الناقصة مرئية. اشرح الفكرة كأن القارئ ذكي وغير مطلع. حيث تلوح بيدك فأنت لا تعرف بعد. المراجعة ليست تجميلا. إنها النصف الثاني من الفكر. الفقرة القصيرة الواضحة أصعب إنتاجا من الطويلة الغائمة، وهي الشكل الذي تستطيع فيه الفكرة أخيرا أن تشارك وتختبر وتستخدم."
+      "points": {
+        "en": [
+          "Thinking in the head skips steps.",
+          "Writing puts the missing joints on a line.",
+          "Explain it as if the reader is smart and uninformed."
+        ],
+        "de": [
+          "Denken im Kopf überspringt Schritte.",
+          "Schreiben legt die fehlenden Fugen auf eine Linie.",
+          "Erkläre es, als wäre der Leser klug und uninformiert."
+        ],
+        "ar": [
+          "التفكير في الرأس يتجاوز خطوات.",
+          "الكتابة تضع المفاصل الناقصة على سطر.",
+          "اشرح كأن القارئ ذكي وغير مطلع."
+        ]
+      },
+      "takeaway": {
+        "en": "Where you wave your hand, you do not know it yet.",
+        "de": "Wo du mit der Hand wedelst, weißt du es noch nicht.",
+        "ar": "حيث تلوح بيدك فأنت لا تعرف بعد."
       }
     }
   ]

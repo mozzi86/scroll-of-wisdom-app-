@@ -16,27 +16,61 @@
     {
       "id": "inner-work",
       "title": {
-        "en": "The work is inward",
-        "de": "Die Arbeit liegt innen",
-        "ar": "العمل في الداخل"
+        "en": "Train the mind every day",
+        "de": "Übe den Geist jeden Tag",
+        "ar": "درّب عقلك كل يوم"
       },
-      "body": {
-        "en": "Marcus Aurelius wrote notes to himself while ruling an empire at war. The notes keep returning to one practical point: the mind can be trained. Other people, weather, and reputation sit outside your command. Your judgments, your next act, and the use you make of this hour sit inside it. He treats philosophy as daily hygiene, not as a public performance. If a thought makes you smaller, bitter, or theatrical, set it down and pick up a cleaner one. The page is a workshop. You leave it only to test the work in ordinary speech and ordinary duty.",
-        "de": "Mark Aurel schrieb Notizen an sich selbst, während er ein Reich im Krieg führte. Die Notizen kehren immer wieder zu einem praktischen Punkt zurück: Der Geist lässt sich üben. Andere Menschen, das Wetter und der Ruf liegen außerhalb deiner Macht. Deine Urteile, deine nächste Tat und der Gebrauch dieser Stunde liegen darin. Er behandelt Philosophie als tägliche Pflege, nicht als öffentliche Vorstellung. Macht dich ein Gedanke kleiner, bitter oder theatralisch, leg ihn ab und nimm einen klareren auf. Die Seite ist eine Werkstatt. Du verlässt sie nur, um die Arbeit im gewöhnlichen Sprechen und in der gewöhnlichen Pflicht zu prüfen.",
-        "ar": "كتب ماركوس أوريليوس ملاحظات لنفسه وهو يحكم إمبراطورية في حرب. وتعود الملاحظات دائما إلى نقطة عملية واحدة: العقل يمكن تدريبه. الناس الآخرون والطقس والسمعة تقع خارج سلطانك. أما أحكامك وفعلك التالي واستخدامك لهذه الساعة فتقع داخله. وهو يعامل الفلسفة عناية يومية لا عرضا أمام الناس. إذا جعلتك فكرة أصغر أو أمرّ أو أكثر تمثيلا فضعها جانبا والتقط فكرة أنظف. الصفحة ورشة. لا تغادرها إلا لتختبر العمل في الكلام العادي والواجب العادي."
+      "points": {
+        "en": [
+          "Other people and the weather sit outside your control.",
+          "Your next judgment and your next act are yours.",
+          "If a thought makes you bitter, put it down."
+        ],
+        "de": [
+          "Andere Menschen und das Wetter liegen nicht bei dir.",
+          "Dein nächstes Urteil und deine nächste Tat gehören dir.",
+          "Macht dich ein Gedanke bitter, leg ihn ab."
+        ],
+        "ar": [
+          "الناس الآخرون والطقس ليسا بيدك.",
+          "حكمك التالي وفعلك التالي لك.",
+          "إذا جعلتك فكرة مريرة فضعها جانبا."
+        ]
+      },
+      "takeaway": {
+        "en": "Philosophy is daily practice, not a speech.",
+        "de": "Philosophie ist tägliche Übung, keine Rede.",
+        "ar": "الفلسفة تمرين يومي لا خطاب."
       }
     },
     {
       "id": "morning",
       "title": {
-        "en": "Meet the day without surprise",
-        "de": "Dem Tag ohne Überraschung begegnen",
-        "ar": "قابل اليوم بلا دهشة"
+        "en": "Expect a noisy day",
+        "de": "Rechne mit einem lauten Tag",
+        "ar": "توقع يوما صاخبا"
       },
-      "body": {
-        "en": "He tells himself to expect friction. People will be vain, hurried, and unfair, because that is what untrained people often are. The reminder is not cynicism. It is a way to keep your own conduct intact when the room turns noisy. If you walk in already shocked, you hand the day to the first rude remark. If you walk in prepared, you can still be firm and still be decent. Preparation here means a short inner briefing: do the work in front of you, refuse the cheap quarrel, and remember that you share a city with imperfect neighbours, including yourself.",
-        "de": "Er sagt sich, er solle mit Reibung rechnen. Menschen werden eitel, eilig und ungerecht sein, weil ungeübte Menschen oft so sind. Die Erinnerung ist kein Zynismus. Sie ist ein Weg, das eigene Verhalten heil zu halten, wenn der Raum laut wird. Gehst du schon schockiert hinein, übergibst du den Tag der ersten groben Bemerkung. Gehst du vorbereitet hinein, kannst du fest bleiben und trotzdem anständig. Vorbereitung heißt hier eine kurze innere Einweisung: Tu die Arbeit vor dir, verweigere den billigen Streit und denk daran, dass du eine Stadt mit unvollkommenen Nachbarn teilst, dich selbst eingeschlossen.",
-        "ar": "يقول لنفسه أن يتوقع الاحتكاك. سيكون الناس مغرورين ومستعجلين وظالمين، لأن غير المدربين كثيرا ما يكونون كذلك. التذكير ليس تشاؤما. إنه طريقة لإبقاء سلوكك سليما حين يعلو ضجيج الغرفة. إذا دخلت وأنت مصدوم سلفا سلمت اليوم لأول كلمة فظة. وإذا دخلت مستعدا بقيت حازما وبقيت لائقا. الاستعداد هنا إحاطة داخلية قصيرة: أد العمل الذي أمامك، وارفض الخصومة الرخيصة، وتذكر أنك تشاطر مدينة جيرانا غير كاملين، ومنهم أنت."
+      "points": {
+        "en": [
+          "People will be rushed, vain, and unfair.",
+          "If you walk in shocked, the first rude remark wins.",
+          "Stay firm, and stay decent."
+        ],
+        "de": [
+          "Menschen werden eilig, eitel und ungerecht sein.",
+          "Gehst du schockiert hinein, gewinnt die erste grobe Bemerkung.",
+          "Bleib fest und bleib anständig."
+        ],
+        "ar": [
+          "سيكون الناس مستعجلين ومغرورين وظالمين.",
+          "إذا دخلت مصدوما فازت أول كلمة فظة.",
+          "ابق حازما وابق لائقا."
+        ]
+      },
+      "takeaway": {
+        "en": "Prepare your conduct before the room gets loud.",
+        "de": "Bereite dein Verhalten vor, bevor der Raum laut wird.",
+        "ar": "أعد سلوكك قبل أن تعلو الغرفة."
       }
     },
     {
@@ -46,36 +80,87 @@
         "de": "Die Zeit geht schon",
         "ar": "الوقت يمضي أصلا"
       },
-      "body": {
-        "en": "A recurring pressure in the notes is brevity. Fame fades, the body changes, and even the names of celebrated people become schoolroom dust. Marcus uses that fact as a broom, not as a reason to sulk. If the span is short, wasted anger is expensive. So is living as if someone else will start your real life later. The useful response is attention: do the next honest thing while you still have hands for it. Mortality, in this book, is a focusing tool. It cuts away pose and leaves the task that can still be done today.",
-        "de": "Ein wiederkehrender Druck in den Notizen ist die Kürze. Ruhm verblasst, der Körper verändert sich, und selbst die Namen berühmter Leute werden zu Schulstaub. Mark Aurel nutzt diese Tatsache als Besen, nicht als Grund zum Schmollen. Ist die Spanne kurz, ist verschwendeter Zorn teuer. Ebenso teuer ist es, so zu leben, als würde jemand anderes das eigentliche Leben später beginnen. Die nützliche Antwort ist Aufmerksamkeit: Tu das nächste ehrliche Ding, solange du noch Hände dafür hast. Sterblichkeit ist in diesem Buch ein Werkzeug zum Scharfstellen. Sie schneidet die Pose weg und lässt die Aufgabe, die heute noch getan werden kann.",
-        "ar": "ضغط متكرر في الملاحظات هو القصر. المجد يبهت، والجسد يتغير، وحتى أسماء المشاهير تصير غبارا مدرسيا. يستخدم ماركوس هذه الحقيقة مكنسة لا سببا للتذمر. إذا كانت المدة قصيرة فالغضب الضائع غال. وكذلك العيش كأن شخصا آخر سيبدأ حياتك الحقيقية لاحقا. الرد النافع هو الانتباه: أد الشيء الصادق التالي ما دامت لك يدان. الفناء في هذا الكتاب أداة تركيز. يقطع التصنع ويترك المهمة التي ما زال يمكن أداؤها اليوم."
+      "points": {
+        "en": [
+          "Fame fades and even famous names turn to dust.",
+          "Wasted anger is expensive when life is short.",
+          "Do the next honest thing today."
+        ],
+        "de": [
+          "Ruhm verblasst, und selbst berühmte Namen werden Staub.",
+          "Verschwendeter Zorn ist teuer, wenn das Leben kurz ist.",
+          "Tu heute das nächste ehrliche Ding."
+        ],
+        "ar": [
+          "المجد يبهت وحتى الأسماء الكبيرة تصير غبارا.",
+          "الغضب الضائع غال حين تكون الحياة قصيرة.",
+          "افعل اليوم الشيء الصادق التالي."
+        ]
+      },
+      "takeaway": {
+        "en": "Use the short span as a lamp, not a sulk.",
+        "de": "Nutze die kurze Spanne als Lampe, nicht zum Schmollen.",
+        "ar": "استخدم المدة القصيرة مصباحا لا تذمرا."
       }
     },
     {
       "id": "common-good",
       "title": {
-        "en": "You are built for the common work",
-        "de": "Du bist für die gemeinsame Arbeit gebaut",
-        "ar": "أنت مبني للعمل المشترك"
+        "en": "You are built to help",
+        "de": "Du bist zum Helfen gebaut",
+        "ar": "أنت مبني لتساعد"
       },
-      "body": {
-        "en": "The emperor keeps reminding himself that a person is not a sealed jar. Hands, speech, and judgment exist for use among others. Withdrawing into private grievance wastes the very faculties that make a life solid. He does not ask for saintly softness. He asks for contribution without drama: tell the truth, keep your post, and treat the difficult colleague as a fellow citizen rather than as an obstacle in your story. The common good here is local and concrete. It is the meeting, the household, the city, and the small justice of doing your share without waiting to be admired.",
-        "de": "Der Kaiser erinnert sich immer wieder daran, dass ein Mensch kein versiegeltes Gefäß ist. Hände, Sprache und Urteil gibt es zum Gebrauch unter anderen. Wer sich in private Kränkung zurückzieht, verschwendet genau die Kräfte, die ein Leben fest machen. Er verlangt keine heilige Sanftheit. Er verlangt Beitrag ohne Drama: Sag die Wahrheit, halte deinen Posten und behandle den schwierigen Kollegen als Mitbürger, nicht als Hindernis in deiner Geschichte. Das Gemeinwohl ist hier örtlich und konkret. Es ist die Sitzung, der Haushalt, die Stadt und die kleine Gerechtigkeit, den eigenen Teil zu tun, ohne auf Bewunderung zu warten.",
-        "ar": "يظل الإمبراطور يذكر نفسه أن الإنسان ليس إناء محكم الإغلاق. اليدان والكلام والحكم موجودة للاستخدام بين الآخرين. الانسحاب إلى شكوى خاصة يهدر الملكات التي تجعل الحياة صلبة. هو لا يطلب ليونة قديس. يطلب مساهمة بلا دراما: قل الحق، واحفظ موقعك، وعامل الزميل الصعب مواطنا لا عقبة في قصتك. الصالح العام هنا محلي وملموس. هو الاجتماع والبيت والمدينة والعدل الصغير في أداء نصيبك دون انتظار الإعجاب."
+      "points": {
+        "en": [
+          "Hands, speech, and judgment exist for other people.",
+          "Private grievance wastes the strength you have.",
+          "Do your share without waiting to be admired."
+        ],
+        "de": [
+          "Hände, Sprache und Urteil gibt es für andere Menschen.",
+          "Private Kränkung verschwendet die Kraft, die du hast.",
+          "Tu deinen Teil, ohne auf Bewunderung zu warten."
+        ],
+        "ar": [
+          "اليدان والكلام والحكم موجودة للآخرين.",
+          "الشكوى الخاصة تهدر القوة التي تملكها.",
+          "أد نصيبك دون انتظار الإعجاب."
+        ]
+      },
+      "takeaway": {
+        "en": "Show up for the common work in front of you.",
+        "de": "Sei da für die gemeinsame Arbeit vor dir.",
+        "ar": "احضر للعمل المشترك الذي أمامك."
       }
     },
     {
       "id": "opinion",
       "title": {
-        "en": "The event is smaller than the story",
-        "de": "Das Ereignis ist kleiner als die Geschichte",
-        "ar": "الحدث أصغر من الحكاية"
+        "en": "The story is louder than the event",
+        "de": "Die Geschichte ist lauter als das Ereignis",
+        "ar": "الحكاية أعلى من الحدث"
       },
-      "body": {
-        "en": "Many entries separate what happened from the tale you add. A delay, a slight, a lost comfort: these arrive as facts. Panic, insult, and self-pity arrive as commentary. Marcus trains the gap between the two. You cannot always stop the first blow. You can refuse to keep striking yourself with the second. This is not denial. You may still act, repair, and leave. You simply stop feeding a fire that no longer needs fuel. Clear seeing is the first kindness you can offer your own mind, and it makes every later choice less theatrical.",
-        "de": "Viele Einträge trennen, was geschah, von der Erzählung, die du hinzufügst. Eine Verzögerung, eine Kränkung, ein verlorener Komfort: Das kommt als Tatsache. Panik, Beleidigung und Selbstmitleid kommen als Kommentar. Mark Aurel übt die Lücke dazwischen. Den ersten Schlag kannst du nicht immer aufhalten. Du kannst dich weigern, dich mit dem zweiten weiter zu treffen. Das ist keine Verleugnung. Du darfst weiter handeln, reparieren und gehen. Du hörst nur auf, ein Feuer zu nähren, das keinen Brennstoff mehr braucht. Klares Sehen ist die erste Freundlichkeit, die du dem eigenen Geist schenken kannst, und es macht jede spätere Wahl weniger theatralisch.",
-        "ar": "تفصل ملاحظات كثيرة ما وقع عن الحكاية التي تضيفها. التأخير والإهانة وفقدان الراحة تصل وقائع. الذعر والشتيمة والشفقة على النفس تصل تعليقا. يدرب ماركوس الفجوة بين الاثنين. لا تستطيع دائما أن توقف الضربة الأولى. تستطيع أن ترفض أن تواصل ضرب نفسك بالثانية. هذا ليس إنكارا. يجوز لك أن تعمل وتصلح وتغادر. أنت فقط تكف عن تغذية نار لم تعد تحتاج وقودا. الرؤية الواضحة أول لطف تقدمه لعقلك، وهي تجعل كل اختيار لاحق أقل تمثيلا."
+      "points": {
+        "en": [
+          "A delay or a slight arrives as a fact.",
+          "Panic and self-pity are the tale you add.",
+          "You can act without hitting yourself twice."
+        ],
+        "de": [
+          "Eine Verzögerung oder Kränkung kommt als Tatsache.",
+          "Panik und Selbstmitleid sind die Erzählung, die du hinzufügst.",
+          "Du kannst handeln, ohne dich zweimal zu treffen."
+        ],
+        "ar": [
+          "التأخير أو الإهانة يصل واقعة.",
+          "الذعر والشفقة على النفس هما الحكاية التي تضيفها.",
+          "تستطيع أن تعمل دون أن تضرب نفسك مرتين."
+        ]
+      },
+      "takeaway": {
+        "en": "Separate what happened from the drama around it.",
+        "de": "Trenne, was geschah, vom Drama darum.",
+        "ar": "افصل ما وقع عن الدراما حوله."
       }
     }
   ]

@@ -16,40 +16,91 @@
     {
       "id": "time",
       "title": {
-        "en": "Guard the hours",
-        "de": "Hüte die Stunden",
-        "ar": "احرس الساعات"
+        "en": "Guard the hours you have",
+        "de": "Hüte deine Stunden",
+        "ar": "احرس ساعاتك"
       },
-      "body": {
-        "en": "Seneca writes to a friend as if time were the only property that cannot be replaced. People protect money and leave their hours unguarded. Visitors, vanity, and vague busyness carry the day off in small thefts. His counsel is practical: claim some part of each day, keep a few friendships that make you better, and stop postponing a decent life until conditions become perfect. Conditions rarely become perfect. The letters treat philosophy as a rescue of attention. If you do not choose what fills the hours, the noisiest claim in the room will choose for you.",
-        "de": "Seneca schreibt einem Freund, als wäre Zeit der einzige Besitz, der sich nicht ersetzen lässt. Menschen schützen Geld und lassen ihre Stunden unbewacht. Besucher, Eitelkeit und vage Geschäftigkeit tragen den Tag in kleinen Diebstählen fort. Sein Rat ist praktisch: Beanspruche einen Teil jedes Tages, halte ein paar Freundschaften, die dich besser machen, und hör auf, ein anständiges Leben zu verschieben, bis die Umstände vollkommen sind. Die Umstände werden selten vollkommen. Die Briefe behandeln Philosophie als Rettung der Aufmerksamkeit. Wählst du nicht, was die Stunden füllt, wählt der lauteste Anspruch im Raum für dich.",
-        "ar": "يكتب سينيكا إلى صديق كأن الوقت هو الملك الوحيد الذي لا يعوض. الناس يحمون المال ويتركون ساعاتهم بلا حراسة. الزوار والغرور والانشغال الغامض يحملون اليوم في سرقات صغيرة. نصحه عملي: خذ جزءا من كل يوم، واحفظ صداقات قليلة تجعلك أفضل، وكف عن تأجيل حياة لائقة حتى تصير الشروط كاملة. الشروط نادرا ما تصير كاملة. تعامل الرسائل الفلسفة إنقاذا للانتباه. إذا لم تختر ما يملأ الساعات اختار لك أعلى مطلب في الغرفة."
+      "points": {
+        "en": [
+          "People protect money and leave time unguarded.",
+          "Visitors, vanity, and vague busyness steal the day.",
+          "Claim a piece of each day on purpose."
+        ],
+        "de": [
+          "Menschen schützen Geld und lassen die Zeit unbewacht.",
+          "Besucher, Eitelkeit und vage Geschäftigkeit stehlen den Tag.",
+          "Beanspruche mit Absicht ein Stück jedes Tages."
+        ],
+        "ar": [
+          "الناس يحمون المال ويتركون الوقت بلا حراسة.",
+          "الزوار والغرور والانشغال الغامض يسرقون اليوم.",
+          "خذ عن قصد قطعة من كل يوم."
+        ]
+      },
+      "takeaway": {
+        "en": "If you do not choose the hours, noise will.",
+        "de": "Wählst du die Stunden nicht, wählt sie der Lärm.",
+        "ar": "إذا لم تختر الساعات اختارها الضجيج."
       }
     },
     {
       "id": "enough-wealth",
       "title": {
-        "en": "Wealth is a tool with a limit",
-        "de": "Reichtum ist ein Werkzeug mit Grenze",
-        "ar": "الثروة أداة لها حد"
+        "en": "Money is a tool with a limit",
+        "de": "Geld ist ein Werkzeug mit Grenze",
+        "ar": "المال أداة لها حد"
       },
-      "body": {
-        "en": "Seneca knew luxury from the inside and distrusted it. Money can buy tools, safety, and time. It cannot buy a steady mind, and the chase for more often spends the mind that money was supposed to free. He asks for a chosen enough: a standard that lets you stop. Without that standard, every gain becomes a new baseline and the race has no finish. The letters do not preach poverty as theatre. They preach ownership of appetite. Use wealth. Do not let wealth use the calendar, the friendships, and the sleep that make a person whole.",
-        "de": "Seneca kannte den Luxus von innen und misstraute ihm. Geld kann Werkzeuge, Sicherheit und Zeit kaufen. Einen festen Geist kann es nicht kaufen, und die Jagd nach mehr verbraucht oft den Geist, den das Geld befreien sollte. Er verlangt ein gewähltes Genug: einen Maßstab, der dich anhalten lässt. Ohne diesen Maßstab wird jeder Gewinn zur neuen Grundlinie, und das Rennen hat kein Ziel. Die Briefe predigen keine Armut als Theater. Sie predigen Besitz über den Appetit. Nutze Reichtum. Lass den Reichtum nicht den Kalender, die Freundschaften und den Schlaf nutzen, die einen Menschen ganz machen.",
-        "ar": "عرف سينيكا الترف من الداخل وارتاب فيه. المال يشتري أدوات وأمانا ووقتا. لكنه لا يشتري عقلا ثابتا، ومطاردة المزيد كثيرا ما تنفق العقل الذي كان يفترض أن يحرره المال. يطلب كفاية مختارة: معيارا يسمح لك أن تتوقف. بلا هذا المعيار يصير كل مكسب خطا جديدا ولا نهاية للسباق. الرسائل لا تعظ بالفقر مسرحا. تعظ بملكية الشهوة. استخدم الثروة. ولا تدع الثروة تستخدم التقويم والصداقات والنوم التي تجعل الإنسان كاملا."
+      "points": {
+        "en": [
+          "Cash can buy tools, safety, and time.",
+          "It cannot buy a steady mind.",
+          "Pick an enough, then stop the race."
+        ],
+        "de": [
+          "Geld kann Werkzeuge, Sicherheit und Zeit kaufen.",
+          "Einen festen Geist kann es nicht kaufen.",
+          "Wähle ein Genug und beende das Rennen."
+        ],
+        "ar": [
+          "المال يشتري أدوات وأمانا ووقتا.",
+          "ولا يشتري عقلا ثابتا.",
+          "اختر كفاية ثم أوقف السباق."
+        ]
+      },
+      "takeaway": {
+        "en": "Use wealth. Do not let wealth use your life.",
+        "de": "Nutze Reichtum. Lass ihn nicht dein Leben nutzen.",
+        "ar": "استخدم الثروة ولا تدعها تستخدم حياتك."
       }
     },
     {
       "id": "friendship",
       "title": {
-        "en": "Choose friends who tell the truth",
-        "de": "Wähle Freunde, die die Wahrheit sagen",
-        "ar": "اختر أصدقاء يقولون الحق"
+        "en": "Keep friends who tell the truth",
+        "de": "Halte Freunde, die die Wahrheit sagen",
+        "ar": "أبق أصدقاء يقولون الحق"
       },
-      "body": {
-        "en": "A letter on friendship warns against collecting companions as decoration. A useful friend is someone with whom you can be unfinished and still be honest. Seneca wants company that corrects you without humiliation and enjoys you without flattery. He also asks you to become that kind of person first. Trust grows where speech is plain and loyalty is quiet. If a circle only applauds, it is a mirror, not a school. Keep fewer people if you must, and keep the ones who will still sit with you when the performance is over.",
-        "de": "Ein Brief über Freundschaft warnt davor, Gefährten als Schmuck zu sammeln. Ein nützlicher Freund ist jemand, bei dem du unfertig und trotzdem ehrlich sein kannst. Seneca will Gesellschaft, die dich ohne Demütigung berichtigt und dich ohne Schmeichelei mag. Er bittet dich auch, zuerst selbst so ein Mensch zu werden. Vertrauen wächst, wo die Rede klar und die Treue still ist. Wenn ein Kreis nur applaudiert, ist er ein Spiegel, keine Schule. Halte weniger Menschen, wenn es sein muss, und halte die, die noch bei dir sitzen, wenn die Vorstellung vorbei ist.",
-        "ar": "تحذر رسالة عن الصداقة من جمع الرفاق زينة. الصديق النافع من تستطيع عنده أن تكون غير مكتمل وأن تبقى صادقا. يريد سينيكا صحبة تصححك بلا إذلال وتستمتع بك بلا تملق. ويطلب أيضا أن تصير أنت هذا الشخص أولا. تنمو الثقة حيث يكون الكلام صريحا والوفاء هادئا. إذا كانت الحلقة تصفق فقط فهي مرآة لا مدرسة. احتفظ بعدد أقل إن لزم، واحتفظ بمن يجلسون معك بعد انتهاء العرض."
+      "points": {
+        "en": [
+          "A useful friend lets you be unfinished and honest.",
+          "A circle that only applauds is a mirror.",
+          "Become the kind of friend you want."
+        ],
+        "de": [
+          "Ein nützlicher Freund lässt dich unfertig und ehrlich sein.",
+          "Ein Kreis, der nur applaudiert, ist ein Spiegel.",
+          "Werde selbst der Freund, den du willst."
+        ],
+        "ar": [
+          "الصديق النافع يدعك غير مكتمل وصادقا.",
+          "الحلقة التي تصفق فقط مرآة.",
+          "كن أنت الصديق الذي تريده."
+        ]
+      },
+      "takeaway": {
+        "en": "Keep fewer people if they will stay when the show ends.",
+        "de": "Halte weniger Menschen, wenn sie bleiben, wenn die Show endet.",
+        "ar": "أبق عددا أقل إذا بقوا بعد انتهاء العرض."
       }
     },
     {
@@ -59,10 +110,27 @@
         "de": "Lies weniger, übe mehr",
         "ar": "اقرأ أقل ومارس أكثر"
       },
-      "body": {
-        "en": "Seneca teases the student who collects sayings and never tests them. Philosophy that stays on the tongue is entertainment. The letters ask for a short daily drill: review the day, notice where you were captured by anger or fear, and choose one correction for tomorrow. He prefers a few ideas used until they change conduct over a library that never leaves the shelf. Learning here is closer to training a craft. You return to the same simple moves until they hold under pressure, which is the only place they matter.",
-        "de": "Seneca neckt den Schüler, der Sprüche sammelt und sie nie prüft. Philosophie, die auf der Zunge bleibt, ist Unterhaltung. Die Briefe verlangen eine kurze tägliche Übung: Geh den Tag durch, bemerke, wo Zorn oder Angst dich gefangen haben, und wähle eine Korrektur für morgen. Er zieht wenige Ideen, die so lange benutzt werden, bis sie das Verhalten ändern, einer Bibliothek vor, die das Regal nie verlässt. Lernen ist hier näher am Üben eines Handwerks. Du kehrst zu denselben einfachen Zügen zurück, bis sie unter Druck halten, und nur dort zählen sie.",
-        "ar": "يمازح سينيكا الطالب الذي يجمع الأقوال ولا يختبرها. الفلسفة التي تبقى على اللسان ترفيه. تطلب الرسائل تمرينا يوميا قصيرا: راجع اليوم، ولاحظ أين أسرك الغضب أو الخوف، واختر تصحيحا واحدا للغد. يفضل أفكارا قليلة تستخدم حتى تغير السلوك على مكتبة لا تغادر الرف. التعلم هنا أقرب إلى تمرين حرفة. تعود إلى الحركات البسيطة نفسها حتى تصمد تحت الضغط، وهذا هو الموضع الوحيد الذي تهم فيه."
+      "points": {
+        "en": [
+          "Collected sayings that never get tested are entertainment.",
+          "Review the day and pick one correction.",
+          "Repeat a few moves until they hold under pressure."
+        ],
+        "de": [
+          "Gesammelte Sprüche, die nie geprüft werden, sind Unterhaltung.",
+          "Geh den Tag durch und wähle eine Korrektur.",
+          "Wiederhole wenige Züge, bis sie unter Druck halten."
+        ],
+        "ar": [
+          "الأقوال المجموعة التي لا تختبر ترفيه.",
+          "راجع اليوم واختر تصحيحا واحدا.",
+          "كرر حركات قليلة حتى تصمد تحت الضغط."
+        ]
+      },
+      "takeaway": {
+        "en": "A used idea beats a shelf of unused ones.",
+        "de": "Eine benutzte Idee schlägt ein Regal unbenutzter Ideen.",
+        "ar": "الفكرة المستعملة تهزم رفا غير مستعمل."
       }
     }
   ]

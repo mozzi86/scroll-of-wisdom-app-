@@ -72,20 +72,32 @@ def validate_deck(deck: dict, origin: str) -> list[str]:
             errors.append(f"{where}: duplicate card id {cid}")
         else:
             seen.add(cid)
-        for field in ("title", "body"):
-            block = card.get(field)
-            if not isinstance(block, dict):
-                errors.append(f"{where}: {field}.en, {field}.de and {field}.ar are required")
-                continue
+        title_block = card.get("title")
+        if not isinstance(title_block, dict):
+            errors.append(f"{where}: title.en, title.de and title.ar are required")
+        else:
             for lang in ("en", "de", "ar"):
-                text = block.get(lang)
+                text = title_block.get(lang)
                 if not isinstance(text, str) or not text.strip():
-                    errors.append(f"{where}: {field}.{lang} is required")
-                    continue
-                if field == "body":
-                    n = words(text)
-                    if n < 60 or n > 140:
-                        errors.append(f"{where}: body.{lang} has {n} words (need 60-140)")
+                    errors.append(f"{where}: title.{lang} is required")
+        points = card.get("points")
+        takeaway = card.get("takeaway")
+        if not isinstance(points, dict) or not isinstance(takeaway, dict):
+            errors.append(f"{where}: points and takeaway are required")
+            continue
+        for lang in ("en", "de", "ar"):
+            lines = points.get(lang)
+            punch = takeaway.get(lang)
+            if not isinstance(lines, list) or not (2 <= len(lines) <= 3) or not all(isinstance(x, str) and x.strip() for x in lines):
+                errors.append(f"{where}: points.{lang} must be 2 or 3 short lines")
+                continue
+            if not isinstance(punch, str) or not punch.strip():
+                errors.append(f"{where}: takeaway.{lang} is required")
+                continue
+            total = words(title_block.get(lang, "")) + sum(words(x) for x in lines) + words(punch)
+            lo, hi = (24, 60) if lang == "ar" else (32, 58)
+            if total < lo or total > hi:
+                errors.append(f"{where}: {lang} card has {total} words (need about 35-55)")
     return errors
 
 

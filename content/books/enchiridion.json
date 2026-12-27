@@ -20,10 +20,27 @@
         "de": "Ordne, was dir gehört",
         "ar": "رتب ما يخصك"
       },
-      "body": {
-        "en": "Epictetus opens with a sorting rule that can fit on a card. Some things are up to you: judgment, intention, desire, and aversion. Other things are not: body, property, reputation, and office. Confusion between the two lists is the usual source of misery. If you demand that the second list obey you, you will live as a hostage. If you tend the first list carefully, you can meet loss without becoming smaller. The handbook is short because the practice is meant to be carried, not admired on a shelf. Sort first. Then spend effort only where effort can land.",
-        "de": "Epiktet beginnt mit einer Sortierregel, die auf eine Karte passt. Manches liegt bei dir: Urteil, Absicht, Begehren und Abneigung. Anderes liegt nicht bei dir: Körper, Besitz, Ruf und Amt. Die Verwechslung der beiden Listen ist die übliche Quelle des Elends. Verlangst du, dass die zweite Liste dir gehorcht, lebst du als Geisel. Pflegst du die erste Liste sorgfältig, kannst du Verlust begegnen, ohne kleiner zu werden. Das Handbuch ist kurz, weil die Übung mitgetragen und nicht im Regal bewundert werden soll. Sortiere zuerst. Dann setze Mühe nur dort ein, wo Mühe ankommen kann.",
-        "ar": "يفتتح إبكتاتوس بقاعدة ترتيب تسع على بطاقة. بعض الأمور بيدك: الحكم والقصد والرغبة والنفور. وبعضها ليس بيدك: الجسد والملك والسمعة والمنصب. الخلط بين القائمتين هو المصدر المعتاد للشقاء. إذا طلبت أن تطيعك القائمة الثانية عشت رهينة. وإذا رعيت القائمة الأولى بعناية استطعت لقاء الخسارة دون أن تصغر. الكتيب قصير لأن التمرين معد ليُحمل لا ليُعجب به على رف. رتب أولا. ثم أنفق الجهد حيث يمكن للجهد أن يصل."
+      "points": {
+        "en": [
+          "Judgment, effort, and desire are up to you.",
+          "Body, money, and reputation are not.",
+          "Spend force only where force can land."
+        ],
+        "de": [
+          "Urteil, Mühe und Wunsch liegen bei dir.",
+          "Körper, Geld und Ruf liegen nicht bei dir.",
+          "Setze Kraft nur dort ein, wo sie ankommen kann."
+        ],
+        "ar": [
+          "الحكم والجهد والرغبة بيدك.",
+          "الجسد والمال والسمعة ليست بيدك.",
+          "أنفق القوة حيث يمكن أن تصل فقط."
+        ]
+      },
+      "takeaway": {
+        "en": "Misery starts when you mix the two lists.",
+        "de": "Elend beginnt, wenn du die beiden Listen vermischst.",
+        "ar": "الشقاء يبدأ حين تخلط القائمتين."
       }
     },
     {
@@ -33,23 +50,57 @@
         "de": "Halte inne, bevor du zustimmst",
         "ar": "تمهل قبل أن توافق"
       },
-      "body": {
-        "en": "A harsh impression arrives quickly: this is unbearable, this person ruined me, this delay is an insult. Epictetus asks you to greet the impression before you sign it. Say, in effect, that it is only an appearance, not yet a verdict. That tiny delay is the whole art. In the delay you can ask what is actually in your hands and what story you are adding. People who skip the pause become servants of the first feeling that shouts. People who keep the pause can still feel strongly and still choose a cleaner next step.",
-        "de": "Ein harter Eindruck kommt schnell: Das ist unerträglich, dieser Mensch hat mich ruiniert, diese Verzögerung ist eine Beleidigung. Epiktet bittet dich, den Eindruck zu begrüßen, bevor du ihn unterschreibst. Sag im Grunde, dass es nur eine Erscheinung ist, noch kein Urteil. Diese winzige Verzögerung ist die ganze Kunst. In der Verzögerung kannst du fragen, was wirklich in deiner Hand liegt und welche Geschichte du hinzufügst. Wer die Pause überspringt, wird Diener des ersten Gefühls, das schreit. Wer die Pause hält, kann weiter stark fühlen und trotzdem den klareren nächsten Schritt wählen.",
-        "ar": "يصل الانطباع القاسي سريعا: هذا لا يطاق، هذا الشخص حطمني، هذا التأخير إهانة. يطلب إبكتاتوس أن تحيي الانطباع قبل أن توقعه. قل في أثرك إنه مجرد ظهور، وليس بعد حكما. هذا التأخير الصغير هو الفن كله. في التأخير تستطيع أن تسأل ما الذي في يدك حقا وأي قصة تضيفها. من يتجاوز الوقفة يصير خادما لأول شعور يصرخ. ومن يحفظ الوقفة يستطيع أن يشعر بقوة وأن يختار مع ذلك الخطوة التالية الأنظف."
+      "points": {
+        "en": [
+          "A harsh first thought arrives fast.",
+          "Call it an appearance, not yet a verdict.",
+          "In that gap you can choose a cleaner step."
+        ],
+        "de": [
+          "Ein harter erster Gedanke kommt schnell.",
+          "Nenne ihn eine Erscheinung, noch kein Urteil.",
+          "In dieser Lücke kannst du den klareren Schritt wählen."
+        ],
+        "ar": [
+          "الفكرة القاسية الأولى تصل بسرعة.",
+          "سمها ظهورا لا حكما بعد.",
+          "في تلك الفجوة تختار خطوة أنظف."
+        ]
+      },
+      "takeaway": {
+        "en": "Do not sign the first feeling that shouts.",
+        "de": "Unterschreibe nicht das erste Gefühl, das schreit.",
+        "ar": "لا توقع أول شعور يصرخ."
       }
     },
     {
       "id": "roles",
       "title": {
-        "en": "Play the part you actually have",
-        "de": "Spiel die Rolle, die du wirklich hast",
-        "ar": "العب الدور الذي تملكه حقا"
+        "en": "Play the part you have",
+        "de": "Spiel die Rolle, die du hast",
+        "ar": "العب الدور الذي تملكه"
       },
-      "body": {
-        "en": "The handbook treats life as a role you did not fully cast. You may be a child, a parent, a neighbour, a worker, a guest. Each role carries duties that do not wait for your mood. Epictetus is blunt: wishing you had a different script is a way of missing the scene you are in. Do the part cleanly. If the play is short, that is not a reason to act badly. If others hiss, that is their noise. Your work is the quality of the performance you can still control, including courtesy when courtesy is costly.",
-        "de": "Das Handbuch behandelt das Leben als eine Rolle, die du nicht ganz selbst besetzt hast. Du kannst Kind sein, Elternteil, Nachbar, Arbeiter, Gast. Jede Rolle trägt Pflichten, die nicht auf deine Laune warten. Epiktet ist knapp: Sich ein anderes Skript zu wünschen ist ein Weg, die Szene zu verpassen, in der du stehst. Spiel den Teil sauber. Ist das Stück kurz, ist das kein Grund, schlecht zu spielen. Zischen andere, ist das ihr Lärm. Deine Arbeit ist die Qualität der Aufführung, die du noch steuern kannst, einschließlich Höflichkeit, wenn Höflichkeit teuer ist.",
-        "ar": "يعامل الكتيب الحياة دورا لم تختر توزيعه كله. قد تكون ولدا أو والدا أو جارا أو عاملا أو ضيفا. وكل دور يحمل واجبات لا تنتظر مزاجك. إبكتاتوس صريح: تمني نص آخر طريقة لتفويت المشهد الذي أنت فيه. أد الدور بنظافة. إذا كانت المسرحية قصيرة فليس ذلك سببا لسوء الأداء. إذا صفر الآخرون فذلك ضجيجهم. عملك هو جودة الأداء الذي ما زلت تضبطه، ومنه اللطف حين يكون اللطف مكلفا."
+      "points": {
+        "en": [
+          "You may be a parent, worker, guest, or friend.",
+          "Each role has duties that ignore your mood.",
+          "Do the part cleanly, even if others hiss."
+        ],
+        "de": [
+          "Du kannst Elternteil, Arbeiter, Gast oder Freund sein.",
+          "Jede Rolle hat Pflichten, die deine Laune ignorieren.",
+          "Spiel den Teil sauber, auch wenn andere zischen."
+        ],
+        "ar": [
+          "قد تكون والدا أو عاملا أو ضيفا أو صديقا.",
+          "لكل دور واجبات لا تنتظر مزاجك.",
+          "أد الدور بنظافة حتى لو صفر الآخرون."
+        ]
+      },
+      "takeaway": {
+        "en": "Wishing for another script misses this scene.",
+        "de": "Wer sich ein anderes Skript wünscht, verpasst diese Szene.",
+        "ar": "تمني نص آخر يفوتك هذا المشهد."
       }
     },
     {
@@ -59,10 +110,27 @@
         "de": "Kenne den Preis des Wollens",
         "ar": "اعرف ثمن الرغبة"
       },
-      "body": {
-        "en": "If you want a quiet mind, Epictetus says, notice the hidden fees of ordinary wishes. To want praise is to rent your peace to other people's tongues. To want every plan to succeed is to sign a contract with chance. He is not against action or ambition. He is against unpaid bills. Before you chase a thing, ask what you must hand over if it fails or if it arrives and then leaves. A wish with a known price can be chosen freely. A wish with a hidden price owns you the moment the world refuses to cooperate.",
-        "de": "Willst du einen ruhigen Geist, sagt Epiktet, dann bemerke die versteckten Gebühren gewöhnlicher Wünsche. Lob zu wollen heißt, den eigenen Frieden an die Zungen anderer zu vermieten. Zu wollen, dass jeder Plan gelingt, heißt, einen Vertrag mit dem Zufall zu unterschreiben. Er ist nicht gegen Handeln oder Ehrgeiz. Er ist gegen unbezahlte Rechnungen. Bevor du einer Sache nachjagst, frag, was du abgeben musst, wenn sie scheitert oder wenn sie kommt und wieder geht. Ein Wunsch mit bekanntem Preis kann frei gewählt werden. Ein Wunsch mit verstecktem Preis besitzt dich in dem Moment, in dem die Welt nicht mitspielt.",
-        "ar": "إذا أردت عقلا هادئا، يقول إبكتاتوس، فلاحظ الرسوم الخفية للرغبات العادية. أن تريد المديح يعني أن تؤجر سلامك لألسنة الآخرين. أن تريد نجاح كل خطة يعني أن توقع عقدا مع المصادفة. هو ليس ضد العمل أو الطموح. هو ضد الفواتير غير المدفوعة. قبل أن تطارد شيئا اسأل ما الذي يجب أن تسلمه إذا فشل أو إذا جاء ثم غادر. الرغبة ذات الثمن المعلوم يمكن اختيارها بحرية. والرغبة ذات الثمن الخفي تملكك لحظة ترفض الدنيا أن تتعاون."
+      "points": {
+        "en": [
+          "Wanting praise rents your peace to other tongues.",
+          "Wanting every plan to succeed signs a deal with chance.",
+          "Choose only wishes whose cost you can name."
+        ],
+        "de": [
+          "Lob zu wollen vermietet deinen Frieden an fremde Zungen.",
+          "Jeden Plan gelingen zu sehen schließt einen Handel mit dem Zufall.",
+          "Wähle nur Wünsche, deren Preis du nennen kannst."
+        ],
+        "ar": [
+          "طلب المديح يؤجر سلامك لألسنة الآخرين.",
+          "طلب نجاح كل خطة يوقع صفقة مع المصادفة.",
+          "اختر فقط رغبات تستطيع تسمية ثمنها."
+        ]
+      },
+      "takeaway": {
+        "en": "A hidden price owns you when life says no.",
+        "de": "Ein versteckter Preis besitzt dich, wenn das Leben Nein sagt.",
+        "ar": "الثمن الخفي يملكك حين تقول الحياة لا."
       }
     }
   ]

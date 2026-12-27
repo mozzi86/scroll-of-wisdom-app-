@@ -16,53 +16,121 @@
     {
       "id": "own-mind",
       "title": {
-        "en": "Trust the thought that is actually yours",
-        "de": "Trau dem Gedanken, der wirklich deiner ist",
-        "ar": "ثق بالفكرة التي هي لك حقا"
+        "en": "Trust the thought you earned",
+        "de": "Trau dem Gedanken, den du verdient hast",
+        "ar": "ثق بالفكرة التي كسبتها"
       },
-      "body": {
-        "en": "Emerson argues that people abandon their own perception too quickly. A fresh insight arrives, then the crowd's frown or a famous name talks them out of it. He asks the reader to honour the private seeing long enough to test it in speech and work. This is not a license for stubborn ignorance. It is a warning against borrowed conviction. If you only repeat what is safe to repeat, you never find out what you can actually stand on. Self-reliance begins as loyalty to a thought you have earned by looking.",
-        "de": "Emerson legt dar, dass Menschen ihre eigene Wahrnehmung zu schnell aufgeben. Eine frische Einsicht kommt, dann redet ihnen das Stirnrunzeln der Menge oder ein berühmter Name sie wieder aus. Er bittet den Leser, das private Sehen lange genug zu ehren, um es in Rede und Arbeit zu prüfen. Das ist kein Freibrief für störrische Unwissenheit. Es ist eine Warnung vor geliehener Überzeugung. Wiederholst du nur, was zu wiederholen sicher ist, findest du nie heraus, worauf du wirklich stehen kannst. Selbstvertrauen beginnt als Treue zu einem Gedanken, den du dir durch Hinsehen verdient hast.",
-        "ar": "يرى إمرسون أن الناس يتخلون عن إدراكهم الخاص بسرعة زائدة. تصل بصيرة طازجة، ثم يصرفهم عنها عبوس الجمهور أو اسم مشهور. يطلب من القارئ أن يكرم الرؤية الخاصة وقتا يكفي لاختبارها في الكلام والعمل. هذا ليس إذنا بالجهل العنيد. إنه تحذير من يقين مستعار. إذا كنت تكرر فقط ما يسلم تكراره فلن تعرف أبدا على أي شيء تستطيع أن تقف. الاعتماد على النفس يبدأ ولاء لفكرة كسبتها بالنظر."
+      "points": {
+        "en": [
+          "A fresh insight often gets talked down by the crowd.",
+          "Honor your own seeing long enough to test it.",
+          "Repeating only safe lines never shows what you can stand on."
+        ],
+        "de": [
+          "Eine frische Einsicht wird oft von der Menge wegredet.",
+          "Ehre das eigene Sehen lange genug, um es zu prüfen.",
+          "Nur sichere Sätze zu wiederholen zeigt nie, worauf du stehen kannst."
+        ],
+        "ar": [
+          "البصيرة الطازجة كثيرا ما يصرفها الجمهور.",
+          "أكرم رؤيتك وقتا يكفي لاختبارها.",
+          "تكرار الجمل الآمنة فقط لا يريك على ماذا تقف."
+        ]
+      },
+      "takeaway": {
+        "en": "Self-reliance starts as loyalty to a thought you earned.",
+        "de": "Selbstvertrauen beginnt als Treue zu einem Gedanken, den du verdient hast.",
+        "ar": "الاعتماد على النفس يبدأ ولاء لفكرة كسبتها."
       }
     },
     {
       "id": "conformity",
       "title": {
-        "en": "Conformity is a soft prison",
-        "de": "Anpassung ist ein weiches Gefängnis",
-        "ar": "المسايرة سجن ناعم"
+        "en": "Fitting in can trap you",
+        "de": "Hineinzupassen kann dich fangen",
+        "ar": "الملاءمة قد تحبسك"
       },
-      "body": {
-        "en": "The essay treats social imitation as a quiet thief. People dress, vote, and even feel according to a pattern they never chose, then call the pattern taste or duty. Emerson wants a sturdier centre. You can still be courteous. You do not have to rent your conscience to the room. The cost of always fitting in is a life that looks acceptable and feels second-hand. The cost of standing apart is friction. He prefers the friction, because a borrowed life cannot be repaired from the inside.",
-        "de": "Der Essay behandelt gesellschaftliche Nachahmung als stillen Dieb. Menschen kleiden sich, stimmen ab und fühlen sogar nach einem Muster, das sie nie gewählt haben, und nennen das Muster dann Geschmack oder Pflicht. Emerson will eine festere Mitte. Du kannst weiter höflich sein. Du musst dein Gewissen nicht an den Raum vermieten. Der Preis, immer hineinzupassen, ist ein Leben, das annehmbar aussieht und sich aus zweiter Hand anfühlt. Der Preis, abseits zu stehen, ist Reibung. Er zieht die Reibung vor, weil ein geliehenes Leben sich von innen nicht reparieren lässt.",
-        "ar": "يعامل المقال التقليد الاجتماعي لصا هادئا. الناس يلبسون ويصوتون بل ويشعرون وفق نمط لم يختاروه، ثم يسمون النمط ذوقا أو واجبا. يريد إمرسون مركزا أصلب. تستطيع أن تبقى مهذبا مع الناس. لست مضطرا أن تؤجر ضميرك للغرفة أو أن تستعير رأيها كي تشعر بالأمان. ثمن الملاءمة الدائمة حياة تبدو مقبولة وتشعر أنها مستعملة من قبل. وثمن الوقوف جانبا احتكاك يومي. يفضل الاحتكاك، لأن الحياة المستعارة لا تصلح من الداخل مهما بدا مظهرها مرتبا."
+      "points": {
+        "en": [
+          "People copy dress, votes, and even feelings.",
+          "You can stay polite without renting your conscience.",
+          "A borrowed life looks fine and feels second-hand."
+        ],
+        "de": [
+          "Menschen kopieren Kleidung, Stimmen und sogar Gefühle.",
+          "Du kannst höflich bleiben, ohne dein Gewissen zu vermieten.",
+          "Ein geliehenes Leben sieht gut aus und fühlt sich gebraucht an."
+        ],
+        "ar": [
+          "الناس ينسخون اللباس والأصوات وحتى المشاعر.",
+          "تستطيع البقاء مهذبا دون تأجير ضميرك.",
+          "الحياة المستعارة تبدو حسنة وتشعر أنها مستعملة."
+        ]
+      },
+      "takeaway": {
+        "en": "Choose the friction of standing apart.",
+        "de": "Wähle die Reibung, abseits zu stehen.",
+        "ar": "اختر احتكاك الوقوف جانبا."
       }
     },
     {
       "id": "consistency",
       "title": {
-        "en": "Do not worship yesterday's sentence",
-        "de": "Verehre nicht den Satz von gestern",
-        "ar": "لا تعبد جملة الأمس"
+        "en": "Do not worship yesterday",
+        "de": "Verehre nicht das Gestern",
+        "ar": "لا تعبد الأمس"
       },
-      "body": {
-        "en": "A famous sting in the essay is aimed at rigid consistency. If a new fact or a clearer seeing arrives, clinging to an old public statement can become vanity dressed as integrity. Emerson would rather be alive to the present than loyal to a fossil of his own speech. The usable point is humility with a spine. Change your mind when the ground changes, and say so without theatre. People who never revise become museums. People who revise every hour become weather. The middle path is to hold a view firmly and still keep the door open to better evidence.",
-        "de": "Ein berühmter Stich des Essays zielt auf starre Folgerichtigkeit. Kommt eine neue Tatsache oder ein klareres Sehen, kann das Festhalten an einer alten öffentlichen Aussage Eitelkeit im Gewand der Integrität werden. Emerson will lieber dem Gegenwärtigen lebendig sein als einem Fossil der eigenen Rede treu. Der brauchbare Punkt ist Demut mit Rückgrat. Ändere deine Meinung, wenn sich der Boden ändert, und sag es ohne Theater. Wer nie revidiert, wird zum Museum. Wer jede Stunde revidiert, wird zum Wetter. Der mittlere Weg hält eine Sicht fest und lässt die Tür für bessere Belege trotzdem offen.",
-        "ar": "لسعة مشهورة في المقال موجهة إلى الاتساق الجامد. إذا وصلت واقعة جديدة أو رؤية أوضح، فقد يصير التشبث بتصريح علني قديم غرورا في ثوب الاستقامة. يفضل إمرسون أن يكون حيا للحاضر على أن يكون وفيا لأحفورة من كلامه. النقطة الصالحة تواضع ذو عمود فقري. غير رأيك حين يتغير الأرض، وقل ذلك بلا مسرح. من لا يراجع أبدا يصير متحفا. ومن يراجع كل ساعة يصير طقسا. الطريق الأوسط أن تمسك رأيا بثبات وتبقي الباب مفتوحا لدليل أفضل."
+      "points": {
+        "en": [
+          "A new fact can make an old public line vain.",
+          "Change your mind when the ground changes.",
+          "Never revising becomes a museum. Revising every hour becomes weather."
+        ],
+        "de": [
+          "Eine neue Tatsache kann eine alte öffentliche Zeile eitel machen.",
+          "Ändere deine Meinung, wenn sich der Boden ändert.",
+          "Nie zu revidieren wird zum Museum. Jede Stunde zu revidieren wird zum Wetter."
+        ],
+        "ar": [
+          "الواقعة الجديدة قد تجعل الجملة العلنية القديمة غرورا.",
+          "غير رأيك حين يتغير الأرض.",
+          "عدم المراجعة يصير متحفا والمراجعة كل ساعة تصير طقسا."
+        ]
+      },
+      "takeaway": {
+        "en": "Hold a view firmly and keep the door open.",
+        "de": "Halte eine Sicht fest und lass die Tür offen.",
+        "ar": "أمسك رأيا بثبات واترك الباب مفتوحا."
       }
     },
     {
       "id": "work",
       "title": {
-        "en": "Your work is the honest signature",
-        "de": "Deine Arbeit ist die ehrliche Unterschrift",
-        "ar": "عملك هو التوقيع الصادق"
+        "en": "Your work is the signature",
+        "de": "Deine Arbeit ist die Unterschrift",
+        "ar": "عملك هو التوقيع"
       },
-      "body": {
-        "en": "Emerson ties self-reliance to labour. Talk about independence is cheap if someone else carries the load. Do a piece of work that has your attention in it, whether the work is a field, a workshop, or a page. The doing teaches what slogans cannot. He also warns against living as a tourist in other people's achievements. Admiration is fine. Imitation without digestion is not. Make something, however small, that could only have come from your hours. That object, more than any declaration, is the proof that a self was present.",
-        "de": "Emerson bindet Selbstvertrauen an Arbeit. Gerede über Unabhängigkeit ist billig, wenn jemand anderes die Last trägt. Tu ein Stück Arbeit, in dem deine Aufmerksamkeit steckt, sei es ein Feld, eine Werkstatt oder eine Seite. Das Tun lehrt, was Slogans nicht lehren. Er warnt auch davor, als Tourist in den Leistungen anderer zu leben. Bewunderung ist in Ordnung. Nachahmung ohne Verdauung ist es nicht. Mach etwas, und sei es klein, das nur aus deinen Stunden kommen konnte. Dieses Ding, mehr als jede Erklärung, ist der Beweis, dass ein Selbst anwesend war.",
-        "ar": "يربط إمرسون الاعتماد على النفس بالعمل. الكلام عن الاستقلال رخيص إذا حمل غيرك الحمل. أد قطعة عمل فيها انتباهك، سواء كان العمل حقلا أو ورشة أو صفحة. الفعل يعلم ما لا تعلمه الشعارات. ويحذر أيضا من العيش سائحا في إنجازات الآخرين. الإعجاب حسن. والتقليد بلا هضم ليس كذلك. اصنع شيئا، ولو صغيرا، لا يمكن أن يأتي إلا من ساعاتك. ذلك الشيء، أكثر من أي إعلان، هو الدليل على أن نفسا كانت حاضرة."
+      "points": {
+        "en": [
+          "Talk of independence is cheap if someone else carries the load.",
+          "Do a piece of work with your attention in it.",
+          "Admire others, but do not live as a tourist in their wins."
+        ],
+        "de": [
+          "Gerede über Unabhängigkeit ist billig, wenn jemand anderes die Last trägt.",
+          "Tu ein Stück Arbeit, in dem deine Aufmerksamkeit steckt.",
+          "Bewundere andere, aber lebe nicht als Tourist in ihren Siegen."
+        ],
+        "ar": [
+          "كلام الاستقلال رخيص إذا حمل غيرك الحمل.",
+          "أد قطعة عمل فيها انتباهك.",
+          "أعجب بالآخرين ولا تعش سائحا في انتصاراتهم."
+        ]
+      },
+      "takeaway": {
+        "en": "Make one small thing that could only come from your hours.",
+        "de": "Mach ein kleines Ding, das nur aus deinen Stunden kommen konnte.",
+        "ar": "اصنع شيئا صغيرا لا يأتي إلا من ساعاتك."
       }
     }
   ]

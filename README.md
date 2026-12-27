@@ -60,7 +60,7 @@ The German and Arabic texts are translations that no native speaker has reviewed
 
 ## Book feed
 
-A second view, **Books**, shows a vertical card feed of short insights. Each card is one idea in about 60 to 140 words, with the book, author, topic, a free legal source badge, deck progress, and a reading-time estimate.
+A second view, **Books**, shows a vertical card feed of short insights. Each card has a short headline, two or three plain lines, and a takeaway, with the book, author, topic, and deck progress.
 
 - **Smart Read** opens that card in the same ORP reader.
 - **Read Deck** plays every card of the book in order.

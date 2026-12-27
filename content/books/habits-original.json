@@ -16,53 +16,121 @@
     {
       "id": "identity",
       "title": {
-        "en": "A habit is a vote for a person",
-        "de": "Eine Gewohnheit ist eine Stimme für einen Menschen",
-        "ar": "العادة صوت لشخص"
+        "en": "A habit is a vote",
+        "de": "Eine Gewohnheit ist eine Stimme",
+        "ar": "العادة صوت"
       },
-      "body": {
-        "en": "Goals describe a result you want later. Habits describe the person who shows up today. If you want to become a reader, the useful unit is not a heroic weekend. It is the page you actually open on an ordinary night. Each small act is a vote. Enough votes, and the identity starts to feel natural instead of theatrical. This is why tiny starts work. They make the vote easy to cast. A plan that requires a new personality by Monday usually dies by Tuesday.",
-        "de": "Ziele beschreiben ein Ergebnis, das du später willst. Gewohnheiten beschreiben den Menschen, der heute erscheint. Willst du ein Leser werden, ist die nützliche Einheit kein heldenhaftes Wochenende. Es ist die Seite, die du an einem gewöhnlichen Abend wirklich aufschlägst. Jede kleine Tat ist eine Stimme. Genug Stimmen, und die Identität beginnt sich natürlich anzufühlen statt theatralisch. Darum wirken winzige Anfänge. Sie machen die Stimme leicht. Ein Plan, der bis Montag eine neue Persönlichkeit verlangt, stirbt meist am Dienstag.",
-        "ar": "الأهداف تصف نتيجة تريدها لاحقا. والعادات تصف الشخص الذي يحضر اليوم. إذا أردت أن تصير قارئا فالوحدة النافعة ليست عطلة بطولية. إنها الصفحة التي تفتحها فعلا في ليلة عادية. كل فعل صغير صوت. أصوات كافية، وتبدأ الهوية تشعر بأنها طبيعية لا تمثيلية. لهذا تنفع البدايات الصغيرة. تجعل الصوت سهلا. الخطة التي تطلب شخصية جديدة بحلول الاثنين تموت عادة يوم الثلاثاء."
+      "points": {
+        "en": [
+          "Goals describe a later result.",
+          "Habits describe the person who shows up today.",
+          "One page on an ordinary night beats a heroic weekend."
+        ],
+        "de": [
+          "Ziele beschreiben ein späteres Ergebnis.",
+          "Gewohnheiten beschreiben den Menschen, der heute erscheint.",
+          "Eine Seite an einem gewöhnlichen Abend schlägt ein heldenhaftes Wochenende."
+        ],
+        "ar": [
+          "الأهداف تصف نتيجة لاحقة.",
+          "العادات تصف الشخص الذي يحضر اليوم.",
+          "صفحة في ليلة عادية تهزم عطلة بطولية."
+        ]
+      },
+      "takeaway": {
+        "en": "Cast a small vote for the person you want to become.",
+        "de": "Gib eine kleine Stimme für den Menschen, der du werden willst.",
+        "ar": "أعط صوتا صغيرا للشخص الذي تريد أن تصيره."
       }
     },
     {
       "id": "friction",
       "title": {
-        "en": "Make the good path the easy path",
-        "de": "Mach den guten Weg zum leichten Weg",
-        "ar": "اجعل الطريق الجيد الطريق السهل"
+        "en": "Make the good path easy",
+        "de": "Mach den guten Weg leicht",
+        "ar": "اجعل الطريق الجيد سهلا"
       },
-      "body": {
-        "en": "Willpower is a thin fuel. Surroundings are thicker. If the fruit is washed and visible, it gets eaten. If the instrument is in its case under a bed, it stays silent. Design beats drama. Put the next action where your hand already goes, and put the tempting distraction one room farther away. You are not trying to become a different species. You are arranging a room so that the better choice has less friction than the worse one. Environment is a silent coach that works even on tired evenings.",
-        "de": "Willenskraft ist ein dünner Brennstoff. Die Umgebung ist dicker. Ist das Obst gewaschen und sichtbar, wird es gegessen. Liegt das Instrument im Kasten unter dem Bett, bleibt es stumm. Gestaltung schlägt Drama. Leg die nächste Handlung dorthin, wo deine Hand schon hingeht, und leg die verlockende Ablenkung ein Zimmer weiter weg. Du versuchst nicht, eine andere Art zu werden. Du richtest einen Raum so ein, dass die bessere Wahl weniger Reibung hat als die schlechtere. Die Umgebung ist ein stiller Trainer, der auch an müden Abenden arbeitet.",
-        "ar": "قوة الإرادة وقود رقيق. المحيط أثخن. إذا كانت الفاكهة مغسولة وظاهرة أكلت. وإذا كانت الآلة في علبتها تحت سرير بقيت صامتة. التصميم يهزم الدراما. ضع الفعل التالي حيث تذهب يدك أصلا، وضع الإلهاء المغري غرفة أبعد. أنت لا تحاول أن تصير نوعا آخر. أنت ترتب غرفة حتى يكون للاختيار الأفضل احتكاك أقل من الأسوأ. البيئة مدرب صامت يعمل حتى في الأمسيات المتعبة."
+      "points": {
+        "en": [
+          "Willpower is thin fuel. Surroundings are thicker.",
+          "Washed fruit on the table gets eaten.",
+          "Put the next good act where your hand already goes."
+        ],
+        "de": [
+          "Willenskraft ist dünner Brennstoff. Die Umgebung ist dicker.",
+          "Gewaschenes Obst auf dem Tisch wird gegessen.",
+          "Leg die nächste gute Tat dorthin, wo deine Hand schon hingeht."
+        ],
+        "ar": [
+          "قوة الإرادة وقود رقيق والمحيط أثخن.",
+          "الفاكهة المغسولة على الطاولة تؤكل.",
+          "ضع الفعل الجيد التالي حيث تذهب يدك أصلا."
+        ]
+      },
+      "takeaway": {
+        "en": "Design the room so the better choice has less friction.",
+        "de": "Richte den Raum so ein, dass die bessere Wahl weniger Reibung hat.",
+        "ar": "صمم الغرفة حتى يكون للاختيار الأفضل احتكاك أقل."
       }
     },
     {
       "id": "cue",
       "title": {
-        "en": "Tie the new act to an old anchor",
-        "de": "Binde die neue Tat an einen alten Anker",
-        "ar": "اربط الفعل الجديد بمرساة قديمة"
+        "en": "Anchor the new habit",
+        "de": "Binde die neue Tat an eine alte",
+        "ar": "اربط الفعل الجديد بفعل قديم"
       },
-      "body": {
-        "en": "A habit needs a cue, otherwise it depends on remembering, and remembering fails under load. After coffee, write three lines. After brushing teeth, stretch for one minute. The old act is already automatic, so it can carry the new one until the pair becomes a single groove. Keep the new act small enough that the anchor is not asked to haul a boulder. Once the groove is real, you can lengthen it. Starting long is how people collect abandoned plans and a vague sense of personal failure.",
-        "de": "Eine Gewohnheit braucht einen Auslöser, sonst hängt sie am Erinnern, und Erinnern versagt unter Last. Nach dem Kaffee drei Zeilen schreiben. Nach dem Zähneputzen eine Minute dehnen. Die alte Tat ist schon automatisch, also kann sie die neue tragen, bis das Paar eine einzige Rille wird. Halte die neue Tat klein genug, dass der Anker keinen Felsblock schleppen muss. Ist die Rille echt, kannst du sie verlängern. Lang zu beginnen ist der Weg, auf dem Menschen aufgegebene Pläne und ein vages Gefühl persönlichen Scheiterns sammeln.",
-        "ar": "العادة تحتاج إشارة، وإلا اعتمدت على التذكر، والتذكر يفشل تحت الحمل. بعد القهوة اكتب ثلاثة أسطر. بعد غسل الأسنان تمدد دقيقة. الفعل القديم آلي أصلا، فيستطيع حمل الجديد حتى يصير الزوجان أخدودا واحدا. أبق الفعل الجديد صغيرا بما يكفي حتى لا تطلب من المرساة جر صخرة. متى صار الأخدود حقيقيا استطعت إطالته. البدء طويلا هو طريق جمع الخطط المهجورة وإحساس غامض بالفشل الشخصي."
+      "points": {
+        "en": [
+          "A habit needs a cue, or remembering fails under load.",
+          "After coffee, write three lines.",
+          "Keep the new act small until the pair becomes one groove."
+        ],
+        "de": [
+          "Eine Gewohnheit braucht einen Auslöser, sonst versagt Erinnern unter Last.",
+          "Nach dem Kaffee drei Zeilen schreiben.",
+          "Halte die neue Tat klein, bis das Paar eine Rille wird."
+        ],
+        "ar": [
+          "العادة تحتاج إشارة وإلا فشل التذكر تحت الحمل.",
+          "بعد القهوة اكتب ثلاثة أسطر.",
+          "أبق الفعل الجديد صغيرا حتى يصير الزوجان أخدودا."
+        ]
+      },
+      "takeaway": {
+        "en": "Start tiny. Lengthen it after the groove is real.",
+        "de": "Fang winzig an. Verlängere erst, wenn die Rille echt ist.",
+        "ar": "ابدأ صغيرا وطوله بعد أن يصير الأخدود حقيقيا."
       }
     },
     {
       "id": "miss",
       "title": {
-        "en": "Never miss twice",
+        "en": "Never miss the next day",
         "de": "Setz nie zweimal aus",
         "ar": "لا تفوت مرتين"
       },
-      "body": {
-        "en": "A single miss is weather. A second miss is the start of a different habit, the habit of skipping. The repair is immediate and modest: do the smallest version the next day, even if pride wants a dramatic restart. Shame after a gap often produces a binge of effort and then another collapse. Continuity is kinder and stronger. Track the chain if tracking helps, but do not worship the chain. The point is to return quickly, not to protect a perfect number.",
-        "de": "Ein einzelnes Aussetzen ist Wetter. Ein zweites Aussetzen ist der Beginn einer anderen Gewohnheit, der Gewohnheit des Auslassens. Die Reparatur ist sofort und bescheiden: Tu am nächsten Tag die kleinste Fassung, auch wenn der Stolz einen dramatischen Neustart will. Scham nach einer Lücke erzeugt oft einen Rausch von Anstrengung und dann den nächsten Zusammenbruch. Kontinuität ist freundlicher und stärker. Zähl die Kette, wenn Zählen hilft, aber verehre die Kette nicht. Es geht darum, schnell zurückzukehren, nicht darum, eine vollkommene Zahl zu schützen.",
-        "ar": "الفوت الواحد طقس عابر لا يحكم على اليوم كله. والفوت الثاني بداية عادة أخرى، عادة التخطي التي تتسلل بهدوء. الإصلاح فوري ومتواضع: أد أصغر نسخة في اليوم التالي، حتى لو أراد الكبرياء إعادة بدء درامية بعد الغياب. الخجل بعد فجوة كثيرا ما ينتج فيض جهد ثم انهيارا آخر. الاستمرار ألطف وأقوى من الكمال المتقطع. تتبع السلسلة إذا نفع التتبع، لكن لا تعبد السلسلة. الغاية أن تعود سريعا، لا أن تحمي رقما كاملا."
+      "points": {
+        "en": [
+          "One miss is weather.",
+          "A second miss starts the habit of skipping.",
+          "Do the smallest version the next day, without a dramatic restart."
+        ],
+        "de": [
+          "Ein Aussetzen ist Wetter.",
+          "Ein zweites Aussetzen beginnt die Gewohnheit des Auslassens.",
+          "Tu am nächsten Tag die kleinste Fassung, ohne dramatischen Neustart."
+        ],
+        "ar": [
+          "الفوت الواحد طقس.",
+          "الفوت الثاني يبدأ عادة التخطي.",
+          "أد أصغر نسخة في اليوم التالي بلا إعادة بدء درامية."
+        ]
+      },
+      "takeaway": {
+        "en": "Return quickly. Do not worship a perfect streak.",
+        "de": "Kehr schnell zurück. Verehre keine vollkommene Serie.",
+        "ar": "عد سريعا ولا تعبد سلسلة كاملة."
       }
     },
     {
@@ -72,10 +140,27 @@
         "de": "Prüfe das System, nicht deinen Wert",
         "ar": "راجع النظام لا قيمتك"
       },
-      "body": {
-        "en": "When a habit fails, the useful question is mechanical. Was the cue missing? Was the act too large? Was the room arranged for the old pattern? Treating failure as a verdict on character wastes the information. A weekly ten-minute review can adjust the design: move the cue, shrink the act, remove one obstacle. Character talk feels deep and often changes nothing. Design talk feels plain and changes tomorrow morning. Keep the tone practical. You are tuning a tool, not putting yourself on trial.",
-        "de": "Scheitert eine Gewohnheit, ist die nützliche Frage mechanisch. Fehlte der Auslöser? War die Tat zu groß? War der Raum auf das alte Muster eingerichtet? Scheitern als Urteil über den Charakter zu behandeln, verschwendet die Information. Eine wöchentliche Prüfung von zehn Minuten kann die Gestaltung nachstellen: den Auslöser verschieben, die Tat verkleinern, ein Hindernis entfernen. Charaktergerede fühlt sich tief an und ändert oft nichts. Gestaltungsgerede fühlt sich schlicht an und ändert den nächsten Morgen. Halte den Ton praktisch. Du stimmst ein Werkzeug, du stellst dich nicht vor Gericht.",
-        "ar": "حين تفشل عادة يكون السؤال النافع آليا. هل غابت الإشارة؟ هل كان الفعل كبيرا جدا؟ هل رتبت الغرفة للنمط القديم؟ معاملة الفشل حكما على الخلق تهدر المعلومة. مراجعة أسبوعية من عشر دقائق تستطيع ضبط التصميم: انقل الإشارة، وصغر الفعل، وأزل عائقا واحدا. كلام الخلق يبدو عميقا وكثيرا ما لا يغير شيئا. كلام التصميم يبدو بسيطا ويغير صباح الغد. أبق النبرة عملية. أنت تضبط أداة، لا تحاكم نفسك."
+      "points": {
+        "en": [
+          "Ask whether the cue was missing or the act was too big.",
+          "A ten-minute weekly check can move the cue or shrink the act.",
+          "Character talk feels deep and often changes nothing."
+        ],
+        "de": [
+          "Frag, ob der Auslöser fehlte oder die Tat zu groß war.",
+          "Eine Prüfung von zehn Minuten kann den Auslöser verschieben oder die Tat verkleinern.",
+          "Charaktergerede fühlt sich tief an und ändert oft nichts."
+        ],
+        "ar": [
+          "اسأل هل غابت الإشارة أو كان الفعل كبيرا.",
+          "فحص أسبوعي من عشر دقائق ينقل الإشارة أو يصغر الفعل.",
+          "كلام الخلق يبدو عميقا وكثيرا ما لا يغير شيئا."
+        ]
+      },
+      "takeaway": {
+        "en": "You are tuning a tool, not putting yourself on trial.",
+        "de": "Du stimmst ein Werkzeug, du stellst dich nicht vor Gericht.",
+        "ar": "أنت تضبط أداة لا تحاكم نفسك."
       }
     }
   ]
