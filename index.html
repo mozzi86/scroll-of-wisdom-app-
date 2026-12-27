@@ -120,7 +120,7 @@ body.books .stage{height:clamp(88px,16vh,140px)}
 .tag,.badge{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted)}
 .badge{color:var(--ink)}
 .card p.idea{margin:0;font-size:1.05rem;max-width:65ch}
-.card .actions{display:flex;flex-wrap:wrap;gap:8px}
+.card .actions{display:flex;flex-wrap:wrap;gap:8px;position:sticky;bottom:0;background:var(--surface);padding-top:8px}
 .card .actions button[aria-pressed=true]{border-color:var(--pivot);color:var(--pivot)}
 .card.read{opacity:.82}
 .empty{padding:28px 16px;color:var(--muted);text-align:center}
@@ -131,7 +131,11 @@ dialog#importDlg::backdrop{background:rgba(13,20,36,.45)}
 #importDlg textarea{min-height:140px}
 .note{color:var(--muted);font-size:.88rem;margin:0}
 .sentinel{height:1px;margin:0;padding:0;border:0}
-@media (max-width:700px){ .feed{height:min(58vh,560px)} .card{padding:14px} }
+@media (max-width:700px){
+  body.books #ownBox{display:none}
+  .feed{height:min(68vh,620px)}
+  .card{padding:14px}
+}
 </style>
 
 <div class="wrap" id="wrap">
@@ -1171,7 +1175,7 @@ function wordsOf(text){ return text.trim().split(/\s+/).filter(Boolean).length }
 function setView(next){ view=next==='books'?'books':'scroll'; store.set('view',view); document.body.classList.toggle('books', view==='books');
   $('viewScroll').setAttribute('aria-pressed', view==='scroll'); $('viewBooks').setAttribute('aria-pressed', view==='books');
   if(view==='books'){ renderFeed(); const feed=$('feed'); if(feed) feed.scrollTop=0;
-    if(window.innerWidth<=700) $('books').scrollIntoView({block:'start'});
+    if(window.innerWidth<=700) $('feed').scrollIntoView({block:'start'});
     else { const reader=document.querySelector('.reader'); window.scrollTo(0, Math.max(0, $('books').offsetTop - (reader?reader.offsetHeight:0) - 8)) } } }
 function applyBookUI(){ const u=UI[lang];
   $('viewScroll').textContent=u.scroll; $('viewBooks').textContent=u.books;
@@ -1208,9 +1212,13 @@ function shuffle(list){ const a=list.slice(); for(let i=a.length-1;i>0;i--){ con
 function rebuildQueue(){ const rows=visibleCards();
   feedQueue=shuffle(rows.filter(r=>!readIds.includes(r.key))).concat(shuffle(rows.filter(r=>readIds.includes(r.key))));
   feedCursor=0 }
-function nextBatch(n){ const out=[]; if(!visibleCards().length) return out;
+function nextBatch(n){ const unique=visibleCards().length, out=[]; if(!unique) return out;
+  const shown=$('feed')?$('feed').querySelectorAll('.card').length:0;
   while(out.length<n){
-    if(feedCursor>=feedQueue.length){ rebuildQueue(); feedCycle++; if(!feedQueue.length) break }
+    if(feedCursor>=feedQueue.length){
+      if(unique<=12 && shown+out.length>=unique) break; // small shelves stay finite
+      rebuildQueue(); feedCycle++; if(!feedQueue.length) break;
+    }
     out.push(feedQueue[feedCursor++]);
   }
   return out }
@@ -1241,7 +1249,12 @@ function passagesFromText(text, bookTitle){ const clean=text.replace(/\r/g,'').r
     const title=(clipped.split(/[.!?]/)[0]||bookTitle).slice(0,72);
     cards.push({id:'p'+(cards.length+1), title:{en:title, de:title}, body:{en:clipped, de:clipped}}) };
   paras.forEach(p=>{ if(wordsOf(buf)+wordsOf(p)>140) flush(); buf=buf?buf+' '+p:p; if(wordsOf(buf)>=80) flush() });
-  flush(); return cards.slice(0,8) }
+  flush();
+  if(cards.length<2 && wordsOf(clean)>=60){
+    const clipped=clean.split(/\s+/).slice(0,140).join(' ');
+    cards.push({id:'p1', title:{en:bookTitle, de:bookTitle}, body:{en:clipped, de:clipped}});
+  }
+  return cards.slice(0,8) }
 async function fetchJson(url){ const r=await fetch(url, {credentials:'omit'}); if(!r.ok) throw new Error('bad'); return r.json() }
 async function fetchText(url){ const r=await fetch(url, {credentials:'omit'}); if(!r.ok) throw new Error('bad'); return r.text() }
 async function fetchGutendexDeck(){ const langQ=lang==='de'?'de':'en';
@@ -1258,20 +1271,39 @@ async function fetchGutendexDeck(){ const langQ=lang==='de'?'de':'en';
       title:{en:b.title||('Gutenberg '+b.id), de:b.title||('Gutenberg '+b.id)}, cards});
   }
   return decks }
+const WIKI_TITLES={
+  en:['Essays: First Series/Self-Reliance','Essays: First Series/Compensation','Essays: First Series/Circles','Essays: First Series/The Over-Soul','Essays: First Series/Spiritual Laws'],
+  de:['Beantwortung der Frage: Was ist Aufklärung?']
+};
+async function wikiPageText(host, title){
+  const q=await fetchJson('https://'+host+'/w/api.php?action=query&prop=extracts&explaintext=1&exchars=4000&titles='+encodeURIComponent(title)+'&format=json&origin=*');
+  const page=q.query&&q.query.pages?Object.values(q.query.pages)[0]:null;
+  let text=(page&&page.extract)||'';
+  if(wordsOf(text)<80){
+    const parsed=await fetchJson('https://'+host+'/w/api.php?action=parse&page='+encodeURIComponent(title)+'&prop=text&format=json&origin=*');
+    const html=parsed.parse&&parsed.parse.text&&parsed.parse.text['*']||'';
+    const box=document.createElement('div'); box.innerHTML=html; text=box.textContent||'';
+  }
+  return {pageid:page&&page.pageid, title, text};
+}
 async function fetchWikisourceDeck(){ const host=lang==='de'?'de.wikisource.org':'en.wikisource.org';
-  const data=await fetchJson('https://'+host+'/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=6&prop=extracts&explaintext=1&exchars=1800&format=json&origin=*');
-  const pages=data.query&&data.query.pages?Object.values(data.query.pages):[]; const decks=[];
-  pages.forEach(p=>{ const cards=passagesFromText(p.extract||'', p.title||'Wikisource'); if(cards.length<4) return;
-    decks.push({id:'wikisource-'+p.pageid, author:'Wikisource', topic:'classics', source:{id:'wikisource', name:'Wikisource', url:'https://'+host+'/wiki/'+encodeURIComponent(p.title||'')},
-      title:{en:p.title||'Wikisource', de:p.title||'Wikisource'}, cards}) });
+  const titles=shuffle(WIKI_TITLES[lang==='de'?'de':'en']).slice(0,3); const decks=[];
+  for(const title of titles){
+    let page; try{ page=await wikiPageText(host, title) }catch(e){ continue }
+    const cards=passagesFromText(page.text||'', title); if(!cards.length) continue;
+    decks.push({id:'wikisource-'+(page.pageid||title.toLowerCase().replace(/[^a-z0-9]+/g,'-')), author:'Wikisource', topic:'classics',
+      source:{id:'wikisource', name:'Wikisource', url:'https://'+host+'/wiki/'+encodeURIComponent(title)},
+      title:{en:title, de:title}, cards});
+  }
   return decks }
 async function maybeFetchRemote(){ if(fetchingRemote || view!=='books') return;
   if(typeof navigator!=='undefined' && navigator.onLine===false) return;
+  if(location.protocol==='file:') return;
   fetchingRemote=true;
   try{
     let decks=[];
-    try{ decks=await fetchGutendexDeck() }catch(e){ decks=[] }
-    if(!decks.length){ try{ decks=await fetchWikisourceDeck() }catch(e){ decks=[] } }
+    try{ decks=await fetchWikisourceDeck() }catch(e){ decks=[] }
+    // Gutendex is optional and often blocked by CORS in the browser; Wikisource is the CORS-safe public source.
     if(decks.length){
       decks.forEach(d=>{ if(!remoteBooks.some(b=>b.id===d.id) && !BOOKS.some(b=>b.id===d.id)) remoteBooks.push(d) });
       remoteBooks=remoteBooks.slice(-12);

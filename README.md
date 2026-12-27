@@ -67,7 +67,7 @@ A second view, **Books**, shows a vertical card feed of short insights. Each car
 - Save and Mark read stay in the browser (`localStorage`).
 - Filter by topic, book, saved, or unread.
 - **Add / Import** stores private notes or a JSON deck on this device only.
-- The feed is endless: scrolling near the bottom appends the next batch, unread cards first, then a fresh shuffle of the local library. When the network allows it, the page may also add public-domain passages from Gutendex or Wikisource. If those requests fail, the local stream continues offline.
+- The feed is endless: scrolling near the bottom appends the next batch, unread cards first, then a fresh shuffle of the local library. When the network allows it, the page may also add public-domain passages from Wikisource. Gutendex is supported as a public-domain catalogue, but browsers often block it with CORS, so a failed request falls back to Wikisource and then to the local stream.
 
 The curated library has 16 books and 70 cards in English and German. Arabic keeps the rest of the app and shows the English cards. Sources are Project Gutenberg, Projekt Gutenberg-DE, Wikisource, and OpenStax (CC BY), plus two original takeaway decks. The cards are original explanations, not copied book text.
 
