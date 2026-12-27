@@ -1,9 +1,34 @@
 #!/bin/bash
-# Builds ScrollOfWisdom.apk from ../index.html. Needs the JDK and SDK under ~/Library/Android.
+# Builds ScrollOfWisdom.apk from ../index.html.
+# macOS looks under ~/Library/Android. Linux uses JAVA_HOME / ANDROID_HOME, then common fallbacks.
 set -euo pipefail
 cd "$(dirname "$0")"
-export JAVA_HOME="$HOME/Library/Android/jdk17/Contents/Home"
-SDK="$HOME/Library/Android/sdk"; BT="$SDK/build-tools/34.0.0"; JAR="$SDK/platforms/android-34/android.jar"
+if [ -z "${JAVA_HOME:-}" ] || [ ! -x "${JAVA_HOME}/bin/javac" ]; then
+  if [ -x "$HOME/Library/Android/jdk17/Contents/Home/bin/javac" ]; then
+    JAVA_HOME="$HOME/Library/Android/jdk17/Contents/Home"
+  elif [ -x /usr/lib/jvm/java-17-openjdk-amd64/bin/javac ]; then
+    JAVA_HOME="/usr/lib/jvm/java-17-openjdk-amd64"
+  elif [ -x /usr/lib/jvm/java-17-openjdk/bin/javac ]; then
+    JAVA_HOME="/usr/lib/jvm/java-17-openjdk"
+  fi
+fi
+export JAVA_HOME
+if [ -d "$HOME/Library/Android/sdk" ]; then
+  SDK="$HOME/Library/Android/sdk"
+elif [ -n "${ANDROID_HOME:-}" ] && [ -d "$ANDROID_HOME" ]; then
+  SDK="$ANDROID_HOME"
+elif [ -n "${ANDROID_SDK_ROOT:-}" ] && [ -d "$ANDROID_SDK_ROOT" ]; then
+  SDK="$ANDROID_SDK_ROOT"
+elif [ -d "$HOME/Android/sdk" ]; then
+  SDK="$HOME/Android/sdk"
+else
+  echo "Android SDK not found. Set ANDROID_HOME or install the SDK." >&2
+  exit 1
+fi
+BT="$SDK/build-tools/34.0.0"; JAR="$SDK/platforms/android-34/android.jar"
+[ -x "$JAVA_HOME/bin/javac" ] || { echo "JDK 17 javac not found. Set JAVA_HOME." >&2; exit 1; }
+[ -x "$BT/aapt2" ] || { echo "Android build-tools 34.0.0 not found in $SDK." >&2; exit 1; }
+[ -f "$JAR" ] || { echo "Android platform 34 not found in $SDK." >&2; exit 1; }
 VCODE="${1:-1}"; VNAME="${2:-1.0}"
 rm -rf build && mkdir -p build/gen build/classes build/dex assets
 # macOS folder-icon files ("Icon\r") can appear in any folder; build from clean copies without them.

@@ -1,0 +1,60 @@
+{
+  "id": "seneca-letters",
+  "author": "Seneca",
+  "topic": "philosophy",
+  "source": {
+    "id": "gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3794"
+  },
+  "title": {
+    "en": "Letters from a Stoic",
+    "de": "Briefe an Lucilius"
+  },
+  "cards": [
+    {
+      "id": "time",
+      "title": {
+        "en": "Guard the hours",
+        "de": "Hüte die Stunden"
+      },
+      "body": {
+        "en": "Seneca writes to a friend as if time were the only property that cannot be replaced. People protect money and leave their hours unguarded. Visitors, vanity, and vague busyness carry the day off in small thefts. His counsel is practical: claim some part of each day, keep a few friendships that make you better, and stop postponing a decent life until conditions become perfect. Conditions rarely become perfect. The letters treat philosophy as a rescue of attention. If you do not choose what fills the hours, the noisiest claim in the room will choose for you.",
+        "de": "Seneca schreibt einem Freund, als wäre Zeit der einzige Besitz, der sich nicht ersetzen lässt. Menschen schützen Geld und lassen ihre Stunden unbewacht. Besucher, Eitelkeit und vage Geschäftigkeit tragen den Tag in kleinen Diebstählen fort. Sein Rat ist praktisch: Beanspruche einen Teil jedes Tages, halte ein paar Freundschaften, die dich besser machen, und hör auf, ein anständiges Leben zu verschieben, bis die Umstände vollkommen sind. Die Umstände werden selten vollkommen. Die Briefe behandeln Philosophie als Rettung der Aufmerksamkeit. Wählst du nicht, was die Stunden füllt, wählt der lauteste Anspruch im Raum für dich."
+      }
+    },
+    {
+      "id": "enough-wealth",
+      "title": {
+        "en": "Wealth is a tool with a limit",
+        "de": "Reichtum ist ein Werkzeug mit Grenze"
+      },
+      "body": {
+        "en": "Seneca knew luxury from the inside and distrusted it. Money can buy tools, safety, and time. It cannot buy a steady mind, and the chase for more often spends the mind that money was supposed to free. He asks for a chosen enough: a standard that lets you stop. Without that standard, every gain becomes a new baseline and the race has no finish. The letters do not preach poverty as theatre. They preach ownership of appetite. Use wealth. Do not let wealth use the calendar, the friendships, and the sleep that make a person whole.",
+        "de": "Seneca kannte den Luxus von innen und misstraute ihm. Geld kann Werkzeuge, Sicherheit und Zeit kaufen. Einen festen Geist kann es nicht kaufen, und die Jagd nach mehr verbraucht oft den Geist, den das Geld befreien sollte. Er verlangt ein gewähltes Genug: einen Maßstab, der dich anhalten lässt. Ohne diesen Maßstab wird jeder Gewinn zur neuen Grundlinie, und das Rennen hat kein Ziel. Die Briefe predigen keine Armut als Theater. Sie predigen Besitz über den Appetit. Nutze Reichtum. Lass den Reichtum nicht den Kalender, die Freundschaften und den Schlaf nutzen, die einen Menschen ganz machen."
+      }
+    },
+    {
+      "id": "friendship",
+      "title": {
+        "en": "Choose friends who tell the truth",
+        "de": "Wähle Freunde, die die Wahrheit sagen"
+      },
+      "body": {
+        "en": "A letter on friendship warns against collecting companions as decoration. A useful friend is someone with whom you can be unfinished and still be honest. Seneca wants company that corrects you without humiliation and enjoys you without flattery. He also asks you to become that kind of person first. Trust grows where speech is plain and loyalty is quiet. If a circle only applauds, it is a mirror, not a school. Keep fewer people if you must, and keep the ones who will still sit with you when the performance is over.",
+        "de": "Ein Brief über Freundschaft warnt davor, Gefährten als Schmuck zu sammeln. Ein nützlicher Freund ist jemand, bei dem du unfertig und trotzdem ehrlich sein kannst. Seneca will Gesellschaft, die dich ohne Demütigung berichtigt und dich ohne Schmeichelei mag. Er bittet dich auch, zuerst selbst so ein Mensch zu werden. Vertrauen wächst, wo die Rede klar und die Treue still ist. Wenn ein Kreis nur applaudiert, ist er ein Spiegel, keine Schule. Halte weniger Menschen, wenn es sein muss, und halte die, die noch bei dir sitzen, wenn die Vorstellung vorbei ist."
+      }
+    },
+    {
+      "id": "practice",
+      "title": {
+        "en": "Read less, practise more",
+        "de": "Lies weniger, übe mehr"
+      },
+      "body": {
+        "en": "Seneca teases the student who collects sayings and never tests them. Philosophy that stays on the tongue is entertainment. The letters ask for a short daily drill: review the day, notice where you were captured by anger or fear, and choose one correction for tomorrow. He prefers a few ideas used until they change conduct over a library that never leaves the shelf. Learning here is closer to training a craft. You return to the same simple moves until they hold under pressure, which is the only place they matter.",
+        "de": "Seneca neckt den Schüler, der Sprüche sammelt und sie nie prüft. Philosophie, die auf der Zunge bleibt, ist Unterhaltung. Die Briefe verlangen eine kurze tägliche Übung: Geh den Tag durch, bemerke, wo Zorn oder Angst dich gefangen haben, und wähle eine Korrektur für morgen. Er zieht wenige Ideen, die so lange benutzt werden, bis sie das Verhalten ändern, einer Bibliothek vor, die das Regal nie verlässt. Lernen ist hier näher am Üben eines Handwerks. Du kehrst zu denselben einfachen Zügen zurück, bis sie unter Druck halten, und nur dort zählen sie."
+      }
+    }
+  ]
+}

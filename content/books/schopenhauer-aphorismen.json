@@ -1,0 +1,60 @@
+{
+  "id": "schopenhauer-aphorismen",
+  "author": "Arthur Schopenhauer",
+  "topic": "philosophy",
+  "source": {
+    "id": "pgde",
+    "name": "Projekt Gutenberg-DE",
+    "url": "https://www.projekt-gutenberg.org/schopenh/aphorism/aphorism.html"
+  },
+  "title": {
+    "en": "Aphorisms on the Wisdom of Life",
+    "de": "Aphorismen zur Lebensweisheit"
+  },
+  "cards": [
+    {
+      "id": "what-you-are",
+      "title": {
+        "en": "What you are outweighs what you have",
+        "de": "Was du bist, wiegt schwerer als das, was du hast"
+      },
+      "body": {
+        "en": "Schopenhauer sorts the sources of a life into three heaps: what a person is, what a person has, and how a person stands in the eyes of others. He argues that the first heap does the most work. Health, temperament, and the quality of attention travel with you into every room. Possessions help, yet they cannot repair a restless or bitter inner weather. Reputation is the most fragile heap, because it lives in other minds. A practical wisdom begins by investing in the part that cannot be stolen at the door.",
+        "de": "Schopenhauer ordnet die Quellen eines Lebens in drei Haufen: was einer ist, was einer hat und wie einer in den Augen anderer dasteht. Er legt dar, dass der erste Haufen die meiste Arbeit tut. Gesundheit, Temperament und die Qualität der Aufmerksamkeit gehen mit dir in jeden Raum. Besitz hilft, doch er kann ein unruhiges oder bitteres inneres Wetter nicht reparieren. Der Ruf ist der zerbrechlichste Haufen, weil er in fremden Köpfen lebt. Eine praktische Lebensweisheit beginnt damit, in den Teil zu investieren, der an der Tür nicht gestohlen werden kann."
+      }
+    },
+    {
+      "id": "pain-boredom",
+      "title": {
+        "en": "Steer between pain and boredom",
+        "de": "Steuere zwischen Schmerz und Langeweile"
+      },
+      "body": {
+        "en": "He describes ordinary life as a swing between two discomforts. Need hurts. When need is quiet, emptiness arrives and people invent noise to escape it. The wise course is not constant stimulation. It is a measured inner richness: reading that feeds the mind, work that uses skill, and solitude that does not immediately beg for distraction. A person who cannot sit with a quiet hour will spend money and company to outrun himself. The aphorisms treat boredom as a test. Pass it, and many expensive mistakes become unnecessary.",
+        "de": "Er beschreibt das gewöhnliche Leben als Schwung zwischen zwei Unbehagen. Mangel tut weh. Ist der Mangel still, kommt die Leere, und Menschen erfinden Lärm, um ihr zu entkommen. Der weise Weg ist nicht ständige Reizung. Es ist ein maßvoller innerer Reichtum: Lesen, das den Geist nährt, Arbeit, die Können nutzt, und Alleinsein, das nicht sofort nach Ablenkung ruft. Wer eine stille Stunde nicht aushält, gibt Geld und Gesellschaft aus, um sich selbst davonzulaufen. Die Aphorismen behandeln Langeweile als Prüfung. Bestehe sie, und viele teure Fehler werden unnötig."
+      }
+    },
+    {
+      "id": "envy",
+      "title": {
+        "en": "Comparison is a rented misery",
+        "de": "Vergleich ist gemietetes Elend"
+      },
+      "body": {
+        "en": "Schopenhauer is sharp about envy and vanity. Looking sideways at another person's rank can poison a life that would otherwise be tolerable. The gaze outward never finishes, because there is always someone with a louder success. He advises a cooler measure: ask whether your own needs are met and whether your own faculties are in use. Courtesy toward others remains necessary. Dependence on their applause does not. A mind that must be envied in return is never at home, even in a full house.",
+        "de": "Schopenhauer ist scharf gegen Neid und Eitelkeit. Der Seitenblick auf den Rang eines anderen kann ein Leben vergiften, das sonst erträglich wäre. Der Blick nach außen endet nie, weil es immer jemanden mit lauterem Erfolg gibt. Er rät zu einem kühleren Maß: Frag, ob die eigenen Bedürfnisse gedeckt sind und ob die eigenen Kräfte im Gebrauch sind. Höflichkeit gegenüber anderen bleibt nötig. Abhängigkeit von ihrem Beifall nicht. Ein Geist, der selbst beneidet werden muss, ist nie zu Hause, auch nicht in einem vollen Haus."
+      }
+    },
+    {
+      "id": "solitude-mind",
+      "title": {
+        "en": "A full mind makes solitude usable",
+        "de": "Ein voller Geist macht Alleinsein brauchbar"
+      },
+      "body": {
+        "en": "The aphorisms do not romanticise loneliness. They distinguish empty isolation from chosen solitude. If the inner room is bare, being alone feels like punishment and the person flees into chatter. If the inner room holds interests, memory, and thought, solitude becomes a workshop. Schopenhauer values conversation, yet he warns that constant company can keep a person from ever meeting himself. The practical counsel is to furnish the mind on purpose, so that a free evening is not an emergency.",
+        "de": "Die Aphorismen romantisieren Einsamkeit nicht. Sie unterscheiden leere Isolation von gewähltem Alleinsein. Ist der innere Raum kahl, fühlt sich Alleinsein wie Strafe an, und der Mensch flieht ins Gerede. Hält der innere Raum Interessen, Erinnerung und Gedanken, wird Alleinsein zur Werkstatt. Schopenhauer schätzt Gespräch, doch er warnt, dass ständige Gesellschaft einen Menschen davon abhalten kann, sich je selbst zu begegnen. Der praktische Rat ist, den Geist mit Absicht einzurichten, damit ein freier Abend kein Notfall ist."
+      }
+    }
+  ]
+}

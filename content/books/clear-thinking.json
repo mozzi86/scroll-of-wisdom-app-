@@ -1,0 +1,71 @@
+{
+  "id": "clear-thinking",
+  "author": "Scroll of Wisdom",
+  "topic": "thinking",
+  "source": {
+    "id": "original",
+    "name": "Original notes",
+    "url": ""
+  },
+  "title": {
+    "en": "Clear thinking, in plain words",
+    "de": "Klares Denken, in klaren Worten"
+  },
+  "cards": [
+    {
+      "id": "claim",
+      "title": {
+        "en": "Separate the claim from the feeling",
+        "de": "Trenne die Behauptung vom Gefühl"
+      },
+      "body": {
+        "en": "A clear mind first writes the claim in one plain sentence. Not the mood around it, not the tribe that likes it, just the claim. Then it asks what would have to be true for the sentence to hold, and what observation would wound it. Feelings can start the inquiry. They cannot finish it. Many arguments stay muddy because nobody will say the actual proposition. Once the proposition is visible, you can test it, narrow it, or drop it. Fog is comfortable. It is also how errors travel.",
+        "de": "Ein klarer Geist schreibt die Behauptung zuerst in einem schlichten Satz. Nicht die Stimmung darum, nicht den Stamm, der sie mag, nur die Behauptung. Dann fragt er, was wahr sein müsste, damit der Satz hält, und welche Beobachtung ihn verwunden würde. Gefühle können die Untersuchung beginnen. Beenden können sie sie nicht. Viele Streite bleiben trüb, weil niemand den eigentlichen Satz sagen will. Ist der Satz sichtbar, kannst du ihn prüfen, eingrenzen oder fallen lassen. Nebel ist bequem. Er ist auch der Weg, auf dem Irrtümer reisen."
+      }
+    },
+    {
+      "id": "steel",
+      "title": {
+        "en": "State the other side so well they nod",
+        "de": "Trag die andere Seite so gut vor, dass sie nickt"
+      },
+      "body": {
+        "en": "A cheap debate wins by flattening the opponent. Clear thinking does the opposite. It rebuilds the strongest version of the other view, including the evidence that makes decent people hold it. If you cannot pass that test, you do not yet understand the disagreement. You only understand your caricature. This habit is slow and slightly humiliating, which is why it works. After you can state the other case fairly, your own case either grows sharper or honestly shrinks. Both outcomes are gains.",
+        "de": "Eine billige Debatte gewinnt, indem sie den Gegner platt macht. Klares Denken tut das Gegenteil. Es baut die stärkste Fassung der anderen Sicht neu, einschließlich der Belege, die anständige Menschen dazu bringen, sie zu halten. Bestehst du diese Prüfung nicht, verstehst du den Streit noch nicht. Du verstehst nur deine Karikatur. Diese Gewohnheit ist langsam und ein wenig demütigend, darum wirkt sie. Kannst du den anderen Fall fair vortragen, wird der eigene Fall entweder schärfer oder schrumpft ehrlich. Beide Ergebnisse sind Gewinn."
+      }
+    },
+    {
+      "id": "numbers",
+      "title": {
+        "en": "Ask for the comparison",
+        "de": "Frag nach dem Vergleich"
+      },
+      "body": {
+        "en": "A number without a baseline is a costume. Ten cases, a two percent rise, a million users: each figure needs a denominator, a time span, and a comparison. Compared with what? Since when? Out of how many? Clear thinking treats naked statistics as unfinished sentences. It also remembers that vivid stories stick harder than rates. One dramatic anecdote can outweigh a dull table in the imagination. Ask for the table anyway. Policy, money, and health decisions deserve arithmetic, not only atmosphere.",
+        "de": "Eine Zahl ohne Grundlinie ist ein Kostüm. Zehn Fälle, ein Anstieg um zwei Prozent, eine Million Nutzer: Jede Größe braucht einen Nenner, eine Zeitspanne und einen Vergleich. Verglichen womit? Seit wann? Von wie vielen? Klares Denken behandelt nackte Statistiken als unfertige Sätze. Es erinnert sich auch daran, dass lebendige Geschichten stärker haften als Raten. Eine dramatische Anekdote kann in der Vorstellung eine stumpfe Tabelle überwiegen. Frag trotzdem nach der Tabelle. Entscheidungen über Politik, Geld und Gesundheit verdienen Arithmetik, nicht nur Atmosphäre."
+      }
+    },
+    {
+      "id": "cause",
+      "title": {
+        "en": "Together is not the same as because",
+        "de": "Zusammen ist nicht dasselbe wie weil"
+      },
+      "body": {
+        "en": "Two things can move together because one causes the other, because a third thing moves both, or because the pairing is a coincidence that a busy mind decorated. Clear thinking lists those options before it tells a causal story. It also looks for a mechanism: how, exactly, would A produce B? If no mechanism can be named, the story is still a guess. Experiments, natural comparisons, and time order help. Confidence does not. A confident causal tale is often just a plot that arrived early.",
+        "de": "Zwei Dinge können sich gemeinsam bewegen, weil eines das andere verursacht, weil ein drittes beide bewegt oder weil die Paarung ein Zufall ist, den ein beschäftigter Geist geschmückt hat. Klares Denken listet diese Möglichkeiten, bevor es eine Ursachsgeschichte erzählt. Es sucht auch nach einem Mechanismus: Wie genau würde A B erzeugen? Lässt sich kein Mechanismus nennen, bleibt die Geschichte eine Vermutung. Versuche, natürliche Vergleiche und die Zeitfolge helfen. Zuversicht nicht. Eine zuversichtliche Ursachserzählung ist oft nur eine Handlung, die zu früh kam."
+      }
+    },
+    {
+      "id": "write",
+      "title": {
+        "en": "Write until the holes appear",
+        "de": "Schreib, bis die Löcher erscheinen"
+      },
+      "body": {
+        "en": "Thinking in the head feels smoother than it is. The mind skips steps and fills gaps with familiarity. Writing forces the steps onto a line where missing joints become visible. Explain the idea as if the reader is intelligent and uninformed. Where you wave your hand, you do not yet know. Revision is not cosmetic. It is the second half of thought. A short clear paragraph is harder to produce than a long cloudy one, and it is the form in which an idea can finally be shared, tested, and used.",
+        "de": "Denken im Kopf fühlt sich glatter an, als es ist. Der Geist überspringt Schritte und füllt Lücken mit Vertrautheit. Schreiben zwingt die Schritte auf eine Linie, auf der fehlende Fugen sichtbar werden. Erkläre die Idee, als wäre der Leser klug und uninformiert. Wo du mit der Hand wedelst, weißt du es noch nicht. Überarbeiten ist keine Kosmetik. Es ist die zweite Hälfte des Denkens. Ein kurzer klarer Absatz ist schwerer herzustellen als ein langer wolkiger, und er ist die Form, in der eine Idee endlich geteilt, geprüft und genutzt werden kann."
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "meditations",
+  "author": "Marcus Aurelius",
+  "topic": "philosophy",
+  "source": {
+    "id": "gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2680"
+  },
+  "title": {
+    "en": "Meditations",
+    "de": "Selbstbetrachtungen"
+  },
+  "cards": [
+    {
+      "id": "inner-work",
+      "title": {
+        "en": "The work is inward",
+        "de": "Die Arbeit liegt innen"
+      },
+      "body": {
+        "en": "Marcus Aurelius wrote notes to himself while ruling an empire at war. The notes keep returning to one practical point: the mind can be trained. Other people, weather, and reputation sit outside your command. Your judgments, your next act, and the use you make of this hour sit inside it. He treats philosophy as daily hygiene, not as a public performance. If a thought makes you smaller, bitter, or theatrical, set it down and pick up a cleaner one. The page is a workshop. You leave it only to test the work in ordinary speech and ordinary duty.",
+        "de": "Mark Aurel schrieb Notizen an sich selbst, während er ein Reich im Krieg führte. Die Notizen kehren immer wieder zu einem praktischen Punkt zurück: Der Geist lässt sich üben. Andere Menschen, das Wetter und der Ruf liegen außerhalb deiner Macht. Deine Urteile, deine nächste Tat und der Gebrauch dieser Stunde liegen darin. Er behandelt Philosophie als tägliche Pflege, nicht als öffentliche Vorstellung. Macht dich ein Gedanke kleiner, bitter oder theatralisch, leg ihn ab und nimm einen klareren auf. Die Seite ist eine Werkstatt. Du verlässt sie nur, um die Arbeit im gewöhnlichen Sprechen und in der gewöhnlichen Pflicht zu prüfen."
+      }
+    },
+    {
+      "id": "morning",
+      "title": {
+        "en": "Meet the day without surprise",
+        "de": "Dem Tag ohne Überraschung begegnen"
+      },
+      "body": {
+        "en": "He tells himself to expect friction. People will be vain, hurried, and unfair, because that is what untrained people often are. The reminder is not cynicism. It is a way to keep your own conduct intact when the room turns noisy. If you walk in already shocked, you hand the day to the first rude remark. If you walk in prepared, you can still be firm and still be decent. Preparation here means a short inner briefing: do the work in front of you, refuse the cheap quarrel, and remember that you share a city with imperfect neighbours, including yourself.",
+        "de": "Er sagt sich, er solle mit Reibung rechnen. Menschen werden eitel, eilig und ungerecht sein, weil ungeübte Menschen oft so sind. Die Erinnerung ist kein Zynismus. Sie ist ein Weg, das eigene Verhalten heil zu halten, wenn der Raum laut wird. Gehst du schon schockiert hinein, übergibst du den Tag der ersten groben Bemerkung. Gehst du vorbereitet hinein, kannst du fest bleiben und trotzdem anständig. Vorbereitung heißt hier eine kurze innere Einweisung: Tu die Arbeit vor dir, verweigere den billigen Streit und denk daran, dass du eine Stadt mit unvollkommenen Nachbarn teilst, dich selbst eingeschlossen."
+      }
+    },
+    {
+      "id": "short-time",
+      "title": {
+        "en": "Time is already leaving",
+        "de": "Die Zeit geht schon"
+      },
+      "body": {
+        "en": "A recurring pressure in the notes is brevity. Fame fades, the body changes, and even the names of celebrated people become schoolroom dust. Marcus uses that fact as a broom, not as a reason to sulk. If the span is short, wasted anger is expensive. So is living as if someone else will start your real life later. The useful response is attention: do the next honest thing while you still have hands for it. Mortality, in this book, is a focusing tool. It cuts away pose and leaves the task that can still be done today.",
+        "de": "Ein wiederkehrender Druck in den Notizen ist die Kürze. Ruhm verblasst, der Körper verändert sich, und selbst die Namen berühmter Leute werden zu Schulstaub. Mark Aurel nutzt diese Tatsache als Besen, nicht als Grund zum Schmollen. Ist die Spanne kurz, ist verschwendeter Zorn teuer. Ebenso teuer ist es, so zu leben, als würde jemand anderes das eigentliche Leben später beginnen. Die nützliche Antwort ist Aufmerksamkeit: Tu das nächste ehrliche Ding, solange du noch Hände dafür hast. Sterblichkeit ist in diesem Buch ein Werkzeug zum Scharfstellen. Sie schneidet die Pose weg und lässt die Aufgabe, die heute noch getan werden kann."
+      }
+    },
+    {
+      "id": "common-good",
+      "title": {
+        "en": "You are built for the common work",
+        "de": "Du bist für die gemeinsame Arbeit gebaut"
+      },
+      "body": {
+        "en": "The emperor keeps reminding himself that a person is not a sealed jar. Hands, speech, and judgment exist for use among others. Withdrawing into private grievance wastes the very faculties that make a life solid. He does not ask for saintly softness. He asks for contribution without drama: tell the truth, keep your post, and treat the difficult colleague as a fellow citizen rather than as an obstacle in your story. The common good here is local and concrete. It is the meeting, the household, the city, and the small justice of doing your share without waiting to be admired.",
+        "de": "Der Kaiser erinnert sich immer wieder daran, dass ein Mensch kein versiegeltes Gefäß ist. Hände, Sprache und Urteil gibt es zum Gebrauch unter anderen. Wer sich in private Kränkung zurückzieht, verschwendet genau die Kräfte, die ein Leben fest machen. Er verlangt keine heilige Sanftheit. Er verlangt Beitrag ohne Drama: Sag die Wahrheit, halte deinen Posten und behandle den schwierigen Kollegen als Mitbürger, nicht als Hindernis in deiner Geschichte. Das Gemeinwohl ist hier örtlich und konkret. Es ist die Sitzung, der Haushalt, die Stadt und die kleine Gerechtigkeit, den eigenen Teil zu tun, ohne auf Bewunderung zu warten."
+      }
+    },
+    {
+      "id": "opinion",
+      "title": {
+        "en": "The event is smaller than the story",
+        "de": "Das Ereignis ist kleiner als die Geschichte"
+      },
+      "body": {
+        "en": "Many entries separate what happened from the tale you add. A delay, a slight, a lost comfort: these arrive as facts. Panic, insult, and self-pity arrive as commentary. Marcus trains the gap between the two. You cannot always stop the first blow. You can refuse to keep striking yourself with the second. This is not denial. You may still act, repair, and leave. You simply stop feeding a fire that no longer needs fuel. Clear seeing is the first kindness you can offer your own mind, and it makes every later choice less theatrical.",
+        "de": "Viele Einträge trennen, was geschah, von der Erzählung, die du hinzufügst. Eine Verzögerung, eine Kränkung, ein verlorener Komfort: Das kommt als Tatsache. Panik, Beleidigung und Selbstmitleid kommen als Kommentar. Mark Aurel übt die Lücke dazwischen. Den ersten Schlag kannst du nicht immer aufhalten. Du kannst dich weigern, dich mit dem zweiten weiter zu treffen. Das ist keine Verleugnung. Du darfst weiter handeln, reparieren und gehen. Du hörst nur auf, ein Feuer zu nähren, das keinen Brennstoff mehr braucht. Klares Sehen ist die erste Freundlichkeit, die du dem eigenen Geist schenken kannst, und es macht jede spätere Wahl weniger theatralisch."
+      }
+    }
+  ]
+}

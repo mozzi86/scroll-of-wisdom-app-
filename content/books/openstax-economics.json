@@ -1,0 +1,71 @@
+{
+  "id": "openstax-economics",
+  "author": "OpenStax",
+  "topic": "economics",
+  "source": {
+    "id": "openstax",
+    "name": "OpenStax",
+    "url": "https://openstax.org/details/books/principles-economics-3e"
+  },
+  "title": {
+    "en": "Principles of Economics 3e",
+    "de": "Grundzüge der Volkswirtschaftslehre 3e"
+  },
+  "cards": [
+    {
+      "id": "scarcity",
+      "title": {
+        "en": "Scarcity forces a choice",
+        "de": "Knappheit erzwingt eine Wahl"
+      },
+      "body": {
+        "en": "Economics begins with a plain limit: time, materials, and attention are finite, while wants are not. Every choice therefore has an opportunity cost, the next best thing you give up. The cost is not only the price tag. An evening spent scrolling is an evening not spent sleeping, practising, or sitting with a friend. Seeing opportunity cost does not make every decision grim. It makes decisions honest. If you cannot name what you are trading away, you are not yet choosing. You are drifting.",
+        "de": "Volkswirtschaft beginnt mit einer schlichten Grenze: Zeit, Mittel und Aufmerksamkeit sind endlich, Wünsche sind es nicht. Jede Wahl hat darum Opportunitätskosten, das Nächstbeste, auf das du verzichtest. Die Kosten sind nicht nur das Preisschild. Ein Abend mit Scrollen ist ein Abend, der nicht mit Schlaf, Übung oder einem Freund verbracht wird. Opportunitätskosten zu sehen macht nicht jede Entscheidung düster. Es macht Entscheidungen ehrlich. Kannst du nicht benennen, was du weggibst, wählst du noch nicht. Du treibst."
+      }
+    },
+    {
+      "id": "incentives",
+      "title": {
+        "en": "People respond to incentives",
+        "de": "Menschen reagieren auf Anreize"
+      },
+      "body": {
+        "en": "A second foundation is behavioural. Change the reward or the penalty, and behaviour usually moves. Wages, prices, grades, fines, and praise are all incentives. The textbook warning is that incentives can also backfire. A bonus for speed can quietly punish quality. A rule that looks tough can invite people to game the measure. Good design asks what people are actually paid to do, including yourself. If the stated goal and the real reward disagree, the real reward usually wins.",
+        "de": "Ein zweites Fundament ist das Verhalten. Ändere die Belohnung oder die Strafe, und das Verhalten bewegt sich meist. Löhne, Preise, Noten, Bußgelder und Lob sind alles Anreize. Die Warnung des Lehrbuchs lautet, dass Anreize auch nach hinten losgehen können. Ein Bonus für Tempo kann still die Qualität bestrafen. Eine Regel, die hart wirkt, kann Leute einladen, die Messgröße zu spielen. Gute Gestaltung fragt, wofür Menschen wirklich bezahlt werden, dich selbst eingeschlossen. Widersprechen sich das genannte Ziel und die wirkliche Belohnung, gewinnt meist die wirkliche Belohnung."
+      }
+    },
+    {
+      "id": "marginal",
+      "title": {
+        "en": "Decide at the margin",
+        "de": "Entscheide am Rand"
+      },
+      "body": {
+        "en": "Many choices are not all-or-nothing. They are one more hour, one more unit, one more risk. Marginal thinking asks whether the next slice is worth its cost. A project can be valuable overall and still be a poor use of the next hour. A purchase can be delightful and still fail the test against the next best use of the money. This habit keeps sunk costs from driving the future. What you already spent is gone. The only live question is whether the next step pays.",
+        "de": "Viele Wahlen sind kein Alles oder nichts. Sie sind eine weitere Stunde, eine weitere Einheit, ein weiteres Risiko. Denken am Rand fragt, ob die nächste Scheibe ihre Kosten wert ist. Ein Vorhaben kann insgesamt wertvoll sein und trotzdem eine schlechte Nutzung der nächsten Stunde. Ein Kauf kann erfreuen und trotzdem gegen die nächstbeste Nutzung des Geldes durchfallen. Diese Gewohnheit hält versunkene Kosten davon ab, die Zukunft zu steuern. Was du schon ausgegeben hast, ist fort. Die einzige lebendige Frage ist, ob der nächste Schritt sich trägt."
+      }
+    },
+    {
+      "id": "compound",
+      "title": {
+        "en": "Compounding rewards patience",
+        "de": "Zinseszins belohnt Geduld"
+      },
+      "body": {
+        "en": "Small rates, repeated, become large differences. Saving, skill, and trust all compound when gains are left in place and allowed to earn further gains. The same mathematics works against you with fees, interest on debt, and neglected maintenance. Compounding is quiet in the early years, which is why people underestimate it. The practical move is to start earlier with a modest amount rather than wait for a heroic sum. Time in the process often beats intensity that arrives late and leaves soon.",
+        "de": "Kleine Raten, wiederholt, werden zu großen Unterschieden. Sparen, Können und Vertrauen wachsen alle mit Zinseszins, wenn Gewinne liegen bleiben und weitere Gewinne tragen dürfen. Dieselbe Mathematik arbeitet gegen dich bei Gebühren, Schuldzinsen und vernachlässigter Pflege. Zinseszins ist in den frühen Jahren still, darum unterschätzen ihn Menschen. Der praktische Zug ist, früher mit einem bescheidenen Betrag zu beginnen, statt auf eine heldenhafte Summe zu warten. Zeit im Vorgang schlägt oft Intensität, die spät kommt und bald wieder geht."
+      }
+    },
+    {
+      "id": "markets-limits",
+      "title": {
+        "en": "Markets work, and they have edges",
+        "de": "Märkte wirken, und sie haben Ränder"
+      },
+      "body": {
+        "en": "A market coordinates buyers and sellers through prices. It can allocate many goods efficiently because each trade carries local knowledge. The textbook also names failures: pollution that no price captures, public goods that free riders enjoy, monopolies that choke choice, and information that one side hides. Policy is an attempt to handle those edges without destroying the useful signal of price. A mature view refuses both cartoons. Markets are not magic, and they are not a villain. They are a tool with conditions.",
+        "de": "Ein Markt ordnet Käufer und Verkäufer über Preise. Er kann viele Güter wirksam zuteilen, weil jedes Geschäft örtliches Wissen trägt. Das Lehrbuch nennt auch Versagen: Verschmutzung, die kein Preis erfasst, öffentliche Güter, die Trittbrettfahrer genießen, Monopole, die Wahl ersticken, und Information, die eine Seite verbirgt. Politik ist der Versuch, diese Ränder zu behandeln, ohne das nützliche Preissignal zu zerstören. Eine reife Sicht verweigert beide Karikaturen. Märkte sind keine Magie und kein Bösewicht. Sie sind ein Werkzeug mit Bedingungen."
+      }
+    }
+  ]
+}

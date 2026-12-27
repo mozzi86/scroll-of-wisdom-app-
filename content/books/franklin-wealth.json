@@ -1,0 +1,60 @@
+{
+  "id": "franklin-wealth",
+  "author": "Benjamin Franklin",
+  "topic": "economics",
+  "source": {
+    "id": "gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/148"
+  },
+  "title": {
+    "en": "The Way to Wealth",
+    "de": "Der Weg zum Wohlstand"
+  },
+  "cards": [
+    {
+      "id": "industry",
+      "title": {
+        "en": "Diligence beats a lucky speech",
+        "de": "Fleiß schlägt eine glückliche Rede"
+      },
+      "body": {
+        "en": "Franklin gathers plain maxims about work and money and puts them in the mouth of a street preacher. The tone is homely on purpose. Fortune, he says, favours the person who is already at the bench when the chance walks by. Waiting for a patron, a windfall, or a perfect mood is a slow way to stay poor. The counsel is not glamorous: rise, finish the job, and treat idle hours as a leak. Small completed tasks compound into a reputation, and reputation is a form of capital that no speech can fake for long.",
+        "de": "Franklin sammelt schlichte Sprüche über Arbeit und Geld und legt sie einem Straßenprediger in den Mund. Der Ton ist mit Absicht hausbacken. Das Glück, sagt er, begünstigt den, der schon an der Werkbank steht, wenn die Gelegenheit vorbeikommt. Auf einen Gönner, einen Zufallsgewinn oder die vollkommene Laune zu warten, ist ein langsamer Weg, arm zu bleiben. Der Rat ist nicht glanzvoll: Steh auf, bring die Arbeit zu Ende und behandle müßige Stunden als Leck. Kleine erledigte Aufgaben wachsen zu einem Ruf, und Ruf ist eine Form von Kapital, die keine Rede lange vortäuschen kann."
+      }
+    },
+    {
+      "id": "frugality",
+      "title": {
+        "en": "A leak can empty any wage",
+        "de": "Ein Leck kann jeden Lohn leeren"
+      },
+      "body": {
+        "en": "Earning more does not help if spending rises to swallow it. Franklin's preacher mocks the pride that buys display and then borrows to keep the display alive. The useful habit is to notice the small drains: unused goods, vanity purchases, and debts taken for things that lose value the moment they are owned. Frugality here is not misery. It is the refusal to let appetite write the budget. What you do not waste becomes a reserve, and a reserve is what lets you say no when a bad bargain arrives dressed as urgency.",
+        "de": "Mehr zu verdienen hilft nicht, wenn die Ausgaben steigen, um es zu schlucken. Franklins Prediger verspottet den Stolz, der Schau kauft und dann borgt, um die Schau am Leben zu halten. Die nützliche Gewohnheit ist, die kleinen Abflüsse zu bemerken: ungenutzte Dinge, eitle Käufe und Schulden für Sachen, die an Wert verlieren, sobald man sie besitzt. Sparsamkeit ist hier kein Elend. Sie ist die Weigerung, den Appetit den Haushalt schreiben zu lassen. Was du nicht vergeudest, wird zur Reserve, und eine Reserve lässt dich nein sagen, wenn ein schlechtes Geschäft als Eile daherkommt."
+      }
+    },
+    {
+      "id": "credit",
+      "title": {
+        "en": "Credit is borrowed time",
+        "de": "Kredit ist geborgte Zeit"
+      },
+      "body": {
+        "en": "The essay treats debt as a master that arrives smiling. Easy credit can feel like extra income, yet it is someone else's claim on your future hours. Franklin warns that the borrower becomes a servant to the calendar of repayment, and that shame often follows the missed day. Use credit, if you must, for tools that earn, not for costumes that fade. Keep accounts. Know what you owe. A person who cannot say the number is already negotiating with fog. Clear books are a form of self-respect, and they keep small troubles from becoming a second job.",
+        "de": "Der Essay behandelt Schulden als einen Herrn, der lächelnd kommt. Leichter Kredit kann sich wie zusätzliches Einkommen anfühlen, doch er ist der Anspruch eines anderen auf deine künftigen Stunden. Franklin warnt, dass der Schuldner zum Diener des Rückzahlungskalenders wird und dass Scham oft dem versäumten Tag folgt. Nutze Kredit, wenn es sein muss, für Werkzeuge, die verdienen, nicht für Kostüme, die verblassen. Führe Buch. Wisse, was du schuldest. Wer die Zahl nicht sagen kann, verhandelt schon mit Nebel. Klare Bücher sind eine Form von Selbstachtung, und sie halten kleine Ärgernisse davon ab, ein zweiter Beruf zu werden."
+      }
+    },
+    {
+      "id": "character",
+      "title": {
+        "en": "Order is a quiet fortune",
+        "de": "Ordnung ist ein stilles Vermögen"
+      },
+      "body": {
+        "en": "In the autobiography, Franklin describes a deliberate attempt to train thirteen everyday virtues, including order, resolution, and moderation. He failed often and kept a small scorecard anyway. The point of the experiment is not perfection. It is feedback. A vague wish to be better rarely survives a busy week. A short list, reviewed at night, turns character into a craft with visible misses. Wealth in this wider sense includes a life that can be trusted: appointments kept, work finished, and appetites that do not steer the whole household.",
+        "de": "In der Autobiografie beschreibt Franklin den bewussten Versuch, dreizehn Alltagstugenden zu üben, darunter Ordnung, Entschlossenheit und Maß. Er scheiterte oft und führte trotzdem eine kleine Strichliste. Der Sinn des Versuchs ist nicht Vollkommenheit. Es ist Rückmeldung. Ein vager Wunsch, besser zu sein, überlebt selten eine volle Woche. Eine kurze Liste, am Abend geprüft, macht Charakter zu einem Handwerk mit sichtbaren Fehlern. Wohlstand in diesem weiteren Sinn schließt ein Leben ein, dem man trauen kann: gehaltene Termine, beendete Arbeit und Begierden, die nicht den ganzen Haushalt lenken."
+      }
+    }
+  ]
+}

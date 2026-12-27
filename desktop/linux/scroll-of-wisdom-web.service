@@ -1,0 +1,16 @@
+[Unit]
+Description=Scroll of Wisdom web reader and book feed
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/scroll-of-wisdom-app-
+Environment=HOST=0.0.0.0
+Environment=PORT=8787
+ExecStart=%h/scroll-of-wisdom-app-/bin/serve
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -2,8 +2,9 @@
 """Insert the chapters from content/new_<lang>.json into index.html, before each language's closing chapter.
 
 Safe to run again: a language whose first new title is already in the page is skipped.
+After the chapters, book decks from content/books/ are validated and inlined.
 """
-import json, pathlib, sys
+import json, pathlib, sys, subprocess
 
 root = pathlib.Path(__file__).resolve().parent.parent
 page = root / "index.html"
@@ -29,3 +30,4 @@ for lang, closing in last_title.items():
     print(f"{lang}: {len(chapters)} chapters, {words} words added")
 
 page.write_text(html, encoding="utf-8")
+subprocess.check_call([sys.executable, str(root / "content/books.py")])

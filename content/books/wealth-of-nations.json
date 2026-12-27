@@ -1,0 +1,60 @@
+{
+  "id": "wealth-of-nations",
+  "author": "Adam Smith",
+  "topic": "economics",
+  "source": {
+    "id": "gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3300"
+  },
+  "title": {
+    "en": "The Wealth of Nations",
+    "de": "Der Wohlstand der Nationen"
+  },
+  "cards": [
+    {
+      "id": "division",
+      "title": {
+        "en": "Split the work, raise the yield",
+        "de": "Teile die Arbeit, steigere den Ertrag"
+      },
+      "body": {
+        "en": "Smith opens with a pin factory. One worker doing every step makes almost nothing. Many workers, each repeating a narrow step, make thousands of pins. Division of labour multiplies output because skill grows with repetition, time is not lost switching tasks, and tools can be fitted to a single motion. The same pattern later fills cities and trades. The gain is real, and so is the risk: a person can become trapped in one dull motion. Smith sees both the wealth and the human cost, which is why education and wider skill still matter.",
+        "de": "Smith beginnt mit einer Stecknadelfabrik. Ein Arbeiter, der jeden Schritt tut, schafft fast nichts. Viele Arbeiter, die je einen engen Schritt wiederholen, schaffen Tausende Nadeln. Arbeitsteilung vervielfacht den Ausstoß, weil Können mit Wiederholung wächst, Zeit beim Wechsel der Aufgabe nicht verloren geht und Werkzeuge auf eine einzige Bewegung zugeschnitten werden können. Dasselbe Muster füllt später Städte und Gewerbe. Der Gewinn ist echt, und das Risiko auch: Ein Mensch kann in einer stumpfen Bewegung gefangen werden. Smith sieht beides, den Reichtum und die menschlichen Kosten, und darum zählen Bildung und breitere Fähigkeit weiter."
+      }
+    },
+    {
+      "id": "trade",
+      "title": {
+        "en": "Trade is how strangers cooperate",
+        "de": "Handel ist die Zusammenarbeit von Fremden"
+      },
+      "body": {
+        "en": "No household can make every tool it uses. People prosper by specialising and exchanging. Smith argues that this exchange is not a favour granted by a butcher or a baker. It is a bargain in which each side offers what the other wants. Self-interest, aimed through trade, can feed a town that no planner fully understands. The insight is easy to abuse. Markets need honesty, enforceable contracts, and room for people who cannot bargain from strength. Still, the core picture holds: cooperation among strangers is built from countless small trades, not from a single command.",
+        "de": "Kein Haushalt kann jedes Werkzeug herstellen, das er nutzt. Menschen gedeihen, indem sie sich spezialisieren und tauschen. Smith legt dar, dass dieser Tausch keine Gunst ist, die ein Metzger oder Bäcker gewährt. Er ist ein Handel, in dem jede Seite anbietet, was die andere will. Eigeninteresse, durch Handel gelenkt, kann eine Stadt ernähren, die kein Planer ganz versteht. Die Einsicht lässt sich leicht missbrauchen. Märkte brauchen Ehrlichkeit, durchsetzbare Verträge und Raum für Menschen, die nicht aus Stärke verhandeln können. Dennoch hält das Kernbild: Zusammenarbeit unter Fremden entsteht aus unzähligen kleinen Geschäften, nicht aus einem einzigen Befehl."
+      }
+    },
+    {
+      "id": "price",
+      "title": {
+        "en": "Prices carry news",
+        "de": "Preise tragen Nachrichten"
+      },
+      "body": {
+        "en": "A price is a compressed message. It tells makers what buyers will take and tells buyers what is scarce. When a harvest fails, the rising price is painful and also useful: it asks people to waste less and asks others to bring supply. Smith does not pretend every price is fair in a moral sense. He shows that interfering blindly with the signal can create shortages that hurt the poor first. The practical habit is to ask what information a price is carrying before you smash the thermometer because you dislike the weather.",
+        "de": "Ein Preis ist eine verdichtete Nachricht. Er sagt den Herstellern, was Käufer nehmen, und den Käufern, was knapp ist. Fällt eine Ernte aus, ist der steigende Preis schmerzhaft und zugleich nützlich: Er bittet die einen, weniger zu vergeuden, und die anderen, Vorrat zu bringen. Smith tut nicht so, als wäre jeder Preis im moralischen Sinn gerecht. Er zeigt, dass blindes Eingreifen in das Signal Engpässe schaffen kann, die zuerst die Armen treffen. Die praktische Gewohnheit ist zu fragen, welche Information ein Preis trägt, bevor man das Thermometer zerschlägt, weil einem das Wetter missfällt."
+      }
+    },
+    {
+      "id": "public-goods",
+      "title": {
+        "en": "Some goods need a public hand",
+        "de": "Manche Güter brauchen eine öffentliche Hand"
+      },
+      "body": {
+        "en": "Smith is often quoted as if he wanted no government at all. The book is wider than that cartoon. He assigns the public a duty to defend the society, to administer justice, and to maintain works that private traders will not fund because they cannot easily charge each user. Roads, harbours, and basic schooling appear in this light. Markets do a great deal. They do not do everything. A grown-up reading of Smith holds both truths: voluntary exchange creates wealth, and a lawful public frame keeps that exchange from collapsing into force and fraud.",
+        "de": "Smith wird oft zitiert, als wollte er gar keine Regierung. Das Buch ist weiter als diese Karikatur. Er weist der Öffentlichkeit die Pflicht zu, die Gesellschaft zu verteidigen, Recht zu sprechen und Werke zu unterhalten, die private Händler nicht finanzieren, weil sie nicht leicht jeden Nutzer belasten können. Straßen, Häfen und grundlegende Schulen erscheinen in diesem Licht. Märkte leisten viel. Sie leisten nicht alles. Eine erwachsene Lektüre von Smith hält beide Wahrheiten: freiwilliger Tausch schafft Wohlstand, und ein rechtlicher öffentlicher Rahmen hält diesen Tausch davon ab, in Gewalt und Betrug zu zerfallen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "goethe-maximen",
+  "author": "Johann Wolfgang von Goethe",
+  "topic": "classics",
+  "source": {
+    "id": "pgde",
+    "name": "Projekt Gutenberg-DE",
+    "url": "https://www.projekt-gutenberg.org/goethe/maximen/maximen.html"
+  },
+  "title": {
+    "en": "Maxims and Reflections",
+    "de": "Maximen und Reflexionen"
+  },
+  "cards": [
+    {
+      "id": "do-next",
+      "title": {
+        "en": "The next doable thing is the door",
+        "de": "Das nächste machbare Ding ist die Tür"
+      },
+      "body": {
+        "en": "Goethe's short notes keep returning from grand theory to the nearest task. Knowing is not yet doing, and a beautiful plan that never touches material stays a dream. He respects wide culture, yet he distrusts talk that replaces the day's work. The maxim is almost plain enough to miss: take the next step that is actually available. Skill grows by contact with resistance, whether the resistance is stone, language, or a stubborn experiment. Action clarifies what speculation only circles.",
+        "de": "Goethes kurze Notizen kehren immer wieder von der großen Theorie zur nächsten Aufgabe zurück. Wissen ist noch kein Tun, und ein schöner Plan, der nie Stoff berührt, bleibt ein Traum. Er achtet weite Bildung, doch er misstraut dem Gerede, das die Arbeit des Tages ersetzt. Die Maxime ist fast schlicht genug, um sie zu übersehen: Nimm den nächsten Schritt, der wirklich offensteht. Können wächst durch Berührung mit Widerstand, sei der Widerstand Stein, Sprache oder ein störrischer Versuch. Handeln klärt, was Spekulation nur umkreist."
+      }
+    },
+    {
+      "id": "limits",
+      "title": {
+        "en": "Know the edge of your talent",
+        "de": "Kenne den Rand deiner Begabung"
+      },
+      "body": {
+        "en": "Several reflections warn against scattering. A person who tries to be everything becomes a visitor in every craft. Goethe advises finding the work that fits your measure and then going deep enough to meet real difficulty. Limits are not an insult. They are a map. Once you know where your strength actually sits, you can cooperate with others instead of competing in rooms where you will only be loud. Mastery is less a pose than a long conversation with one chosen resistance.",
+        "de": "Mehrere Reflexionen warnen vor dem Zerstreuen. Wer alles sein will, wird in jedem Handwerk zum Besucher. Goethe rät, die Arbeit zu finden, die zu deinem Maß passt, und dann tief genug zu gehen, um echter Schwierigkeit zu begegnen. Grenzen sind keine Beleidigung. Sie sind eine Karte. Weißt du einmal, wo deine Kraft wirklich sitzt, kannst du mit anderen zusammenarbeiten, statt in Räumen zu konkurrieren, in denen du nur laut wirst. Meisterschaft ist weniger eine Pose als ein langes Gespräch mit einem gewählten Widerstand."
+      }
+    },
+    {
+      "id": "error",
+      "title": {
+        "en": "Error is part of the path",
+        "de": "Irrtum gehört zum Weg"
+      },
+      "body": {
+        "en": "Goethe treats mistakes as companions of anyone who actually tries. A person who never errs has usually never left the safe sentence. The useful response is not shame that freezes the hand. It is attention that learns the shape of the miss and returns to the work. He also knows a second danger: falling in love with one's own error because it has become familiar. Correction requires both courage to continue and honesty to drop a favourite mistake. Growth is a rhythm of attempt, bruise, and cleaner attempt.",
+        "de": "Goethe behandelt Fehler als Begleiter jedes Menschen, der wirklich versucht. Wer nie irrt, hat meist den sicheren Satz nie verlassen. Die nützliche Antwort ist nicht Scham, die die Hand einfriert. Es ist Aufmerksamkeit, die die Gestalt des Fehlgriffs lernt und zur Arbeit zurückkehrt. Er kennt auch eine zweite Gefahr: sich in den eigenen Irrtum zu verlieben, weil er vertraut geworden ist. Berichtigung braucht sowohl Mut zum Weitermachen als auch Ehrlichkeit, einen Lieblingsfehler fallen zu lassen. Wachstum ist ein Rhythmus aus Versuch, Blessur und klarerem Versuch."
+      }
+    },
+    {
+      "id": "whole",
+      "title": {
+        "en": "See the part and the whole",
+        "de": "Sieh den Teil und das Ganze"
+      },
+      "body": {
+        "en": "The maxims often ask for a double vision. Lose yourself only in details and you miss the form. Stare only at the grand idea and you botch the joint that holds it. Goethe's scientific and artistic eye wants both: the leaf and the plant, the line and the poem. In ordinary judgment the same habit helps. Ask what this fact is, and also what pattern it belongs to. People who can move between scales make fewer foolish absolutes. They can honour a small duty without forgetting the larger life it serves.",
+        "de": "Die Maximen verlangen oft einen doppelten Blick. Verlierst du dich nur in Einzelheiten, verpasst du die Form. Starrst du nur auf die große Idee, verdirbst du die Fuge, die sie hält. Goethes wissenschaftliches und künstlerisches Auge will beides: das Blatt und die Pflanze, die Zeile und das Gedicht. Im gewöhnlichen Urteil hilft dieselbe Gewohnheit. Frag, was diese Tatsache ist, und auch, zu welchem Muster sie gehört. Wer zwischen den Maßstäben wechseln kann, macht weniger törichte Absolutheiten. Er kann eine kleine Pflicht ehren, ohne das größere Leben zu vergessen, dem sie dient."
+      }
+    }
+  ]
+}

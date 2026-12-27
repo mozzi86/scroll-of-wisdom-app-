@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Serve Scroll of Wisdom on the local network with the Python standard library.
+
+Defaults: HOST=0.0.0.0 PORT=8787
+Override with environment variables or flags:
+
+  bin/serve
+  HOST=127.0.0.1 PORT=9000 bin/serve
+  bin/serve --host 127.0.0.1 --port 9000
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import socket
+import sys
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+class Handler(SimpleHTTPRequestHandler):
+    extensions_map = {
+        **SimpleHTTPRequestHandler.extensions_map,
+        ".webmanifest": "application/manifest+json",
+        ".json": "application/json",
+        ".svg": "image/svg+xml",
+        ".wasm": "application/wasm",
+    }
+
+    def log_message(self, fmt: str, *args) -> None:
+        sys.stderr.write("%s - %s\n" % (self.address_string(), fmt % args))
+
+    def handle_one_request(self) -> None:
+        try:
+            super().handle_one_request()
+        except (ConnectionResetError, BrokenPipeError, ConnectionAbortedError):
+            self.close_connection = True
+
+
+def local_ips() -> list[str]:
+    found: list[str] = []
+    try:
+        hostname = socket.gethostname()
+        for info in socket.getaddrinfo(hostname, None, socket.AF_INET):
+            ip = info[4][0]
+            if ip not in found and not ip.startswith("127."):
+                found.append(ip)
+    except OSError:
+        pass
+    # UDP connect does not send packets; it reveals the outbound interface address.
+    try:
+        probe = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        probe.connect(("1.1.1.1", 80))
+        ip = probe.getsockname()[0]
+        probe.close()
+        if ip not in found and not ip.startswith("127."):
+            found.append(ip)
+    except OSError:
+        pass
+    return found
+
+
+def tailscale_ips() -> list[str]:
+    ips: list[str] = []
+    try:
+        import subprocess
+
+        out = subprocess.check_output(["tailscale", "ip", "-4"], text=True, stderr=subprocess.DEVNULL)
+        for line in out.splitlines():
+            ip = line.strip()
+            if ip and ip not in ips:
+                ips.append(ip)
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    for ip in local_ips():
+        if ip.startswith("100.") and ip not in ips:
+            ips.append(ip)
+    return ips
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Serve Scroll of Wisdom locally")
+    parser.add_argument("--host", default=os.environ.get("HOST", "0.0.0.0"))
+    parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8787")))
+    args = parser.parse_args()
+
+    os.chdir(ROOT)
+    server = ThreadingHTTPServer((args.host, args.port), partial(Handler, directory=str(ROOT)))
+    port = args.port
+    print("Scroll of Wisdom")
+    print(f"  local:     http://127.0.0.1:{port}/")
+    if args.host not in ("127.0.0.1", "localhost"):
+        for ip in local_ips():
+            print(f"  LAN:       http://{ip}:{port}/")
+        for ip in tailscale_ips():
+            print(f"  Tailscale: http://{ip}:{port}/")
+        if args.host == "0.0.0.0":
+            print("  bind:      0.0.0.0 (reachable from phone, Mac, and Windows on this network)")
+    print("Open the local URL, or add it to a phone home screen from the browser.")
+    print("Press Ctrl+C to stop.")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nstopped")
+        server.server_close()
+
+
+if __name__ == "__main__":
+    main()
