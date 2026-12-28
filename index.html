@@ -94,13 +94,8 @@ textarea{font:inherit;width:100%;min-height:120px;background:var(--bg);color:var
 .scroll span{cursor:pointer;border-radius:3px}
 .scroll span:hover{background:var(--line)}
 .scroll span.here{background:var(--here)}
-/* Full screen: the word field alone fills the display; one tap anywhere closes it */
-body.fs{overflow:hidden}
-body.fs .stage{position:fixed;inset:0;height:auto;z-index:50;background:var(--surface);border:0;border-radius:0;
-  padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
-body.fs .word{font-size:clamp(34px,11vw,110px)}
-body.fs .stage::after{content:attr(data-hint);position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));
-  text-align:center;color:var(--muted);font-size:.8rem;opacity:.7}
+/* Full screen rules live at the end of this stylesheet so later book-feed sizes cannot shrink the overlay. */
+.fs-meta{display:none}
 
 .views{display:flex;gap:6px}
 .views button[aria-pressed=true]{border-color:var(--pivot);color:var(--pivot);font-weight:700}
@@ -148,6 +143,28 @@ dialog#importDlg::backdrop{background:rgba(13,20,36,.45)}
   .card{padding:14px;min-height:calc(100% - 10px)}
   .filter-tools select{flex:1 1 8em}
 }
+/* True fullscreen: only the centered word, a low source line, and the close hint. */
+html.fs, body.fs{overflow:hidden;height:100%;height:100dvh;height:100svh;overscroll-behavior:none}
+body.fs .wrap > :not(.reader),
+body.fs .reader > :not(.stage){display:none !important}
+body.fs .reader{position:fixed;inset:0;z-index:1000;margin:0;border:0;border-radius:0;background:var(--surface);
+  width:100%;height:100%;height:100dvh;height:100svh}
+body.fs .stage, body.books.fs .stage{
+  position:fixed;inset:0;z-index:1001;display:flex;align-items:center;justify-content:center;
+  width:100%;height:100%;height:100dvh;height:100svh;max-height:none;
+  background:var(--surface);border:0;border-radius:0;overflow:hidden;
+  padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+body.fs .word{font-size:clamp(28px,9vmin,96px);max-width:100%}
+body.fs .fs-meta{display:block;position:absolute;left:max(16px, env(safe-area-inset-left,0px));right:max(16px, env(safe-area-inset-right,0px));
+  bottom:calc(52px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--muted);font-size:.78rem;line-height:1.35;
+  opacity:.62;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.fs .stage::after{content:attr(data-hint);position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  text-align:center;color:var(--muted);font-size:.8rem;opacity:.55}
+@media (orientation:landscape){
+  body.fs .fs-meta{bottom:calc(40px + env(safe-area-inset-bottom,0px));font-size:.74rem}
+  body.fs .stage::after{bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  body.fs .word{font-size:clamp(26px,11vmin,84px)}
+}
 </style>
 
 <div class="wrap" id="wrap">
@@ -161,6 +178,7 @@ dialog#importDlg::backdrop{background:rgba(13,20,36,.45)}
   <section class="reader" aria-label="Speed reader">
     <div class="stage" id="stage" role="button" tabindex="0" aria-label="Play or pause">
       <div class="word" id="word"><span id="wl"></span><span id="wp"></span><span id="wr"></span></div>
+      <div class="fs-meta" id="fsMeta" hidden></div>
     </div>
     <div class="bar">
       <button id="play" type="button">Play</button>
@@ -1057,12 +1075,19 @@ function setTheme(t){ if(t==='auto'){ hostTheme?rootEl.setAttribute('data-theme'
 
 // Full screen starts reading at once. In the Android app it also hides the system bars.
 let fsOn=false;
-function enterFs(){ if(fsOn) return; fsOn=true; document.body.classList.add('fs');
+function enterFs(){ if(fsOn) return; fsOn=true; document.body.classList.add('fs'); document.documentElement.classList.add('fs');
   try{ if(window.Android) Android.setFullscreen(true); else if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(()=>{}) }catch(e){}
   render(); play() }
-function exitFs(){ if(!fsOn) return; fsOn=false; stop(); document.body.classList.remove('fs');
+function exitFs(){ if(!fsOn) return; fsOn=false; stop(); document.body.classList.remove('fs'); document.documentElement.classList.remove('fs');
   try{ if(window.Android) Android.setFullscreen(false); else if(document.fullscreenElement) document.exitFullscreen().catch(()=>{}) }catch(e){}
   render() }
+function fsSourceLine(){
+  if(!tokens.length) return '';
+  const cardTitle=chapters[tokens[pos].ci]?chapters[tokens[pos].ci].t:'';
+  if(readMode==='book' && bookPlay){ const book=bookById(bookPlay.bookId); if(book) return loc(book.title)+(cardTitle?' · '+cardTitle:'') }
+  if(readMode==='own') return T('yourText');
+  return cardTitle;
+}
 window.exitFs=exitFs;
 // Text handed over by another app (Android: mark text, choose "Scroll of Wisdom"): read it at once,
 // full screen, at 5 words per second, without changing the saved speed.
@@ -1072,6 +1097,8 @@ window.readExternal=function(text){ text=(text||'').trim(); if(!text) return; st
   let first=0; while(first<tokens.length-1 && tokens[first].title) first++;   // skip the "Your text" heading
   goto(first); enterFs() };
 document.addEventListener('fullscreenchange',()=>{ if(!document.fullscreenElement && fsOn && !window.Android) exitFs() });
+window.addEventListener('resize',()=>{ if(fsOn && tokens.length) render() });
+window.addEventListener('orientationchange',()=>{ if(fsOn && tokens.length) setTimeout(render, 50) });
 
 let hereEl=null;
 function render(){
@@ -1084,8 +1111,10 @@ function render(){
   if(flow){ paint($('wl'),before+pw+(after?' '+after:''),before.length+pi); $('wp').textContent=''; $('wr').textContent='' }
   else{ $('wl').textContent=''; const b=document.createElement('bdi'); paint(b,before+pw.slice(0,pi)); $('wl').appendChild(b);
     $('wp').textContent=pw[pi]; paint($('wr'),pw.slice(pi+1)+(after?' '+after:'')) }
-  const len=parts.join(' ').length, F=fsOn?[34,11,110,11]:[28,7,60,16]; // min px, vw, max px, longest text that fits unscaled
-  $('word').style.fontSize=len>F[3]?`clamp(${Math.round(F[0]*F[3]/len)}px,${(F[1]*F[3]/len).toFixed(2)}vw,${Math.round(F[2]*F[3]/len)}px)`:'';
+  const len=parts.join(' ').length, F=fsOn?[28,9,96,11]:[28,7,60,16]; // min px, viewport unit, max px, longest text that fits unscaled
+  const unit=fsOn?'vmin':'vw';
+  $('word').style.fontSize=len>F[3]?`clamp(${Math.round(F[0]*F[3]/len)}px,${(F[1]*F[3]/len).toFixed(2)}${unit},${Math.round(F[2]*F[3]/len)}px)`:'';
+  const meta=$('fsMeta'); if(meta){ const line=fsOn?fsSourceLine():''; meta.textContent=line; meta.hidden=!line }
   $('word').classList.toggle('title',tokens[pos].title);
   if(hereEl) hereEl.classList.remove('here'); hereEl=tokens[pos].el; hereEl.classList.add('here');
   $('seek').value=pos; $('chapter').value=tokens[pos].ci;
