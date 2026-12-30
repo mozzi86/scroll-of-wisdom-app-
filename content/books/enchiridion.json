@@ -22,115 +22,145 @@
       },
       "points": {
         "en": [
-          "Judgment, effort, and desire are up to you.",
-          "Body, money, and reputation are not.",
-          "Spend force only where force can land."
+          "Epictetus opens with a hard split: some things are up to you, most are not.",
+          "Judgment and choice are yours. Body, office, and reputation are on loan.",
+          "Misery starts when you demand that the second list obey you."
         ],
         "de": [
-          "Urteil, Mühe und Wunsch liegen bei dir.",
-          "Körper, Geld und Ruf liegen nicht bei dir.",
-          "Setze Kraft nur dort ein, wo sie ankommen kann."
+          "Epiktet beginnt mit einer harten Teilung: Manches liegt bei dir, das meiste nicht.",
+          "Urteil und Wahl gehören dir. Körper, Amt und Ruf sind geliehen.",
+          "Elend beginnt, wenn du verlangst, die zweite Liste solle dir gehorchen."
         ],
         "ar": [
-          "الحكم والجهد والرغبة بيدك.",
-          "الجسد والمال والسمعة ليست بيدك.",
-          "أنفق القوة حيث يمكن أن تصل فقط."
+          "يفتتح إبكتاتوس بقسمة حادة: بعض الأمور بيدك وأكثرها ليس كذلك.",
+          "الحكم والاختيار لك. الجسد والمنصب والسمعة عارية.",
+          "الشقاء يبدأ حين تطلب أن تطيعك القائمة الثانية."
         ]
       },
       "takeaway": {
-        "en": "Misery starts when you mix the two lists.",
-        "de": "Elend beginnt, wenn du die beiden Listen vermischst.",
-        "ar": "الشقاء يبدأ حين تخلط القائمتين."
+        "en": "Try this today: before a worry, write which list it belongs to.",
+        "de": "Probier heute: Schreib vor einer Sorge auf, zu welcher Liste sie gehört.",
+        "ar": "جرّب اليوم: قبل همّ اكتب إلى أي قائمة ينتمي."
       }
     },
     {
       "id": "impressions",
       "title": {
-        "en": "Pause before you agree",
-        "de": "Halte inne, bevor du zustimmst",
-        "ar": "تمهل قبل أن توافق"
+        "en": "Do not sign the first impression",
+        "de": "Unterschreibe nicht den ersten Eindruck",
+        "ar": "لا توقع الانطباع الأول"
       },
       "points": {
         "en": [
-          "A harsh first thought arrives fast.",
-          "Call it an appearance, not yet a verdict.",
-          "In that gap you can choose a cleaner step."
+          "Epictetus says people are disturbed by views, not by things themselves.",
+          "The first picture arrives fast and asks for your signature.",
+          "A short pause turns a verdict back into an appearance you can test."
         ],
         "de": [
-          "Ein harter erster Gedanke kommt schnell.",
-          "Nenne ihn eine Erscheinung, noch kein Urteil.",
-          "In dieser Lücke kannst du den klareren Schritt wählen."
+          "Epiktet sagt, Menschen würden von Ansichten beunruhigt, nicht von den Dingen selbst.",
+          "Das erste Bild kommt schnell und verlangt deine Unterschrift.",
+          "Eine kurze Pause macht aus dem Urteil wieder eine Erscheinung, die du prüfen kannst."
         ],
         "ar": [
-          "الفكرة القاسية الأولى تصل بسرعة.",
-          "سمها ظهورا لا حكما بعد.",
-          "في تلك الفجوة تختار خطوة أنظف."
+          "يقول إبكتاتوس إن الناس يضطربون بالآراء لا بالأشياء نفسها.",
+          "الصورة الأولى تصل سريعا وتطلب توقيعك.",
+          "وقفة قصيرة تعيد الحكم ظهورا يمكن اختباره."
         ]
       },
       "takeaway": {
-        "en": "Do not sign the first feeling that shouts.",
-        "de": "Unterschreibe nicht das erste Gefühl, das schreit.",
-        "ar": "لا توقع أول شعور يصرخ."
+        "en": "Try this today: when a harsh thought lands, say, this is an impression, not yet a fact.",
+        "de": "Probier heute: Wenn ein harter Gedanke landet, sag: Das ist ein Eindruck, noch keine Tatsache.",
+        "ar": "جرّب اليوم: حين تهبط فكرة قاسية قل هذا انطباع لا واقعة بعد."
       }
     },
     {
       "id": "roles",
       "title": {
-        "en": "Play the part you have",
+        "en": "Play the role you were given",
         "de": "Spiel die Rolle, die du hast",
-        "ar": "العب الدور الذي تملكه"
+        "ar": "العب الدور الذي أعطيت"
       },
       "points": {
         "en": [
-          "You may be a parent, worker, guest, or friend.",
-          "Each role has duties that ignore your mood.",
-          "Do the part cleanly, even if others hiss."
+          "Epictetus compares life to a part in a play you did not cast.",
+          "The part may be parent, worker, or guest. Each carries duties that ignore mood.",
+          "Wishing for a different script makes you miss the scene you are in."
         ],
         "de": [
-          "Du kannst Elternteil, Arbeiter, Gast oder Freund sein.",
-          "Jede Rolle hat Pflichten, die deine Laune ignorieren.",
-          "Spiel den Teil sauber, auch wenn andere zischen."
+          "Epiktet vergleicht das Leben mit einer Rolle, die du nicht besetzt hast.",
+          "Die Rolle kann Elternteil, Arbeiter oder Gast sein. Jede trägt Pflichten ohne Rücksicht auf Laune.",
+          "Wer sich ein anderes Skript wünscht, verpasst die Szene, in der er steht."
         ],
         "ar": [
-          "قد تكون والدا أو عاملا أو ضيفا أو صديقا.",
-          "لكل دور واجبات لا تنتظر مزاجك.",
-          "أد الدور بنظافة حتى لو صفر الآخرون."
+          "يشبه إبكتاتوس الحياة بدور في مسرحية لم توزعها أنت.",
+          "قد يكون الدور والدا أو عاملا أو ضيفا. ولكل واجبات لا تنتظر المزاج.",
+          "تمني نص آخر يفوتك المشهد الذي أنت فيه."
         ]
       },
       "takeaway": {
-        "en": "Wishing for another script misses this scene.",
-        "de": "Wer sich ein anderes Skript wünscht, verpasst diese Szene.",
-        "ar": "تمني نص آخر يفوتك هذا المشهد."
+        "en": "Ask yourself: what does this role require of me in the next hour?",
+        "de": "Frag dich: Was verlangt diese Rolle in der nächsten Stunde von mir?",
+        "ar": "اسأل نفسك: ماذا يطلب هذا الدور مني في الساعة التالية؟"
       }
     },
     {
       "id": "price",
       "title": {
-        "en": "Know the price of wanting",
-        "de": "Kenne den Preis des Wollens",
-        "ar": "اعرف ثمن الرغبة"
+        "en": "Name the price of wanting",
+        "de": "Nenne den Preis des Wollens",
+        "ar": "سم ثمن الرغبة"
       },
       "points": {
         "en": [
-          "Wanting praise rents your peace to other tongues.",
-          "Wanting every plan to succeed signs a deal with chance.",
-          "Choose only wishes whose cost you can name."
+          "Epictetus asks what you must pay before you chase a thing.",
+          "Wanting praise rents your peace to other people's tongues.",
+          "A wish with a hidden price owns you the moment life refuses."
         ],
         "de": [
+          "Epiktet fragt, was du zahlen musst, bevor du einer Sache nachjagst.",
           "Lob zu wollen vermietet deinen Frieden an fremde Zungen.",
-          "Jeden Plan gelingen zu sehen schließt einen Handel mit dem Zufall.",
-          "Wähle nur Wünsche, deren Preis du nennen kannst."
+          "Ein Wunsch mit verstecktem Preis besitzt dich, sobald das Leben Nein sagt."
         ],
         "ar": [
+          "يسأل إبكتاتوس ماذا تدفع قبل أن تطارد شيئا.",
           "طلب المديح يؤجر سلامك لألسنة الآخرين.",
-          "طلب نجاح كل خطة يوقع صفقة مع المصادفة.",
-          "اختر فقط رغبات تستطيع تسمية ثمنها."
+          "الرغبة ذات الثمن الخفي تملكك لحظة ترفض الحياة."
         ]
       },
       "takeaway": {
-        "en": "A hidden price owns you when life says no.",
-        "de": "Ein versteckter Preis besitzt dich, wenn das Leben Nein sagt.",
-        "ar": "الثمن الخفي يملكك حين تقول الحياة لا."
+        "en": "Try this today: before one desire, write the cost if it fails or leaves.",
+        "de": "Probier heute: Schreib vor einem Wunsch die Kosten auf, falls er scheitert oder geht.",
+        "ar": "جرّب اليوم: قبل رغبة واحدة اكتب الكلفة إن فشلت أو غادرت."
+      }
+    },
+    {
+      "id": "fig-winter",
+      "title": {
+        "en": "Do not demand figs in winter",
+        "de": "Verlange keine Feigen im Winter",
+        "ar": "لا تطلب تينا في الشتاء"
+      },
+      "points": {
+        "en": [
+          "Epictetus warns against wanting a thing at a time when it cannot come.",
+          "The pain is not only the missing fig. It is the demand that the season obey.",
+          "You can still act. You stop adding a second pain called entitlement."
+        ],
+        "de": [
+          "Epiktet warnt davor, eine Sache zu einer Zeit zu wollen, in der sie nicht kommen kann.",
+          "Der Schmerz ist nicht nur die fehlende Feige. Es ist die Forderung, die Jahreszeit solle gehorchen.",
+          "Du kannst weiter handeln. Du hörst nur auf, einen zweiten Schmerz namens Anspruch hinzuzufügen."
+        ],
+        "ar": [
+          "يحذر إبكتاتوس من طلب شيء في وقت لا يمكن أن يأتي فيه.",
+          "الألم ليس التينة الغائبة وحدها. إنه طلب أن يطيع الموسم.",
+          "تستطيع أن تواصل العمل. تكف فقط عن إضافة ألم ثان اسمه الاستحقاق."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask yourself: am I asking this moment for something it cannot give?",
+        "de": "Frag dich: Verlange ich von diesem Moment etwas, das er nicht geben kann?",
+        "ar": "اسأل نفسك: هل أطلب من هذه اللحظة ما لا تستطيع إعطاءه؟"
       }
     }
   ]

@@ -16,31 +16,31 @@
     {
       "id": "division",
       "title": {
-        "en": "Split the work, raise the yield",
+        "en": "Split work, raise the yield",
         "de": "Teile die Arbeit, steigere den Ertrag",
         "ar": "قسم العمل يرتفع الناتج"
       },
       "points": {
         "en": [
-          "One person doing every step makes almost nothing.",
-          "Narrow repeated steps multiply output.",
-          "The gain is real, and so is the risk of a dull trap."
+          "Smith opens with a pin factory. One person doing every step makes almost nothing.",
+          "Narrow repeated steps multiply output because skill grows and switching stops.",
+          "The gain is real, and so is the risk of trapping a person in one dull motion."
         ],
         "de": [
-          "Wer jeden Schritt allein tut, schafft fast nichts.",
-          "Enge wiederholte Schritte vervielfachen den Ausstoß.",
-          "Der Gewinn ist echt, und das Risiko einer stumpfen Falle auch."
+          "Smith beginnt mit einer Stecknadelfabrik. Wer jeden Schritt allein tut, schafft fast nichts.",
+          "Enge wiederholte Schritte vervielfachen den Ausstoß, weil Können wächst und Wechsel aufhört.",
+          "Der Gewinn ist echt, und das Risiko auch, einen Menschen in einer stumpfen Bewegung zu fangen."
         ],
         "ar": [
-          "من يؤدي كل خطوة وحده لا يكاد يصنع شيئا.",
-          "الخطوات الضيقة المكررة تضاعف الناتج.",
-          "المكسب حقيقي وخطر الفخ الممل كذلك."
+          "يفتتح سميث بمصنع دبابيس. من يؤدي كل خطوة وحده لا يكاد يصنع شيئا.",
+          "الخطوات الضيقة المكررة تضاعف الناتج لأن المهارة تنمو والتبديل يتوقف.",
+          "المكسب حقيقي وخطر حبس الإنسان في حركة مملة كذلك."
         ]
       },
       "takeaway": {
-        "en": "Skill grows by repetition. People still need a wider craft.",
-        "de": "Können wächst durch Wiederholung. Menschen brauchen trotzdem ein weiteres Handwerk.",
-        "ar": "المهارة تنمو بالتكرار والناس يحتاجون حرفة أوسع أيضا."
+        "en": "Ask yourself: which repeated step in my work could be made clearer or shared?",
+        "de": "Frag dich: Welcher wiederholte Schritt in meiner Arbeit könnte klarer oder geteilt werden?",
+        "ar": "اسأل نفسك: أي خطوة مكررة في عملي يمكن توضيحها أو تقاسمها؟"
       }
     },
     {
@@ -52,55 +52,55 @@
       },
       "points": {
         "en": [
-          "No household can make every tool it uses.",
-          "Each side offers what the other wants.",
-          "Markets still need honesty and fair rules."
+          "Smith says you do not get dinner from the butcher's kindness.",
+          "Each side offers what the other wants. Both can gain, or they would not trade.",
+          "Markets still need honesty. A bargain without trust collapses into force."
         ],
         "de": [
-          "Kein Haushalt kann jedes Werkzeug herstellen, das er nutzt.",
-          "Jede Seite bietet an, was die andere will.",
-          "Märkte brauchen trotzdem Ehrlichkeit und faire Regeln."
+          "Smith sagt, das Abendessen komme nicht von der Güte des Metzgers.",
+          "Jede Seite bietet an, was die andere will. Beide können gewinnen, sonst würden sie nicht handeln.",
+          "Märkte brauchen trotzdem Ehrlichkeit. Ein Geschäft ohne Vertrauen zerfällt in Gewalt."
         ],
         "ar": [
-          "لا يستطيع بيت أن يصنع كل أداة يستخدمها.",
-          "كل طرف يعرض ما يريده الآخر.",
-          "الأسواق تحتاج مع ذلك صدقا وقواعد عادلة."
+          "يقول سميث إن العشاء لا يأتي من طيبة الجزار.",
+          "كل طرف يعرض ما يريده الآخر. وقد يربح الاثنان وإلا لما تبادلا.",
+          "الأسواق تحتاج مع ذلك صدقا. الصفقة بلا ثقة تنهار إلى قوة."
         ]
       },
       "takeaway": {
-        "en": "Cooperation among strangers is built from small bargains.",
-        "de": "Zusammenarbeit unter Fremden entsteht aus kleinen Geschäften.",
-        "ar": "تعاون الغرباء يبنى من صفقات صغيرة."
+        "en": "Try this today: in one exchange, name clearly what the other person gets.",
+        "de": "Probier heute: Nenne bei einem Tausch klar, was der andere Mensch bekommt.",
+        "ar": "جرّب اليوم: في مبادلة واحدة سم بوضوح ما يحصل عليه الآخر."
       }
     },
     {
       "id": "price",
       "title": {
-        "en": "Prices carry useful news",
-        "de": "Preise tragen Nachrichten",
-        "ar": "الأسعار تحمل أخبارا"
+        "en": "A price is compressed news",
+        "de": "Ein Preis ist verdichtete Nachricht",
+        "ar": "السعر خبر مضغوط"
       },
       "points": {
         "en": [
           "A price tells makers what is wanted and buyers what is scarce.",
           "A rising price hurts and also asks people to waste less.",
-          "Do not smash the signal just because you dislike the weather."
+          "Smashing the signal because you dislike the weather creates a worse shortage."
         ],
         "de": [
           "Ein Preis sagt Herstellern, was gewünscht wird, und Käufern, was knapp ist.",
           "Ein steigender Preis tut weh und bittet zugleich, weniger zu vergeuden.",
-          "Zerschlag das Signal nicht, nur weil dir das Wetter missfällt."
+          "Das Signal zu zerschlagen, weil einem das Wetter missfällt, schafft einen schlimmeren Mangel."
         ],
         "ar": [
           "السعر يخبر الصانعين بما يراد والمشترين بما يندر.",
           "السعر الصاعد يؤلم ويطلب أيضا تبديدا أقل.",
-          "لا تحطم الإشارة فقط لأنك تكره الطقس."
+          "تحطيم الإشارة لأنك تكره الطقس يصنع نقصا أسوأ."
         ]
       },
       "takeaway": {
-        "en": "Ask what a price is saying before you fight it.",
-        "de": "Frag, was ein Preis sagt, bevor du ihn bekämpfst.",
-        "ar": "اسأل ماذا يقول السعر قبل أن تحاربه."
+        "en": "Ask yourself: what is this price trying to tell me before I fight it?",
+        "de": "Frag dich: Was will mir dieser Preis sagen, bevor ich ihn bekämpfe?",
+        "ar": "اسأل نفسك: ماذا يريد هذا السعر أن يقول لي قبل أن أحاربه؟"
       }
     },
     {
@@ -112,25 +112,55 @@
       },
       "points": {
         "en": [
-          "Markets do a great deal and not everything.",
-          "Defense, justice, roads, and basic schooling need a public frame.",
-          "Voluntary trade still needs law to keep force and fraud out."
+          "Smith is often quoted as if he wanted no public power at all.",
+          "He assigns defense, justice, roads, and basic schooling to a public frame.",
+          "Markets do a great deal. They do not pave a road no one can fence."
         ],
         "de": [
-          "Märkte leisten viel und nicht alles.",
-          "Schutz, Recht, Straßen und Grundschule brauchen einen öffentlichen Rahmen.",
-          "Freiwilliger Handel braucht trotzdem Recht, das Gewalt und Betrug draußen hält."
+          "Smith wird oft zitiert, als wollte er gar keine öffentliche Macht.",
+          "Er weist Schutz, Recht, Straßen und Grundschule einem öffentlichen Rahmen zu.",
+          "Märkte leisten viel. Sie pflastern keine Straße, die niemand einzäunen kann."
         ],
         "ar": [
-          "الأسواق تفعل الكثير ولا تفعل كل شيء.",
-          "الدفاع والعدل والطرق والتعليم الأساسي تحتاج إطارا عاما.",
-          "التجارة الطوعية تحتاج مع ذلك قانونا يبعد القوة والغش."
+          "كثيرا ما يقتبس سميث كأنه لا يريد سلطة عامة أصلا.",
+          "يكلف الدفاع والعدل والطرق والتعليم الأساسي بإطار عام.",
+          "الأسواق تفعل الكثير. وهي لا تعبد طريقا لا يستطيع أحد تسييجه."
         ]
       },
       "takeaway": {
-        "en": "A grown-up view holds both truths.",
-        "de": "Eine erwachsene Sicht hält beide Wahrheiten.",
-        "ar": "النظرة الناضجة تمسك الحقيقتين."
+        "en": "Ask yourself: is this problem a trade, or a shared good no price can guard?",
+        "de": "Frag dich: Ist dieses Problem ein Handel oder ein gemeinsames Gut, das kein Preis hüten kann?",
+        "ar": "اسأل نفسك: أهذه المسألة تجارة أم سلعة مشتركة لا يحرسها سعر؟"
+      }
+    },
+    {
+      "id": "monopoly",
+      "title": {
+        "en": "Watch who wants the rule bent",
+        "de": "Achte, wer die Regel biegen will",
+        "ar": "راقب من يريد ثني القاعدة"
+      },
+      "points": {
+        "en": [
+          "Smith warns that merchants often ask the state for favors that close the market.",
+          "A rule sold as public good can be a private fence.",
+          "The test is who gains if competitors are kept out."
+        ],
+        "de": [
+          "Smith warnt, Kaufleute bäten den Staat oft um Gunst, die den Markt schließt.",
+          "Eine Regel, die als Gemeinwohl verkauft wird, kann ein privater Zaun sein.",
+          "Die Probe ist, wer gewinnt, wenn Wettbewerber draußen bleiben."
+        ],
+        "ar": [
+          "يحذر سميث أن التجار كثيرا ما يطلبون من الدولة فضلا يغلق السوق.",
+          "القاعدة التي تباع كصالح عام قد تكون سياجا خاصا.",
+          "الاختبار هو من يربح إذا أبقي المنافسون خارجا."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask yourself: who is asking for this rule, and who is kept from competing?",
+        "de": "Frag dich: Wer verlangt diese Regel, und wer darf nicht mitbieten?",
+        "ar": "اسأل نفسك: من يطلب هذه القاعدة، ومن يمنع من المنافسة؟"
       }
     }
   ]

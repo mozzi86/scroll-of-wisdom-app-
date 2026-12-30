@@ -22,25 +22,25 @@
       },
       "points": {
         "en": [
-          "We notice evidence that fits a belief.",
-          "We judge odds by how easily an example comes to mind.",
-          "A first impression needs a second pass."
+          "The textbook mind saves effort with shortcuts, and the shortcuts lean.",
+          "We notice evidence that fits a belief and underweight the rest.",
+          "A first impression needs a second pass. The mind is not broken. It is quick."
         ],
         "de": [
-          "Wir bemerken Belege, die zu einem Glauben passen.",
-          "Wahrscheinlichkeit schätzen wir danach, wie leicht ein Beispiel einfällt.",
-          "Ein erster Eindruck braucht einen zweiten Durchgang."
+          "Der Geist im Lehrbuch spart Mühe mit Abkürzungen, und die Abkürzungen neigen sich.",
+          "Wir bemerken Belege, die zu einem Glauben passen, und gewichten den Rest darunter.",
+          "Ein erster Eindruck braucht einen zweiten Durchgang. Der Geist ist nicht kaputt. Er ist schnell."
         ],
         "ar": [
-          "نلاحظ الدليل الذي يوافق اعتقادا.",
-          "نحكم على الاحتمال بسهولة حضور مثال.",
-          "الانطباع الأول يحتاج مرورا ثانيا."
+          "عقل الكتاب يوفر الجهد باختصارات، والاختصارات تميل.",
+          "نلاحظ الدليل الذي يوافق اعتقادا ونبخس الباقي.",
+          "الانطباع الأول يحتاج مرورا ثانيا. العقل ليس مكسورا. إنه سريع."
         ]
       },
       "takeaway": {
-        "en": "Ask what fact would change your view, then look for it.",
-        "de": "Frag, welche Tatsache deine Sicht ändern würde, und such sie.",
-        "ar": "اسأل أي واقعة تغير رأيك ثم ابحث عنها."
+        "en": "Ask yourself: what fact would change my view, and have I looked for it?",
+        "de": "Frag dich: Welche Tatsache würde meine Sicht ändern, und habe ich nach ihr gesucht?",
+        "ar": "اسأل نفسك: أي واقعة تغير رأيي، وهل بحثت عنها؟"
       }
     },
     {
@@ -52,55 +52,55 @@
       },
       "points": {
         "en": [
-          "Recall is rebuilt from pieces plus expectation.",
-          "A confident memory can still be wrong.",
-          "Close the notes and try to pull the fact out."
+          "Recall is rebuilt from pieces plus expectation, not played back like a file.",
+          "A confident memory can still be wrong. Leading questions can plant details.",
+          "Closing the notes and pulling the fact out is what strengthens the trace."
         ],
         "de": [
-          "Erinnern wird aus Stücken plus Erwartung neu gebaut.",
-          "Eine sichere Erinnerung kann trotzdem falsch sein.",
-          "Schließ die Notizen und versuche, die Tatsache hervorzuholen."
+          "Erinnern wird aus Stücken plus Erwartung neu gebaut, nicht wie eine Datei abgespielt.",
+          "Eine sichere Erinnerung kann trotzdem falsch sein. Suggestivfragen können Einzelheiten pflanzen.",
+          "Die Notizen zu schließen und die Tatsache hervorzuholen stärkt die Spur."
         ],
         "ar": [
-          "الاسترجاع يعاد من قطع مع التوقع.",
-          "الذكرى الواثقة قد تكون خاطئة مع ذلك.",
-          "أغلق الملاحظات وحاول إخراج الواقعة."
+          "الاسترجاع يعاد من قطع مع التوقع لا يعرض كملف.",
+          "الذكرى الواثقة قد تكون خاطئة. والأسئلة الموحية قد تزرع تفاصيل.",
+          "إغلاق الملاحظات وإخراج الواقعة هو ما يقوي الأثر."
         ]
       },
       "takeaway": {
-        "en": "The strain of remembering is part of learning.",
-        "de": "Die Mühe des Erinnerns ist Teil des Lernens.",
-        "ar": "مشقة التذكر جزء من التعلم."
+        "en": "Try this today: close one page and write what you can still recall.",
+        "de": "Probier heute: Schließ eine Seite und schreib auf, woran du dich noch erinnerst.",
+        "ar": "جرّب اليوم: أغلق صفحة واكتب ما ما زلت تذكره."
       }
     },
     {
       "id": "learning",
       "title": {
-        "en": "Practice needs feedback and space",
-        "de": "Übung braucht Rückmeldung und Abstand",
-        "ar": "التمرين يحتاج تغذية وتباعدا"
+        "en": "Retrieval beats the feeling of knowing",
+        "de": "Abrufen schlägt das Gefühl des Wissens",
+        "ar": "الاسترجاع يهزم شعور المعرفة"
       },
       "points": {
         "en": [
-          "Spread practice beats one long night of cramming.",
-          "Mixed problems feel harder and transfer better.",
-          "Rereading feels familiar and is not mastery."
+          "Rereading feels familiar, and familiarity is not mastery.",
+          "Spread practice beats one long night. Mixed problems transfer better.",
+          "The strain of pulling knowledge out is the learning, not a sign it failed."
         ],
         "de": [
-          "Verteiltes Üben schlägt eine lange Nacht.",
-          "Gemischte Aufgaben fühlen sich schwerer an und übertragen sich besser.",
-          "Wiederlesen fühlt sich vertraut an und ist kein Können."
+          "Wiederlesen fühlt sich vertraut an, und Vertrautheit ist kein Können.",
+          "Verteiltes Üben schlägt eine lange Nacht. Gemischte Aufgaben übertragen sich besser.",
+          "Die Mühe, Wissen hervorzuholen, ist das Lernen, kein Zeichen des Scheiterns."
         ],
         "ar": [
-          "الممارسة الموزعة تهزم ليلة طويلة.",
-          "المسائل المخلوطة أصعب وتنتقل أفضل.",
-          "إعادة القراءة تبدو مألوفة وليست إتقانا."
+          "إعادة القراءة تبدو مألوفة، والألفة ليست إتقانا.",
+          "الممارسة الموزعة تهزم ليلة طويلة. والمسائل المخلوطة تنتقل أفضل.",
+          "مشقة إخراج المعرفة هي التعلم لا علامة فشله."
         ]
       },
       "takeaway": {
-        "en": "Retrieve, space, mix, check, and sleep.",
-        "de": "Abrufen, verteilen, mischen, prüfen und schlafen.",
-        "ar": "استرجع وباعد واخلط وتحقق ونم."
+        "en": "Try this today: test yourself once before you feel ready.",
+        "de": "Probier heute: Prüfe dich einmal, bevor du dich bereit fühlst.",
+        "ar": "جرّب اليوم: اختبر نفسك مرة قبل أن تشعر أنك مستعد."
       }
     },
     {
@@ -113,24 +113,24 @@
       "points": {
         "en": [
           "The mind cannot fully take in every stream at once.",
-          "Multitasking is usually fast switching, and switching costs.",
-          "Protect a block of time and put the second screen away."
+          "Multitasking is usually fast switching, and switching costs errors and time.",
+          "Willpower is a poor substitute for a room that does not bid for your eyes."
         ],
         "de": [
           "Der Geist kann nicht jeden Strom zugleich voll aufnehmen.",
-          "Multitasking ist meist schnelles Wechseln, und Wechseln kostet.",
-          "Schütze einen Zeitblock und leg den zweiten Bildschirm weg."
+          "Multitasking ist meist schnelles Wechseln, und Wechseln kostet Fehler und Zeit.",
+          "Willenskraft ist ein schlechter Ersatz für einen Raum, der nicht um deine Augen bietet."
         ],
         "ar": [
           "العقل لا يستوعب كل مجرى كاملا في آن.",
-          "تعدد المهام غالبا تبديل سريع والتبديل يكلف.",
-          "احم كتلة وقت وضع الشاشة الثانية بعيدا."
+          "تعدد المهام غالبا تبديل سريع، والتبديل يكلف أخطاء ووقتا.",
+          "قوة الإرادة بديل ضعيف لغرفة لا تزايد على عينيك."
         ]
       },
       "takeaway": {
-        "en": "Willpower is a poor substitute for a quieter room.",
-        "de": "Willenskraft ist ein schlechter Ersatz für einen ruhigeren Raum.",
-        "ar": "قوة الإرادة بديل ضعيف لغرفة أهدأ."
+        "en": "Try this today: protect one block of time and put the second screen away.",
+        "de": "Probier heute: Schütze einen Zeitblock und leg den zweiten Bildschirm weg.",
+        "ar": "جرّب اليوم: احم كتلة وقت وضع الشاشة الثانية بعيدا."
       }
     },
     {
@@ -142,25 +142,25 @@
       },
       "points": {
         "en": [
-          "A short alarm prepares the body to act.",
+          "A short alarm prepares the body to act. Heart rate rises and attention narrows.",
           "Trouble starts when the alarm does not switch off.",
-          "Movement, support, and slower breath help many people."
+          "Naming the stressor is already a small recovery of control."
         ],
         "de": [
-          "Ein kurzer Alarm bereitet den Körper aufs Handeln vor.",
+          "Ein kurzer Alarm bereitet den Körper aufs Handeln vor. Der Puls steigt, die Aufmerksamkeit verengt sich.",
           "Ärger beginnt, wenn der Alarm nicht abschaltet.",
-          "Bewegung, Halt und langsamerer Atem helfen vielen."
+          "Den Auslöser zu benennen ist schon eine kleine Rückgewinnung von Kontrolle."
         ],
         "ar": [
-          "الإنذار القصير يهيئ الجسد للعمل.",
+          "الإنذار القصير يهيئ الجسد للعمل. يرتفع النبض ويضيق الانتباه.",
           "الضرر يبدأ حين لا ينطفئ الإنذار.",
-          "الحركة والدعم والنفس الأبطأ تعين كثيرين."
+          "تسمية مصدر التوتر استرداد صغير للسيطرة."
         ]
       },
       "takeaway": {
-        "en": "Name the stressor. An unnamed pressure colors everything.",
-        "de": "Benenne den Auslöser. Unbenannter Druck färbt alles.",
-        "ar": "سم مصدر التوتر فالضغط غير المسمى يلون كل شيء."
+        "en": "Ask yourself: what exactly is the pressure, and which part can I move today?",
+        "de": "Frag dich: Was genau ist der Druck, und welchen Teil kann ich heute bewegen?",
+        "ar": "اسأل نفسك: ما الضغط بالضبط، وأي جزء أستطيع تحريكه اليوم؟"
       }
     }
   ]

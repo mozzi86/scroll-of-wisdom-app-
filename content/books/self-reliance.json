@@ -22,115 +22,145 @@
       },
       "points": {
         "en": [
-          "A fresh insight often gets talked down by the crowd.",
-          "Honor your own seeing long enough to test it.",
+          "Emerson says a fresh insight often gets talked down by a famous name.",
+          "Honor your own seeing long enough to test it in speech and work.",
           "Repeating only safe lines never shows what you can stand on."
         ],
         "de": [
-          "Eine frische Einsicht wird oft von der Menge wegredet.",
-          "Ehre das eigene Sehen lange genug, um es zu prüfen.",
+          "Emerson sagt, eine frische Einsicht werde oft von einem berühmten Namen wegredet.",
+          "Ehre das eigene Sehen lange genug, um es in Rede und Arbeit zu prüfen.",
           "Nur sichere Sätze zu wiederholen zeigt nie, worauf du stehen kannst."
         ],
         "ar": [
-          "البصيرة الطازجة كثيرا ما يصرفها الجمهور.",
-          "أكرم رؤيتك وقتا يكفي لاختبارها.",
+          "يقول إمرسون إن البصيرة الطازجة كثيرا ما يصرفها اسم مشهور.",
+          "أكرم رؤيتك وقتا يكفي لاختبارها في الكلام والعمل.",
           "تكرار الجمل الآمنة فقط لا يريك على ماذا تقف."
         ]
       },
       "takeaway": {
-        "en": "Self-reliance starts as loyalty to a thought you earned.",
-        "de": "Selbstvertrauen beginnt als Treue zu einem Gedanken, den du verdient hast.",
-        "ar": "الاعتماد على النفس يبدأ ولاء لفكرة كسبتها."
+        "en": "Try this today: write one sentence you believe before you check who agrees.",
+        "de": "Probier heute: Schreib einen Satz auf, den du glaubst, bevor du prüfst, wer zustimmt.",
+        "ar": "جرّب اليوم: اكتب جملة تؤمن بها قبل أن تتحقق ممن يوافق."
       }
     },
     {
       "id": "conformity",
       "title": {
-        "en": "Fitting in can trap you",
-        "de": "Hineinzupassen kann dich fangen",
-        "ar": "الملاءمة قد تحبسك"
+        "en": "Fitting in can rent your conscience",
+        "de": "Hineinzupassen kann dein Gewissen mieten",
+        "ar": "الملاءمة قد تستأجر ضميرك"
       },
       "points": {
         "en": [
-          "People copy dress, votes, and even feelings.",
-          "You can stay polite without renting your conscience.",
-          "A borrowed life looks fine and feels second-hand."
+          "Emerson treats social imitation as a quiet thief.",
+          "People copy dress, votes, and even feelings, then call the pattern duty.",
+          "You can stay polite without handing the room your judgment."
         ],
         "de": [
-          "Menschen kopieren Kleidung, Stimmen und sogar Gefühle.",
-          "Du kannst höflich bleiben, ohne dein Gewissen zu vermieten.",
-          "Ein geliehenes Leben sieht gut aus und fühlt sich gebraucht an."
+          "Emerson behandelt gesellschaftliche Nachahmung als stillen Dieb.",
+          "Menschen kopieren Kleidung, Stimmen und sogar Gefühle und nennen das Muster dann Pflicht.",
+          "Du kannst höflich bleiben, ohne dem Raum dein Urteil zu übergeben."
         ],
         "ar": [
-          "الناس ينسخون اللباس والأصوات وحتى المشاعر.",
-          "تستطيع البقاء مهذبا دون تأجير ضميرك.",
-          "الحياة المستعارة تبدو حسنة وتشعر أنها مستعملة."
+          "يعامل إمرسون التقليد الاجتماعي لصا هادئا.",
+          "الناس ينسخون اللباس والأصوات وحتى المشاعر ثم يسمون النمط واجبا.",
+          "تستطيع البقاء مهذبا دون أن تسلم الغرفة حكمك."
         ]
       },
       "takeaway": {
-        "en": "Choose the friction of standing apart.",
-        "de": "Wähle die Reibung, abseits zu stehen.",
-        "ar": "اختر احتكاك الوقوف جانبا."
+        "en": "Ask yourself: which opinion did I borrow just to stay comfortable?",
+        "de": "Frag dich: Welche Meinung habe ich geliehen, nur um bequem zu bleiben?",
+        "ar": "اسأل نفسك: أي رأي استعرته فقط لأبقى مرتاحا؟"
       }
     },
     {
       "id": "consistency",
       "title": {
-        "en": "Do not worship yesterday",
-        "de": "Verehre nicht das Gestern",
-        "ar": "لا تعبد الأمس"
+        "en": "Do not worship yesterday's sentence",
+        "de": "Verehre nicht den Satz von gestern",
+        "ar": "لا تعبد جملة الأمس"
       },
       "points": {
         "en": [
-          "A new fact can make an old public line vain.",
-          "Change your mind when the ground changes.",
-          "Never revising becomes a museum. Revising every hour becomes weather."
+          "Emerson stings rigid consistency. A new fact can make an old public line vain.",
+          "Never revising becomes a museum. Revising every hour becomes weather.",
+          "Hold a view firmly and keep the door open to better evidence."
         ],
         "de": [
-          "Eine neue Tatsache kann eine alte öffentliche Zeile eitel machen.",
-          "Ändere deine Meinung, wenn sich der Boden ändert.",
-          "Nie zu revidieren wird zum Museum. Jede Stunde zu revidieren wird zum Wetter."
+          "Emerson trifft starre Folgerichtigkeit. Eine neue Tatsache kann eine alte öffentliche Zeile eitel machen.",
+          "Nie zu revidieren wird zum Museum. Jede Stunde zu revidieren wird zum Wetter.",
+          "Halte eine Sicht fest und lass die Tür für bessere Belege offen."
         ],
         "ar": [
-          "الواقعة الجديدة قد تجعل الجملة العلنية القديمة غرورا.",
-          "غير رأيك حين يتغير الأرض.",
-          "عدم المراجعة يصير متحفا والمراجعة كل ساعة تصير طقسا."
+          "يلسع إمرسون الاتساق الجامد. الواقعة الجديدة قد تجعل الجملة العلنية القديمة غرورا.",
+          "عدم المراجعة يصير متحفا. والمراجعة كل ساعة تصير طقسا.",
+          "أمسك رأيا بثبات واترك الباب مفتوحا لدليل أفضل."
         ]
       },
       "takeaway": {
-        "en": "Hold a view firmly and keep the door open.",
-        "de": "Halte eine Sicht fest und lass die Tür offen.",
-        "ar": "أمسك رأيا بثبات واترك الباب مفتوحا."
+        "en": "Try this today: name one view you would change if a clear fact arrived.",
+        "de": "Probier heute: Nenne eine Sicht, die du ändern würdest, wenn eine klare Tatsache käme.",
+        "ar": "جرّب اليوم: سم رأيا تغيره إذا جاءت واقعة واضحة."
       }
     },
     {
       "id": "work",
       "title": {
-        "en": "Your work is the signature",
-        "de": "Deine Arbeit ist die Unterschrift",
-        "ar": "عملك هو التوقيع"
+        "en": "Your work is the honest signature",
+        "de": "Deine Arbeit ist die ehrliche Unterschrift",
+        "ar": "عملك هو التوقيع الصادق"
       },
       "points": {
         "en": [
-          "Talk of independence is cheap if someone else carries the load.",
+          "Emerson says talk of independence is cheap if someone else carries the load.",
           "Do a piece of work with your attention in it.",
           "Admire others, but do not live as a tourist in their wins."
         ],
         "de": [
-          "Gerede über Unabhängigkeit ist billig, wenn jemand anderes die Last trägt.",
+          "Emerson sagt, Gerede über Unabhängigkeit sei billig, wenn jemand anderes die Last trägt.",
           "Tu ein Stück Arbeit, in dem deine Aufmerksamkeit steckt.",
           "Bewundere andere, aber lebe nicht als Tourist in ihren Siegen."
         ],
         "ar": [
-          "كلام الاستقلال رخيص إذا حمل غيرك الحمل.",
+          "يقول إمرسون إن كلام الاستقلال رخيص إذا حمل غيرك الحمل.",
           "أد قطعة عمل فيها انتباهك.",
           "أعجب بالآخرين ولا تعش سائحا في انتصاراتهم."
         ]
       },
       "takeaway": {
-        "en": "Make one small thing that could only come from your hours.",
-        "de": "Mach ein kleines Ding, das nur aus deinen Stunden kommen konnte.",
-        "ar": "اصنع شيئا صغيرا لا يأتي إلا من ساعاتك."
+        "en": "Try this today: make one small thing that could only come from your hours.",
+        "de": "Probier heute: Mach ein kleines Ding, das nur aus deinen Stunden kommen konnte.",
+        "ar": "جرّب اليوم: اصنع شيئا صغيرا لا يأتي إلا من ساعاتك."
+      }
+    },
+    {
+      "id": "nonconform",
+      "title": {
+        "en": "The cost of standing apart",
+        "de": "Der Preis, abseits zu stehen",
+        "ar": "ثمن الوقوف جانبا"
+      },
+      "points": {
+        "en": [
+          "Emerson prefers the friction of dissent to a borrowed life.",
+          "The room will call the dissent awkward. Awkward is not the same as wrong.",
+          "Self-reliance is not loneliness as a pose. It is refusing a false agreement."
+        ],
+        "de": [
+          "Emerson zieht die Reibung des Widerspruchs einem geliehenen Leben vor.",
+          "Der Raum wird den Widerspruch unbequem nennen. Unbequem ist nicht dasselbe wie falsch.",
+          "Selbstvertrauen ist keine Einsamkeit als Pose. Es ist die Weigerung, falsch zuzustimmen."
+        ],
+        "ar": [
+          "يفضل إمرسون احتكاك المخالفة على حياة مستعارة.",
+          "ستسمي الغرفة المخالفة حرجا. والحرج ليس هو الخطأ.",
+          "الاعتماد على النفس ليس وحدة كوضع. إنه رفض موافقة كاذبة."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask yourself: where am I agreeing only to avoid the awkward minute?",
+        "de": "Frag dich: Wo stimme ich nur zu, um die unbequeme Minute zu vermeiden?",
+        "ar": "اسأل نفسك: أين أوافق فقط لأتجنب الدقيقة المحرجة؟"
       }
     }
   ]

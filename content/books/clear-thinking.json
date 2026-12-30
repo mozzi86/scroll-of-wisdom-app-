@@ -22,25 +22,25 @@
       },
       "points": {
         "en": [
-          "Write the claim in one plain sentence.",
-          "Ask what must be true, and what would wound it.",
+          "Write the claim in one plain sentence, without the mood around it.",
+          "Ask what must be true, and what observation would wound it.",
           "Feelings can start the inquiry. They cannot finish it."
         ],
         "de": [
-          "Schreib die Behauptung in einem schlichten Satz.",
-          "Frag, was wahr sein muss und was sie verwunden würde.",
+          "Schreib die Behauptung in einem schlichten Satz, ohne die Stimmung darum.",
+          "Frag, was wahr sein muss und welche Beobachtung sie verwunden würde.",
           "Gefühle können die Untersuchung beginnen. Beenden können sie sie nicht."
         ],
         "ar": [
-          "اكتب الدعوى في جملة واحدة صريحة.",
-          "اسأل ما يجب أن يصح وما الذي يجرحها.",
+          "اكتب الدعوى في جملة واحدة صريحة بلا المزاج حولها.",
+          "اسأل ما يجب أن يصح وأي ملاحظة تجرحها.",
           "المشاعر تبدأ التحقيق ولا تنهيه."
         ]
       },
       "takeaway": {
-        "en": "Fog is comfortable, and it is how errors travel.",
-        "de": "Nebel ist bequem, und so reisen Irrtümer.",
-        "ar": "الضباب مريح وهو طريق سفر الأخطاء."
+        "en": "Try this today: rewrite one strong opinion as a single testable sentence.",
+        "de": "Probier heute: Schreib eine starke Meinung als einen prüfbaren Satz neu.",
+        "ar": "جرّب اليوم: أعد كتابة رأي قوي كجملة واحدة قابلة للاختبار."
       }
     },
     {
@@ -53,24 +53,24 @@
       "points": {
         "en": [
           "A cheap debate wins by flattening the opponent.",
-          "Rebuild the strongest version of the other view.",
+          "Rebuild the strongest version of the other view, including why decent people hold it.",
           "If they would not nod, you do not understand the disagreement yet."
         ],
         "de": [
           "Eine billige Debatte gewinnt, indem sie den Gegner platt macht.",
-          "Bau die stärkste Fassung der anderen Sicht neu.",
+          "Bau die stärkste Fassung der anderen Sicht neu, einschließlich dessen, warum anständige Menschen sie halten.",
           "Wenn sie nicht nicken würden, verstehst du den Streit noch nicht."
         ],
         "ar": [
           "الجدل الرخيص يكسب بتسطيح الخصم.",
-          "أعد بناء أقوى صورة للرأي الآخر.",
+          "أعد بناء أقوى صورة للرأي الآخر بما فيها لماذا يمسكه أناس لائقون.",
           "إذا لم يومئوا فأنت لم تفهم الخلاف بعد."
         ]
       },
       "takeaway": {
-        "en": "A fair statement either sharpens your case or honestly shrinks it.",
-        "de": "Ein fairer Vortrag macht deine Sache schärfer oder lässt sie ehrlich schrumpfen.",
-        "ar": "العرض المنصف يشحذ قضيتك أو ينكمشها بصدق."
+        "en": "Try this today: state one opposing view so well that its holder would agree.",
+        "de": "Probier heute: Trag eine Gegenansicht so gut vor, dass ihr Träger zustimmen würde.",
+        "ar": "جرّب اليوم: اعرض رأيا معارضا حتى يوافق صاحبه."
       }
     },
     {
@@ -84,23 +84,23 @@
         "en": [
           "A number without a baseline is a costume.",
           "Ask compared with what, since when, and out of how many.",
-          "One vivid story can outweigh a dull table in the imagination."
+          "One vivid story can outweigh a dull table in the imagination. Ask for the table anyway."
         ],
         "de": [
           "Eine Zahl ohne Grundlinie ist ein Kostüm.",
           "Frag: verglichen womit, seit wann, von wie vielen?",
-          "Eine lebendige Geschichte kann in der Vorstellung eine stumpfe Tabelle überwiegen."
+          "Eine lebendige Geschichte kann in der Vorstellung eine stumpfe Tabelle überwiegen. Frag trotzdem nach der Tabelle."
         ],
         "ar": [
           "الرقم بلا خط أساس زي.",
           "اسأل مقارنة بماذا ومنذ متى ومن كم.",
-          "قصة حية قد ترجح جدولا باهتا في الخيال."
+          "قصة حية قد ترجح جدولا باهتا في الخيال. اطلب الجدول على أي حال."
         ]
       },
       "takeaway": {
-        "en": "Ask for the table anyway.",
-        "de": "Frag trotzdem nach der Tabelle.",
-        "ar": "اطلب الجدول على أي حال."
+        "en": "Try this today: when you hear a striking number, ask for the denominator.",
+        "de": "Probier heute: Wenn du eine auffällige Zahl hörst, frag nach dem Nenner.",
+        "ar": "جرّب اليوم: حين تسمع رقما لافتا اسأل عن المقام."
       }
     },
     {
@@ -112,25 +112,25 @@
       },
       "points": {
         "en": [
-          "Two things can move together for several reasons.",
+          "Two things can move together because one causes the other, a third moves both, or chance paired them.",
           "Look for a mechanism: how would A produce B?",
-          "Confidence is not evidence."
+          "Confidence is not evidence. If you cannot name the how, the story is still a guess."
         ],
         "de": [
-          "Zwei Dinge können aus mehreren Gründen gemeinsam wandern.",
+          "Zwei Dinge können gemeinsam wandern, weil eines das andere verursacht, ein drittes beide bewegt oder der Zufall sie paarte.",
           "Such eine Mechanik: wie würde A B erzeugen?",
-          "Zuversicht ist kein Beleg."
+          "Zuversicht ist kein Beleg. Kannst du das Wie nicht nennen, bleibt die Geschichte eine Vermutung."
         ],
         "ar": [
-          "قد يتحرك شيئان معا لعدة أسباب.",
-          "ابحث عن آلية كيف ينتج أ ب.",
-          "الثقة ليست دليلا."
+          "قد يتحرك شيئان معا لأن أحدهما يسبب الآخر أو ثالثا يحركهما أو صادف الاقتران.",
+          "ابحث عن آلية: كيف ينتج أ ب؟",
+          "الثقة ليست دليلا. إذا لم تسم الكيف بقيت القصة تخمينا."
         ]
       },
       "takeaway": {
-        "en": "If you cannot name the how, the story is still a guess.",
-        "de": "Kannst du das Wie nicht nennen, bleibt die Geschichte eine Vermutung.",
-        "ar": "إذا لم تسم الكيف بقيت القصة تخمينا."
+        "en": "Ask yourself: what else could explain this pairing?",
+        "de": "Frag dich: Was sonst könnte diese Paarung erklären?",
+        "ar": "اسأل نفسك: ماذا غير ذلك قد يفسر هذا الاقتران؟"
       }
     },
     {
@@ -142,25 +142,25 @@
       },
       "points": {
         "en": [
-          "Thinking in the head skips steps.",
-          "Writing puts the missing joints on a line.",
-          "Explain it as if the reader is smart and uninformed."
+          "Thinking in the head skips steps and fills gaps with familiarity.",
+          "Writing puts the missing joints on a line where they become visible.",
+          "Explain the idea as if the reader is smart and uninformed."
         ],
         "de": [
-          "Denken im Kopf überspringt Schritte.",
-          "Schreiben legt die fehlenden Fugen auf eine Linie.",
-          "Erkläre es, als wäre der Leser klug und uninformiert."
+          "Denken im Kopf überspringt Schritte und füllt Lücken mit Vertrautheit.",
+          "Schreiben legt die fehlenden Fugen auf eine Linie, wo sie sichtbar werden.",
+          "Erkläre die Idee, als wäre der Leser klug und uninformiert."
         ],
         "ar": [
-          "التفكير في الرأس يتجاوز خطوات.",
-          "الكتابة تضع المفاصل الناقصة على سطر.",
-          "اشرح كأن القارئ ذكي وغير مطلع."
+          "التفكير في الرأس يتجاوز خطوات ويملأ الفجوات بالألفة.",
+          "الكتابة تضع المفاصل الناقصة على سطر حيث تصير مرئية.",
+          "اشرح الفكرة كأن القارئ ذكي وغير مطلع."
         ]
       },
       "takeaway": {
-        "en": "Where you wave your hand, you do not know it yet.",
-        "de": "Wo du mit der Hand wedelst, weißt du es noch nicht.",
-        "ar": "حيث تلوح بيدك فأنت لا تعرف بعد."
+        "en": "Try this today: write six sentences explaining one idea you think you know.",
+        "de": "Probier heute: Schreib sechs Sätze, die eine Idee erklären, die du zu kennen glaubst.",
+        "ar": "جرّب اليوم: اكتب ست جمل تشرح فكرة تظن أنك تعرفها."
       }
     }
   ]

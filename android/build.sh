@@ -36,6 +36,8 @@ rsync -a --exclude 'Icon?' res/ build/res/
 # The published page has no document skeleton; the app needs a complete HTML file.
 { printf '<!doctype html>\n<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style>\n'; cat ../index.html; printf '\n</html>\n'; } > assets/index.html
 rsync -a --exclude 'Icon?' assets/ build/assets/
+mkdir -p build/assets/content
+cp ../content/levels-texts.json build/assets/content/
 "$BT/aapt2" compile --dir build/res -o build/res.zip
 "$BT/aapt2" link -o build/base.apk -I "$JAR" --manifest AndroidManifest.xml -A build/assets --java build/gen build/res.zip \
   --min-sdk-version 29 --target-sdk-version 34 --version-code "$VCODE" --version-name "$VNAME"

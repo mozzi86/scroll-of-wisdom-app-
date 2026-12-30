@@ -16,121 +16,151 @@
     {
       "id": "see-power",
       "title": {
-        "en": "Watch how power behaves",
-        "de": "Sieh, wie Macht sich verhält",
-        "ar": "راقب كيف تتصرف السلطة"
+        "en": "Watch power as it behaves",
+        "de": "Sieh Macht, wie sie sich verhält",
+        "ar": "راقب السلطة كما تتصرف"
       },
       "points": {
         "en": [
-          "Do not plan as if everyone will act nobly.",
-          "Watch incentives and who can keep a promise.",
-          "Clear sight is the first defense against surprise."
+          "Machiavelli refuses the portrait rulers like to hang of themselves.",
+          "He asks what holds when rivals, fear, and luck are in the room.",
+          "A plan built on universal nobility is a plan built on weather."
         ],
         "de": [
-          "Plane nicht so, als würden alle edel handeln.",
-          "Achte auf Anreize und darauf, wer ein Versprechen halten kann.",
-          "Klares Sehen ist die erste Abwehr gegen Überraschung."
+          "Machiavelli lehnt das Bild ab, das Herrscher gern von sich aufhängen.",
+          "Er fragt, was hält, wenn Rivalen, Furcht und Glück im Raum sind.",
+          "Ein Plan, der auf allgemeinem Edelmut baut, baut auf Wetter."
         ],
         "ar": [
-          "لا تخطط كأن الجميع سيتصرف بنبل.",
-          "راقب الحوافز ومن يستطيع حفظ وعد.",
-          "الرؤية الواضحة أول دفاع ضد المفاجأة."
+          "يرفض مكيافيلي الصورة التي يحب الحكام تعليقها عن أنفسهم.",
+          "يسأل ما الذي يصمد حين يكون الخصوم والخوف والحظ في الغرفة.",
+          "الخطة المبنية على نبل الجميع مبنية على طقس."
         ]
       },
       "takeaway": {
-        "en": "Hope is not a strategy.",
-        "de": "Hoffnung ist keine Strategie.",
-        "ar": "الأمل ليس استراتيجية."
+        "en": "Try this today: for one conflict, write who can actually enforce a promise.",
+        "de": "Probier heute: Schreib bei einem Konflikt auf, wer ein Versprechen wirklich durchsetzen kann.",
+        "ar": "جرّب اليوم: في نزاع واحد اكتب من يستطيع فعلا إنفاذ وعد."
       }
     },
     {
       "id": "fortune",
       "title": {
-        "en": "Prepare before luck turns",
-        "de": "Bereite dich vor, bevor das Glück kippt",
-        "ar": "استعد قبل أن ينقلب الحظ"
+        "en": "Build banks before the flood",
+        "de": "Bau Dämme vor der Flut",
+        "ar": "ابن الضفاف قبل الفيضان"
       },
       "points": {
         "en": [
-          "Calm years are for banks, reserves, and alliances.",
-          "A winning streak is not a law.",
-          "Train the part you can control before panic decides."
+          "Machiavelli compares fortune to a river that floods.",
+          "In calm years you can raise banks. In the flood you only endure.",
+          "Virtù, for him, is the trained capacity to meet a turning wheel."
         ],
         "de": [
-          "Ruhige Jahre sind für Dämme, Reserven und Bündnisse.",
-          "Eine Siegesserie ist kein Gesetz.",
-          "Übe den Teil, den du steuern kannst, bevor die Panik entscheidet."
+          "Machiavelli vergleicht das Glück mit einem Fluss, der über die Ufer tritt.",
+          "In ruhigen Jahren kannst du Dämme bauen. In der Flut kannst du nur aushalten.",
+          "Virtù ist bei ihm die geübte Fähigkeit, einem drehenden Rad zu begegnen."
         ],
         "ar": [
-          "السنوات الهادئة للضفاف والاحتياط والتحالفات.",
-          "سلسلة الانتصارات ليست قانونا.",
-          "درّب ما تضبطه قبل أن يقرر الذعر."
+          "يشبه مكيافيلي الحظ بنهر يفيض.",
+          "في السنوات الهادئة ترفع الضفاف. في الفيضان لا تملك إلا الاحتمال.",
+          "الفضيلة عنده قدرة مدربة على لقاء عجلة تدور."
         ]
       },
       "takeaway": {
-        "en": "Luck moves the board. Preparation decides what you keep.",
-        "de": "Das Glück bewegt das Brett. Vorbereitung entscheidet, was du behältst.",
-        "ar": "الحظ يحرك الرقعة والإعداد يقرر ما تبقي."
+        "en": "Try this today: add one reserve, alliance, or note that a bad week would need.",
+        "de": "Probier heute: Lege eine Reserve, ein Bündnis oder eine Notiz an, die eine schlechte Woche bräuchte.",
+        "ar": "جرّب اليوم: أضف احتياطا أو تحالفا أو ملاحظة يحتاجها أسبوع سيئ."
       }
     },
     {
       "id": "fear-love",
       "title": {
-        "en": "Do not make cruelty a show",
-        "de": "Mach Grausamkeit nicht zur Schau",
-        "ar": "لا تجعل القسوة عرضا"
+        "en": "Hatred is the real trap",
+        "de": "Hass ist die eigentliche Falle",
+        "ar": "الكراهية هي الفخ الحقيقي"
       },
       "points": {
         "en": [
-          "Being loved is pleasant and unreliable if it is only a mood.",
-          "Hatred invites plots.",
-          "Keep your word, punish rarely, and never humiliate for sport."
+          "Machiavelli weighs fear and affection without romance.",
+          "Love that is only a mood can vanish. Hatred invites plots.",
+          "The usable rule is narrower than the slogan: do not humiliate for sport."
         ],
         "de": [
-          "Geliebt zu werden ist angenehm und unzuverlässig, wenn es nur Stimmung ist.",
-          "Hass lädt Verschwörung ein.",
-          "Halte dein Wort, strafe selten und demütige nie zum Spaß."
+          "Machiavelli wägt Furcht und Zuneigung ohne Romantik.",
+          "Liebe, die nur Stimmung ist, kann verschwinden. Hass lädt Verschwörung ein.",
+          "Die brauchbare Regel ist enger als der Slogan: Demütige nicht zum Spaß."
         ],
         "ar": [
-          "أن تكون محبوبا ممتع وغير موثوق إذا كان مزاجا فقط.",
-          "الكراهية تدعو إلى المؤامرات.",
-          "احفظ وعدك وعاقب نادرا ولا تهن للفرجة."
+          "يزن مكيافيلي الخوف والمودة بلا رومانسية.",
+          "الحب الذي هو مزاج فقط قد يزول. والكراهية تدعو إلى المؤامرة.",
+          "القاعدة الصالحة أضيق من الشعار: لا تهن للفرجة."
         ]
       },
       "takeaway": {
-        "en": "Steadiness beats vanity and cruelty.",
-        "de": "Beständigkeit schlägt Eitelkeit und Grausamkeit.",
-        "ar": "الثبات يهزم الغرور والقسوة."
+        "en": "Ask yourself: did my last correction teach, or did it shame?",
+        "de": "Frag dich: Hat meine letzte Korrektur gelehrt, oder hat sie beschämt?",
+        "ar": "اسأل نفسك: هل علّم تصحيحي الأخير أم أخزى؟"
       }
     },
     {
       "id": "appearances",
       "title": {
-        "en": "Reputation is a working tool",
-        "de": "Ruf ist ein Arbeitswerkzeug",
-        "ar": "السمعة أداة عمل"
+        "en": "Reputation lets others coordinate",
+        "de": "Ruf lässt andere sich ordnen",
+        "ar": "السمعة تدع الآخرين ينتظمون"
       },
       "points": {
         "en": [
-          "Most people judge what they can see.",
-          "Competence must be visible enough for others to follow.",
-          "Keep promises that matter and speak with measure."
+          "Machiavelli notes that most people judge what they can see.",
+          "A scattered or ridiculous face loses the power to settle disputes.",
+          "This is not a call to empty fraud. Competence must be visible enough to follow."
         ],
         "de": [
-          "Die meisten Menschen urteilen nach dem, was sie sehen.",
-          "Tüchtigkeit muss sichtbar genug sein, damit andere folgen.",
-          "Halte Versprechen, die zählen, und sprich mit Maß."
+          "Machiavelli bemerkt, dass die meisten nach dem urteilen, was sie sehen.",
+          "Ein zerstreutes oder lächerliches Gesicht verliert die Macht, Streit zu schlichten.",
+          "Das ist kein Aufruf zu leerem Betrug. Tüchtigkeit muss sichtbar genug sein, damit man folgen kann."
         ],
         "ar": [
-          "معظم الناس يحكمون بما يرونه.",
-          "الكفاءة يجب أن تظهر بما يكفي ليتبع الآخرون.",
-          "احفظ الوعود التي تهم وتكلم بقدر."
+          "يلاحظ مكيافيلي أن معظم الناس يحكمون بما يرونه.",
+          "الوجه المشتت أو المضحك يفقد قدرة فض النزاع.",
+          "هذا ليس دعوة إلى خداع فارغ. الكفاءة يجب أن تظهر بما يكفي ليُتبع."
         ]
       },
       "takeaway": {
-        "en": "Inner honesty and public steadiness can live together.",
-        "de": "Innere Ehrlichkeit und öffentliche Beständigkeit können zusammenleben.",
-        "ar": "الصدق الداخلي والثبات العلني يعيشان معا."
+        "en": "Try this today: keep one small promise in public that people can check.",
+        "de": "Probier heute: Halte öffentlich ein kleines Versprechen, das Menschen prüfen können.",
+        "ar": "جرّب اليوم: احفظ علنا وعدا صغيرا يستطيع الناس التحقق منه."
+      }
+    },
+    {
+      "id": "unarmed",
+      "title": {
+        "en": "Unarmed prophets fail",
+        "de": "Unbewaffnete Propheten scheitern",
+        "ar": "الأنبياء العزل يفشلون"
+      },
+      "points": {
+        "en": [
+          "Machiavelli writes that prophets without force rarely keep what they win.",
+          "A good idea still needs a way to survive the first hard week.",
+          "The lesson for ordinary work: a plan without means is a wish."
+        ],
+        "de": [
+          "Machiavelli schreibt, Propheten ohne Macht behielten selten, was sie gewinnen.",
+          "Eine gute Idee braucht trotzdem einen Weg, die erste harte Woche zu überstehen.",
+          "Die Lehre für gewöhnliche Arbeit: Ein Plan ohne Mittel ist ein Wunsch."
+        ],
+        "ar": [
+          "يكتب مكيافيلي أن الأنبياء بلا قوة نادرا ما يحفظون ما يكسبون.",
+          "الفكرة الجيدة تحتاج مع ذلك طريقا لتجاوز الأسبوع الصعب الأول.",
+          "الدرس للعمل العادي: الخطة بلا وسائل أمنية."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask yourself: what force, time, or ally does this good idea still lack?",
+        "de": "Frag dich: Welche Kraft, Zeit oder welcher Verbündete fehlt dieser guten Idee noch?",
+        "ar": "اسأل نفسك: أي قوة أو وقت أو حليف ما زال ينقص هذه الفكرة الجيدة؟"
       }
     }
   ]

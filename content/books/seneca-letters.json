@@ -16,121 +16,151 @@
     {
       "id": "time",
       "title": {
-        "en": "Guard the hours you have",
-        "de": "Hüte deine Stunden",
-        "ar": "احرس ساعاتك"
+        "en": "Time is the stolen property",
+        "de": "Zeit ist der gestohlene Besitz",
+        "ar": "الوقت هو الملك المسروق"
       },
       "points": {
         "en": [
-          "People protect money and leave time unguarded.",
-          "Visitors, vanity, and vague busyness steal the day.",
-          "Claim a piece of each day on purpose."
+          "Seneca tells Lucilius that people guard money and leave hours unguarded.",
+          "His sharp line: it is not that life is short, but that we waste much of it.",
+          "The theft is quiet: visitors, vanity, and days spent becoming ready."
         ],
         "de": [
-          "Menschen schützen Geld und lassen die Zeit unbewacht.",
-          "Besucher, Eitelkeit und vage Geschäftigkeit stehlen den Tag.",
-          "Beanspruche mit Absicht ein Stück jedes Tages."
+          "Seneca sagt Lucilius, Menschen hüteten Geld und ließen Stunden unbewacht.",
+          "Sein scharfer Satz: Nicht das Leben ist kurz, wir vergeuden viel davon.",
+          "Der Diebstahl ist leise: Besucher, Eitelkeit und Tage, die mit Bereitwerden vergehen."
         ],
         "ar": [
-          "الناس يحمون المال ويتركون الوقت بلا حراسة.",
-          "الزوار والغرور والانشغال الغامض يسرقون اليوم.",
-          "خذ عن قصد قطعة من كل يوم."
+          "يقول سينيكا للوكيليوس إن الناس يحرسون المال ويتركون الساعات بلا حراسة.",
+          "جملته الحادة: ليست الحياة قصيرة بل نبدد كثيرا منها.",
+          "السرقة هادئة: زوار وغرور وأيام تمضي في الاستعداد."
         ]
       },
       "takeaway": {
-        "en": "If you do not choose the hours, noise will.",
-        "de": "Wählst du die Stunden nicht, wählt sie der Lärm.",
-        "ar": "إذا لم تختر الساعات اختارها الضجيج."
+        "en": "Try this today: claim one hour and write what it was for when it ends.",
+        "de": "Probier heute: Beanspruche eine Stunde und schreib am Ende auf, wofür sie da war.",
+        "ar": "جرّب اليوم: خذ ساعة واكتب في نهايتها لماذا كانت."
       }
     },
     {
       "id": "enough-wealth",
       "title": {
-        "en": "Money is a tool with a limit",
-        "de": "Geld ist ein Werkzeug mit Grenze",
-        "ar": "المال أداة لها حد"
+        "en": "Wealth needs a stopping rule",
+        "de": "Reichtum braucht eine Stoppregel",
+        "ar": "الثروة تحتاج قاعدة توقف"
       },
       "points": {
         "en": [
-          "Cash can buy tools, safety, and time.",
-          "It cannot buy a steady mind.",
-          "Pick an enough, then stop the race."
+          "Seneca knew luxury and distrusted a race with no finish.",
+          "Money can buy tools and time. It cannot buy a mind that knows enough.",
+          "Without a chosen enough, every gain becomes the new starting line."
         ],
         "de": [
-          "Geld kann Werkzeuge, Sicherheit und Zeit kaufen.",
-          "Einen festen Geist kann es nicht kaufen.",
-          "Wähle ein Genug und beende das Rennen."
+          "Seneca kannte den Luxus und misstraute einem Rennen ohne Ziel.",
+          "Geld kann Werkzeuge und Zeit kaufen. Einen Geist, der Genug kennt, nicht.",
+          "Ohne gewähltes Genug wird jeder Gewinn zur neuen Startlinie."
         ],
         "ar": [
-          "المال يشتري أدوات وأمانا ووقتا.",
-          "ولا يشتري عقلا ثابتا.",
-          "اختر كفاية ثم أوقف السباق."
+          "عرف سينيكا الترف وارتاب في سباق بلا نهاية.",
+          "المال يشتري أدوات ووقتا. ولا يشتري عقلا يعرف الكفاية.",
+          "بلا كفاية مختارة يصير كل مكسب خط البداية الجديد."
         ]
       },
       "takeaway": {
-        "en": "Use wealth. Do not let wealth use your life.",
-        "de": "Nutze Reichtum. Lass ihn nicht dein Leben nutzen.",
-        "ar": "استخدم الثروة ولا تدعها تستخدم حياتك."
+        "en": "Ask yourself: what amount of comfort would count as enough this month?",
+        "de": "Frag dich: Welches Maß an Komfort wäre diesen Monat genug?",
+        "ar": "اسأل نفسك: أي قدر من الراحة يعد كافيا هذا الشهر؟"
       }
     },
     {
       "id": "friendship",
       "title": {
-        "en": "Keep friends who tell the truth",
-        "de": "Halte Freunde, die die Wahrheit sagen",
-        "ar": "أبق أصدقاء يقولون الحق"
+        "en": "Choose a friend who can correct you",
+        "de": "Wähle einen Freund, der dich berichtigen kann",
+        "ar": "اختر صديقا يستطيع تصحيحك"
       },
       "points": {
         "en": [
-          "A useful friend lets you be unfinished and honest.",
-          "A circle that only applauds is a mirror.",
-          "Become the kind of friend you want."
+          "Seneca wants a friend with whom you can be unfinished and still honest.",
+          "A circle that only applauds is a mirror, not a school.",
+          "He asks you to become that kind of person before you demand one."
         ],
         "de": [
-          "Ein nützlicher Freund lässt dich unfertig und ehrlich sein.",
-          "Ein Kreis, der nur applaudiert, ist ein Spiegel.",
-          "Werde selbst der Freund, den du willst."
+          "Seneca will einen Freund, bei dem du unfertig und trotzdem ehrlich sein kannst.",
+          "Ein Kreis, der nur applaudiert, ist ein Spiegel, keine Schule.",
+          "Er bittet dich, selbst so ein Mensch zu werden, bevor du einen verlangst."
         ],
         "ar": [
-          "الصديق النافع يدعك غير مكتمل وصادقا.",
-          "الحلقة التي تصفق فقط مرآة.",
-          "كن أنت الصديق الذي تريده."
+          "يريد سينيكا صديقا تكون عنده غير مكتمل وتبقى صادقا.",
+          "الحلقة التي تصفق فقط مرآة لا مدرسة.",
+          "يطلب أن تصير هذا الشخص قبل أن تطلبه."
         ]
       },
       "takeaway": {
-        "en": "Keep fewer people if they will stay when the show ends.",
-        "de": "Halte weniger Menschen, wenn sie bleiben, wenn die Show endet.",
-        "ar": "أبق عددا أقل إذا بقوا بعد انتهاء العرض."
+        "en": "Try this today: tell one trusted person one true thing you usually soften.",
+        "de": "Probier heute: Sag einem vertrauten Menschen eine wahre Sache, die du sonst abmilderst.",
+        "ar": "جرّب اليوم: قل لشخص تثق به شيئا صادقا تلطفّه عادة."
       }
     },
     {
       "id": "practice",
       "title": {
-        "en": "Read less, practise more",
-        "de": "Lies weniger, übe mehr",
-        "ar": "اقرأ أقل ومارس أكثر"
+        "en": "Philosophy must change a day",
+        "de": "Philosophie muss einen Tag ändern",
+        "ar": "الفلسفة يجب أن تغير يوما"
       },
       "points": {
         "en": [
-          "Collected sayings that never get tested are entertainment.",
-          "Review the day and pick one correction.",
-          "Repeat a few moves until they hold under pressure."
+          "Seneca mocks the student who collects sayings and never tests them.",
+          "A sentence that stays on the tongue is entertainment.",
+          "He asks for a short evening review and one correction for tomorrow."
         ],
         "de": [
-          "Gesammelte Sprüche, die nie geprüft werden, sind Unterhaltung.",
-          "Geh den Tag durch und wähle eine Korrektur.",
-          "Wiederhole wenige Züge, bis sie unter Druck halten."
+          "Seneca verspottet den Schüler, der Sprüche sammelt und sie nie prüft.",
+          "Ein Satz, der auf der Zunge bleibt, ist Unterhaltung.",
+          "Er verlangt eine kurze Abendschau und eine Korrektur für morgen."
         ],
         "ar": [
-          "الأقوال المجموعة التي لا تختبر ترفيه.",
-          "راجع اليوم واختر تصحيحا واحدا.",
-          "كرر حركات قليلة حتى تصمد تحت الضغط."
+          "يسخر سينيكا من الطالب الذي يجمع الأقوال ولا يختبرها.",
+          "الجملة التي تبقى على اللسان ترفيه.",
+          "يطلب مراجعة مسائية قصيرة وتصحيحا واحدا للغد."
         ]
       },
       "takeaway": {
-        "en": "A used idea beats a shelf of unused ones.",
-        "de": "Eine benutzte Idee schlägt ein Regal unbenutzter Ideen.",
-        "ar": "الفكرة المستعملة تهزم رفا غير مستعمل."
+        "en": "Try this today: write one moment you were captured, and the cleaner move.",
+        "de": "Probier heute: Schreib einen Moment auf, in dem du gefangen warst, und den klareren Zug.",
+        "ar": "جرّب اليوم: اكتب لحظة أسرتك فيها والحركة الأنظف."
+      }
+    },
+    {
+      "id": "rehearse-loss",
+      "title": {
+        "en": "Rehearse loss before it arrives",
+        "de": "Übe den Verlust, bevor er kommt",
+        "ar": "تمرّن على الخسارة قبل وصولها"
+      },
+      "points": {
+        "en": [
+          "Seneca advises practicing poverty and setbacks in small, chosen ways.",
+          "The drill is not misery. It loosens the fear that makes people cling.",
+          "A mind that has pictured a hard day is less owned by the first shock."
+        ],
+        "de": [
+          "Seneca rät, Armut und Rückschläge in kleinen, gewählten Formen zu üben.",
+          "Die Übung ist kein Elend. Sie lockert die Angst, die Menschen klammern lässt.",
+          "Ein Geist, der einen schweren Tag schon gesehen hat, gehört dem ersten Schock weniger."
+        ],
+        "ar": [
+          "ينصح سينيكا بتمرين الفقر والنكسات بطرق صغيرة مختارة.",
+          "التمرين ليس بؤسا. إنه يرخي الخوف الذي يجعل الناس يتشبثون.",
+          "العقل الذي تصور يوما صعبا يملكه الصدمة الأولى أقل."
+        ]
+      },
+      "takeaway": {
+        "en": "Ask yourself: what loss am I treating as unthinkable, and what would I still do?",
+        "de": "Frag dich: Welchen Verlust behandle ich als undenkbar, und was würde ich trotzdem tun?",
+        "ar": "اسأل نفسك: أي خسارة أعاملها كأنها لا تتصور، وماذا سأفعل مع ذلك؟"
       }
     }
   ]

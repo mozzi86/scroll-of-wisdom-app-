@@ -22,25 +22,25 @@
       },
       "points": {
         "en": [
-          "A beautiful plan that never touches material stays a dream.",
-          "Knowing is not yet doing.",
+          "Goethe's notes keep returning from grand theory to the nearest task.",
+          "Knowing is not yet doing. A beautiful plan that never touches material stays a dream.",
           "Skill grows by contact with real resistance."
         ],
         "de": [
-          "Ein schöner Plan, der nie Stoff berührt, bleibt ein Traum.",
-          "Wissen ist noch kein Tun.",
+          "Goethes Notizen kehren von der großen Theorie immer wieder zur nächsten Aufgabe zurück.",
+          "Wissen ist noch kein Tun. Ein schöner Plan, der nie Stoff berührt, bleibt ein Traum.",
           "Können wächst durch Berührung mit echtem Widerstand."
         ],
         "ar": [
-          "الخطة الجميلة التي لا تمس مادة تبقى حلما.",
-          "المعرفة ليست بعد فعلا.",
+          "تعود ملاحظات غوته من النظرية الكبرى إلى أقرب مهمة.",
+          "المعرفة ليست بعد فعلا. والخطة الجميلة التي لا تمس مادة تبقى حلما.",
           "المهارة تنمو بملامسة مقاومة حقيقية."
         ]
       },
       "takeaway": {
-        "en": "The next available step is the door.",
-        "de": "Der nächste offene Schritt ist die Tür.",
-        "ar": "الخطوة التالية المتاحة هي الباب."
+        "en": "Try this today: do the next available step before you improve the plan again.",
+        "de": "Probier heute: Tu den nächsten offenen Schritt, bevor du den Plan noch einmal verbesserst.",
+        "ar": "جرّب اليوم: افعل الخطوة التالية المتاحة قبل أن تحسن الخطة مرة أخرى."
       }
     },
     {
@@ -52,25 +52,25 @@
       },
       "points": {
         "en": [
-          "Trying to be everything makes you a visitor in every craft.",
-          "Find the work that fits your measure, then go deep.",
+          "Goethe warns against scattering. Trying to be everything makes you a visitor in every craft.",
+          "Find the work that fits your measure, then go deep enough to meet real difficulty.",
           "Limits are a map, not an insult."
         ],
         "de": [
-          "Alles sein zu wollen macht dich in jedem Handwerk zum Besucher.",
-          "Finde die Arbeit, die zu deinem Maß passt, und geh dann tief.",
+          "Goethe warnt vor dem Zerstreuen. Alles sein zu wollen macht dich in jedem Handwerk zum Besucher.",
+          "Finde die Arbeit, die zu deinem Maß passt, und geh dann tief genug für echte Schwierigkeit.",
           "Grenzen sind eine Karte, keine Beleidigung."
         ],
         "ar": [
-          "محاولة أن تكون كل شيء تجعلك زائرا في كل حرفة.",
-          "جد العمل الذي يناسب قدرك ثم اذهب عميقا.",
+          "يحذر غوته من التشتت. محاولة أن تكون كل شيء تجعلك زائرا في كل حرفة.",
+          "جد العمل الذي يناسب قدرك ثم اذهب عميقا بما يكفي لصعوبة حقيقية.",
           "الحدود خريطة لا إهانة."
         ]
       },
       "takeaway": {
-        "en": "Mastery is a long talk with one chosen resistance.",
-        "de": "Meisterschaft ist ein langes Gespräch mit einem gewählten Widerstand.",
-        "ar": "الإتقان حديث طويل مع مقاومة مختارة."
+        "en": "Ask yourself: which room am I loud in, and which craft actually fits me?",
+        "de": "Frag dich: In welchem Raum bin ich laut, und welches Handwerk passt wirklich zu mir?",
+        "ar": "اسأل نفسك: في أي غرفة أنا صاخب، وأي حرفة تناسبني حقا؟"
       }
     },
     {
@@ -82,25 +82,25 @@
       },
       "points": {
         "en": [
-          "A person who never errs usually never left the safe sentence.",
+          "Goethe treats mistakes as companions of anyone who actually tries.",
           "Shame that freezes the hand wastes the lesson.",
-          "Do not fall in love with a mistake just because it feels familiar."
+          "A second danger is falling in love with a mistake because it feels familiar."
         ],
         "de": [
-          "Wer nie irrt, hat meist den sicheren Satz nie verlassen.",
+          "Goethe behandelt Fehler als Begleiter jedes Menschen, der wirklich versucht.",
           "Scham, die die Hand einfriert, verschwendet die Lehre.",
-          "Verliebe dich nicht in einen Fehler, nur weil er vertraut ist."
+          "Eine zweite Gefahr ist, sich in einen Fehler zu verlieben, weil er vertraut ist."
         ],
         "ar": [
-          "من لا يخطئ غالبا لم يغادر الجملة الآمنة.",
+          "يعامل غوته الأخطاء رفاقا لكل من يحاول فعلا.",
           "الخجل الذي يجمد اليد يهدر الدرس.",
-          "لا تقع في حب خطأ لأنه صار مألوفا."
+          "وخطر ثان أن تقع في حب خطأ لأنه صار مألوفا."
         ]
       },
       "takeaway": {
-        "en": "Growth is attempt, bruise, and a cleaner attempt.",
-        "de": "Wachstum ist Versuch, Blessur und klarerer Versuch.",
-        "ar": "النمو محاولة وكدمة ومحاولة أنظف."
+        "en": "Try this today: name one error without defending it, then take the next clean step.",
+        "de": "Probier heute: Nenne einen Fehler, ohne ihn zu verteidigen, und tu dann den nächsten klaren Schritt.",
+        "ar": "جرّب اليوم: سم خطأ واحدا دون الدفاع عنه ثم خذ الخطوة النظيفة التالية."
       }
     },
     {
@@ -112,25 +112,55 @@
       },
       "points": {
         "en": [
-          "Details alone lose the form.",
+          "Goethe asks for a double vision. Details alone lose the form.",
           "A grand idea alone botches the joint that holds it.",
           "Ask what this fact is, and what pattern it belongs to."
         ],
         "de": [
-          "Einzelheiten allein verlieren die Form.",
+          "Goethe verlangt einen doppelten Blick. Einzelheiten allein verlieren die Form.",
           "Eine große Idee allein verdirbt die Fuge, die sie hält.",
           "Frag, was diese Tatsache ist und zu welchem Muster sie gehört."
         ],
         "ar": [
-          "التفاصيل وحدها تضيع الشكل.",
+          "يطلب غوته رؤية مزدوجة. التفاصيل وحدها تضيع الشكل.",
           "الفكرة الكبرى وحدها تفسد المفصل الذي يمسكها.",
           "اسأل ما هذه الواقعة وإلى أي نمط تنتمي."
         ]
       },
       "takeaway": {
-        "en": "Move between scales and you make fewer foolish absolutes.",
-        "de": "Wechsle die Maßstäbe, und du machst weniger törichte Absolutheiten.",
-        "ar": "تنقل بين المقاييس تصنع مطلقات حمقاء أقل."
+        "en": "Ask yourself: am I lost in the piece, or staring past the joint?",
+        "de": "Frag dich: Bin ich im Stück verloren, oder starre ich an der Fuge vorbei?",
+        "ar": "اسأل نفسك: أأنا ضائع في القطعة، أم أحدق متجاوزا المفصل؟"
+      }
+    },
+    {
+      "id": "begin",
+      "title": {
+        "en": "Begin before the mood is perfect",
+        "de": "Fang an, bevor die Stimmung vollkommen ist",
+        "ar": "ابدأ قبل أن يكتمل المزاج"
+      },
+      "points": {
+        "en": [
+          "Goethe distrusts talk that replaces the day's work.",
+          "A first attempt can be corrected. A postponed attempt teaches nothing.",
+          "The door is the next doable thing, not the finished masterpiece."
+        ],
+        "de": [
+          "Goethe misstraut dem Gerede, das die Arbeit des Tages ersetzt.",
+          "Ein erster Versuch lässt sich berichtigen. Ein verschobener Versuch lehrt nichts.",
+          "Die Tür ist das nächste machbare Ding, nicht das fertige Meisterwerk."
+        ],
+        "ar": [
+          "يرتاب غوته في الكلام الذي يحل محل عمل اليوم.",
+          "المحاولة الأولى يمكن تصحيحها. والمحاولة المؤجلة لا تعلم شيئا.",
+          "الباب هو الشيء التالي الممكن لا التحفة المكتملة."
+        ]
+      },
+      "takeaway": {
+        "en": "Try this today: start the avoided task for twelve minutes.",
+        "de": "Probier heute: Beginne die vermiedene Aufgabe für zwölf Minuten.",
+        "ar": "جرّب اليوم: ابدأ المهمة المتجنبة لاثنتي عشرة دقيقة."
       }
     }
   ]

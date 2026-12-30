@@ -16,95 +16,125 @@
     {
       "id": "industry",
       "title": {
-        "en": "Show up before luck does",
+        "en": "Show up before luck arrives",
         "de": "Sei da, bevor das Glück kommt",
-        "ar": "احضر قبل أن يأتي الحظ"
+        "ar": "احضر قبل أن يصل الحظ"
       },
       "points": {
         "en": [
-          "Luck favors the person already at the bench.",
-          "Waiting for a patron or a perfect mood keeps you stuck.",
-          "Small finished tasks build a reputation."
+          "Franklin's street sermon is plain: fortune favors the person already at the bench.",
+          "Waiting for a patron or a perfect mood is a slow way to stay stuck.",
+          "Small finished tasks become a reputation, and reputation is capital."
         ],
         "de": [
-          "Das Glück begünstigt den, der schon an der Werkbank steht.",
-          "Warten auf einen Gönner oder die perfekte Laune hält dich fest.",
-          "Kleine fertige Aufgaben bauen einen Ruf."
+          "Franklins Straßenpredigt ist schlicht: Das Glück begünstigt den, der schon an der Werkbank steht.",
+          "Warten auf einen Gönner oder die perfekte Laune ist ein langsamer Weg, festzusitzen.",
+          "Kleine fertige Aufgaben werden ein Ruf, und Ruf ist Kapital."
         ],
         "ar": [
-          "الحظ يحابي من يقف أصلا عند المقعد.",
-          "انتظار راع أو مزاج كامل يبقيك عالقا.",
-          "المهام الصغيرة المنجزة تبني سمعة."
+          "عظة فرانكلين في الشارع واضحة: الحظ يحابي من يقف أصلا عند المقعد.",
+          "انتظار راع أو مزاج كامل طريق بطيء للبقاء عالقا.",
+          "المهام الصغيرة المنجزة تصير سمعة، والسمعة رأس مال."
         ]
       },
       "takeaway": {
-        "en": "Diligence beats a lucky speech.",
-        "de": "Fleiß schlägt eine glückliche Rede.",
-        "ar": "الاجتهاد يهزم الخطاب المحظوظ."
+        "en": "Try this today: finish one small task before you open a feed.",
+        "de": "Probier heute: Bring eine kleine Aufgabe zu Ende, bevor du einen Feed öffnest.",
+        "ar": "جرّب اليوم: أنهِ مهمة صغيرة قبل أن تفتح سيلا."
       }
     },
     {
       "id": "frugality",
       "title": {
-        "en": "A leak can empty any wage",
-        "de": "Ein Leck kann jeden Lohn leeren",
+        "en": "A leak empties any wage",
+        "de": "Ein Leck leert jeden Lohn",
         "ar": "التسرب يفرغ أي أجر"
       },
       "points": {
         "en": [
-          "Earning more fails if spending rises to swallow it.",
-          "Watch unused goods, vanity buys, and fading debts.",
-          "What you do not waste becomes a reserve."
+          "Franklin mocks the pride that buys display and then borrows to keep it.",
+          "Earning more fails if spending rises to swallow the raise.",
+          "What you do not waste becomes the reserve that lets you refuse a bad bargain."
         ],
         "de": [
-          "Mehr verdienen scheitert, wenn die Ausgaben es schlucken.",
-          "Achte auf ungenutzte Dinge, eitle Käufe und verblassende Schulden.",
-          "Was du nicht vergeudest, wird zur Reserve."
+          "Franklin verspottet den Stolz, der Schau kauft und dann borgt, um sie zu halten.",
+          "Mehr verdienen scheitert, wenn die Ausgaben die Erhöhung schlucken.",
+          "Was du nicht vergeudest, wird die Reserve, mit der du ein schlechtes Geschäft ablehnen kannst."
         ],
         "ar": [
-          "كسب المزيد يفشل إذا ابتلعه الإنفاق.",
-          "راقب الأشياء غير المستخدمة ومشتريات الغرور والديون الباهتة.",
-          "ما لا تبدده يصير احتياطا."
+          "يسخر فرانكلين من الكبرياء الذي يشتري المظهر ثم يقترض ليبقيه.",
+          "كسب المزيد يفشل إذا ابتلع الإنفاق الزيادة.",
+          "ما لا تبدده يصير الاحتياط الذي يدعك ترفض صفقة سيئة."
         ]
       },
       "takeaway": {
-        "en": "Do not let appetite write the budget.",
-        "de": "Lass den Appetit nicht den Haushalt schreiben.",
-        "ar": "لا تدع الشهوة تكتب الميزانية."
+        "en": "Ask yourself: which small drain did I stop noticing?",
+        "de": "Frag dich: Welchen kleinen Abfluss habe ich aufgehört zu bemerken?",
+        "ar": "اسأل نفسك: أي مصرف صغير كففت عن ملاحظته؟"
       }
     },
     {
       "id": "credit",
       "title": {
-        "en": "Credit is borrowed time",
-        "de": "Kredit ist geborgte Zeit",
-        "ar": "الائتمان وقت مستعار"
+        "en": "Credit is borrowed future hours",
+        "de": "Kredit sind geborgte künftige Stunden",
+        "ar": "الائتمان ساعات مستقبل مستعارة"
       },
       "points": {
         "en": [
-          "Easy credit feels like extra income and is not.",
-          "A missed day turns into shame and a second job.",
-          "Borrow for tools that earn, not costumes that fade."
+          "Easy credit feels like extra income. It is someone else's claim on later work.",
+          "Franklin warns that a missed day turns into shame and a second job.",
+          "Borrow for a tool that earns, not for a costume that fades."
         ],
         "de": [
-          "Leichter Kredit fühlt sich wie Extra-Einkommen an und ist es nicht.",
-          "Ein versäumter Tag wird zu Scham und einem zweiten Beruf.",
-          "Leihe für Werkzeuge, die verdienen, nicht für Kostüme, die verblassen."
+          "Leichter Kredit fühlt sich wie Extra-Einkommen an. Er ist der Anspruch eines anderen auf spätere Arbeit.",
+          "Franklin warnt, ein versäumter Tag werde zu Scham und einem zweiten Beruf.",
+          "Leihe für ein Werkzeug, das verdient, nicht für ein Kostüm, das verblasst."
         ],
         "ar": [
-          "الائتمان السهل يبدو دخلا إضافيا وليس كذلك.",
-          "اليوم الفائت يصير خجلا وعملا ثانيا.",
-          "اقترض لأدوات تكسب لا لأزياء تبهت."
+          "الائتمان السهل يبدو دخلا إضافيا. إنه مطالبة غيرك بعمل لاحق.",
+          "يحذر فرانكلين أن اليوم الفائت يصير خجلا وعملا ثانيا.",
+          "اقترض لأداة تكسب لا لزي يبهت."
         ]
       },
       "takeaway": {
-        "en": "If you cannot say what you owe, you are bargaining with fog.",
-        "de": "Kannst du nicht sagen, was du schuldest, verhandelst du mit Nebel.",
-        "ar": "إذا لم تستطع قول ما عليك فأنت تفاوض الضباب."
+        "en": "Try this today: write down every debt and the day it is due.",
+        "de": "Probier heute: Schreib jede Schuld und den Tag auf, an dem sie fällig ist.",
+        "ar": "جرّب اليوم: اكتب كل دين واليوم الذي يستحق فيه."
       }
     },
     {
       "id": "character",
+      "title": {
+        "en": "Character needs a scorecard",
+        "de": "Charakter braucht eine Strichliste",
+        "ar": "الخلق يحتاج بطاقة حساب"
+      },
+      "points": {
+        "en": [
+          "Franklin tried to train thirteen everyday virtues and failed often.",
+          "The point was not perfection. A short nightly mark made misses visible.",
+          "A vague wish to be better rarely survives a busy week."
+        ],
+        "de": [
+          "Franklin versuchte, dreizehn Alltagstugenden zu üben, und scheiterte oft.",
+          "Der Punkt war nicht Vollkommenheit. Eine kurze Abendmarke machte Fehler sichtbar.",
+          "Ein vager Wunsch, besser zu sein, überlebt selten eine volle Woche."
+        ],
+        "ar": [
+          "حاول فرانكلين تدريب ثلاث عشرة فضيلة يومية وأخفق كثيرا.",
+          "الغاية لم تكن الكمال. علامة مسائية قصيرة جعلت الإخفاق مرئيا.",
+          "الرغبة الغامضة في التحسن نادرا ما تنجو من أسبوع مزدحم."
+        ]
+      },
+      "takeaway": {
+        "en": "Try this today: pick one virtue and mark tonight whether you kept it.",
+        "de": "Probier heute: Wähle eine Tugend und markiere heute Abend, ob du sie gehalten hast.",
+        "ar": "جرّب اليوم: اختر فضيلة واحدة وعلّم الليلة هل حفظتها."
+      }
+    },
+    {
+      "id": "order",
       "title": {
         "en": "Order is a quiet fortune",
         "de": "Ordnung ist ein stilles Vermögen",
@@ -112,25 +142,25 @@
       },
       "points": {
         "en": [
-          "A vague wish to be better rarely survives a busy week.",
-          "A short list, checked at night, turns character into craft.",
-          "Kept promises and finished work are wealth too."
+          "Franklin treated order as a craft: a place for things and a time for acts.",
+          "Disorder taxes attention before the real work starts.",
+          "A kept appointment is a form of wealth other people can feel."
         ],
         "de": [
-          "Ein vager Wunsch, besser zu sein, überlebt selten eine volle Woche.",
-          "Eine kurze Liste, am Abend geprüft, macht Charakter zum Handwerk.",
-          "Gehaltene Versprechen und fertige Arbeit sind auch Wohlstand."
+          "Franklin behandelte Ordnung als Handwerk: ein Platz für Dinge und eine Zeit für Taten.",
+          "Unordnung besteuert die Aufmerksamkeit, bevor die eigentliche Arbeit beginnt.",
+          "Ein gehaltener Termin ist eine Form von Wohlstand, die andere spüren."
         ],
         "ar": [
-          "الرغبة الغامضة في التحسن نادرا ما تنجو من أسبوع مزدحم.",
-          "قائمة قصيرة تراجع ليلا تحول الخلق إلى حرفة.",
-          "الوعود المحفوظة والعمل المنجز ثروة أيضا."
+          "عامل فرانكلين النظام حرفة: مكان للأشياء ووقت للأفعال.",
+          "الفوضى تفرض ضريبة على الانتباه قبل أن يبدأ العمل الحقيقي.",
+          "الموعد المحفوظ شكل من الثروة يشعر به الآخرون."
         ]
       },
       "takeaway": {
-        "en": "Track the misses. Do not demand perfection.",
-        "de": "Zähl die Fehler. Verlange keine Vollkommenheit.",
-        "ar": "تتبع الإخفاقات ولا تطلب الكمال."
+        "en": "Try this today: put one tool back where tomorrow's hand will look.",
+        "de": "Probier heute: Leg ein Werkzeug dorthin zurück, wo die Hand morgen sucht.",
+        "ar": "جرّب اليوم: أعد أداة واحدة إلى حيث ستبحث عنها يد الغد."
       }
     }
   ]

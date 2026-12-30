@@ -16,151 +16,151 @@
     {
       "id": "know",
       "title": {
-        "en": "Look before you move",
-        "de": "Sieh hin, bevor du dich bewegst",
-        "ar": "انظر قبل أن تتحرك"
+        "en": "See before you spend force",
+        "de": "Sieh hin, bevor du Kraft ausgibst",
+        "ar": "انظر قبل أن تنفق القوة"
       },
       "points": {
         "en": [
-          "Know the other side and your own limits.",
-          "Numbers, ground, supply, and timing beat guesswork.",
-          "Seeing first is cheaper than a blind charge."
+          "Sun Tzu treats conflict as an information problem first.",
+          "A leader who knows neither side is already late.",
+          "Numbers, ground, supply, and timing beat confident guesswork."
         ],
         "de": [
-          "Kenne die andere Seite und die eigenen Grenzen.",
-          "Zahlen, Gelände, Nachschub und Timing schlagen Vermutung.",
-          "Erst sehen ist billiger als ein blinder Sturm."
+          "Sun Tzu behandelt den Konflikt zuerst als Informationsproblem.",
+          "Wer keine der beiden Seiten kennt, ist schon zu spät.",
+          "Zahlen, Gelände, Nachschub und Timing schlagen selbstsichere Vermutung."
         ],
         "ar": [
-          "اعرف الطرف الآخر وحدودك.",
-          "الأعداد والأرض والإمداد والتوقيت تهزم التخمين.",
-          "الرؤية أولا أرخص من اندفاع أعمى."
+          "يعامل سون تزو الصراع مسألة معلومات أولا.",
+          "من لا يعرف أي طرف قد تأخر أصلا.",
+          "الأعداد والأرض والإمداد والتوقيت تهزم التخمين الواثق."
         ]
       },
       "takeaway": {
-        "en": "Strategy starts as looking, not as force.",
-        "de": "Strategie beginnt als Sehen, nicht als Kraft.",
-        "ar": "الاستراتيجية تبدأ نظرا لا قوة."
+        "en": "Try this today: before a hard talk, write what you actually know and what you only assume.",
+        "de": "Probier heute: Schreib vor einem schweren Gespräch auf, was du wirklich weißt und was du nur annimmst.",
+        "ar": "جرّب اليوم: قبل حديث صعب اكتب ما تعرفه حقا وما تفترضه فقط."
       }
     },
     {
       "id": "win-cheap",
       "title": {
-        "en": "The cheap win avoids ruin",
-        "de": "Der billige Sieg vermeidet den Ruin",
-        "ar": "النصر الرخيص يتجنب الخراب"
+        "en": "The best win avoids ruin",
+        "de": "Der beste Sieg vermeidet den Ruin",
+        "ar": "أفضل نصر يتجنب الخراب"
       },
       "points": {
         "en": [
-          "Breaking a plan can beat breaking an army.",
-          "A long fight drains both sides.",
-          "Do not spend health and trust just to prove a point."
+          "Sun Tzu ranks outcomes. Breaking the other plan can beat breaking the army.",
+          "A long fight drains the winner too.",
+          "Supreme skill, he says, is to win without a costly clash."
         ],
         "de": [
-          "Einen Plan zu brechen kann besser sein, als ein Heer zu brechen.",
-          "Ein langer Kampf zehrt beide Seiten aus.",
-          "Gib Gesundheit und Vertrauen nicht aus, nur um recht zu haben."
+          "Sun Tzu ordnet Ergebnisse. Den anderen Plan zu brechen kann besser sein, als das Heer zu brechen.",
+          "Ein langer Kampf zehrt auch den Sieger aus.",
+          "Höchste Kunst, sagt er, ist der Sieg ohne teuren Zusammenstoß."
         ],
         "ar": [
-          "كسر خطة قد يهزم كسر جيش.",
-          "القتال الطويل يستنزف الطرفين.",
-          "لا تنفق الصحة والثقة فقط لتثبت نقطة."
+          "يرتب سون تزو النتائج. كسر خطة الآخر قد يهزم كسر الجيش.",
+          "القتال الطويل يستنزف المنتصر أيضا.",
+          "أعلى مهارة عنده أن تنتصر بلا صدام مكلف."
         ]
       },
       "takeaway": {
-        "en": "Prefer a result that lets you work tomorrow.",
-        "de": "Wähle ein Ergebnis, nach dem du morgen arbeiten kannst.",
-        "ar": "فضل نتيجة تدعك تعمل غدا."
+        "en": "Ask yourself: what result would settle this without spending trust and health?",
+        "de": "Frag dich: Welches Ergebnis würde das klären, ohne Vertrauen und Gesundheit auszugeben?",
+        "ar": "اسأل نفسك: أي نتيجة تحسم هذا دون إنفاق الثقة والصحة؟"
       }
     },
     {
       "id": "form",
       "title": {
-        "en": "Stay flexible until it is clear",
-        "de": "Bleib beweglich, bis es klar ist",
-        "ar": "ابق مرنا حتى يتضح الأمر"
+        "en": "Stay formless until the opening",
+        "de": "Bleib formlos bis zur Öffnung",
+        "ar": "ابق بلا شكل حتى الفتحة"
       },
       "points": {
         "en": [
-          "A rigid plan is easy to trap.",
-          "Hold when the ground is poor, move when it opens.",
-          "Keep reserves and do not announce every aim."
+          "A rigid plan is easy to read and easy to trap.",
+          "Sun Tzu praises a force that can change shape like water.",
+          "Hold on poor ground. Move when the joint appears."
         ],
         "de": [
-          "Ein starrer Plan ist leicht zu fangen.",
-          "Halte bei schlechtem Gelände, zieh, wenn es sich öffnet.",
-          "Halte Reserven und verkünde nicht jedes Ziel."
+          "Ein starrer Plan ist leicht zu lesen und leicht zu fangen.",
+          "Sun Tzu lobt eine Kraft, die wie Wasser die Form wechseln kann.",
+          "Halte auf schlechtem Gelände. Zieh, wenn die Fuge erscheint."
         ],
         "ar": [
-          "الخطة الجامدة سهلة الإيقاع.",
-          "اثبت حين تسوء الأرض وتحرك حين تنفتح.",
-          "احتفظ باحتياط ولا تعلن كل هدف."
+          "الخطة الجامدة سهلة القراءة وسهلة الإيقاع.",
+          "يمدح سون تزو قوة تغير شكلها كالماء.",
+          "اثبت على الأرض السيئة وتحرك حين يظهر المفصل."
         ]
       },
       "takeaway": {
-        "en": "Match the real moment, not yesterday's diagram.",
-        "de": "Triff den wirklichen Moment, nicht das Diagramm von gestern.",
-        "ar": "طابق اللحظة الحقيقية لا رسم الأمس."
+        "en": "Try this today: keep one reserve option you have not announced.",
+        "de": "Probier heute: Halte eine Reserveoption, die du nicht angekündigt hast.",
+        "ar": "جرّب اليوم: احتفظ بخيار احتياطي لم تعلنه."
       }
     },
     {
       "id": "morale",
       "title": {
-        "en": "People are the real supply",
-        "de": "Menschen sind der echte Nachschub",
-        "ar": "الناس هم الإمداد الحقيقي"
+        "en": "People are the supply line",
+        "de": "Menschen sind die Nachschublinie",
+        "ar": "الناس هم خط الإمداد"
       },
       "points": {
         "en": [
-          "Tired or humiliated people cannot carry a clever plan.",
-          "Clear orders and shared hardship keep a group able.",
-          "Do not waste courage on empty display."
+          "Clever plans fail when people are tired, hungry, or humiliated.",
+          "Sun Tzu treats care as maintenance of the only force that can think.",
+          "Morale is a store. You fill it in quiet hours and spend it later."
         ],
         "de": [
-          "Müde oder gedemütigte Menschen tragen keinen klugen Plan.",
-          "Klare Befehle und geteilte Härte halten eine Gruppe fähig.",
-          "Verschwende Mut nicht an leere Schau."
+          "Kluge Pläne scheitern, wenn Menschen müde, hungrig oder gedemütigt sind.",
+          "Sun Tzu behandelt Fürsorge als Pflege der einzigen Kraft, die denken kann.",
+          "Moral ist ein Vorrat. Du füllst ihn in stillen Stunden und gibst ihn später aus."
         ],
         "ar": [
-          "المتعبون أو المهانون لا يحملون خطة ذكية.",
-          "الأوامر الواضحة والمشقة المشتركة تبقي الجماعة قادرة.",
-          "لا تبدد الشجاعة في استعراض فارغ."
+          "الخطط الذكية تفشل حين يكون الناس متعبين أو جائعين أو مهانين.",
+          "يعامل سون تزو الرعاية صيانة للقوة الوحيدة التي تفكر.",
+          "المعنويات مخزون. تملؤه في الساعات الهادئة وتنفقه لاحقا."
         ]
       },
       "takeaway": {
-        "en": "Fill morale in quiet hours so it holds later.",
-        "de": "Fülle die Moral in stillen Stunden, damit sie später hält.",
-        "ar": "املأ المعنويات في الساعات الهادئة كي تصمد لاحقا."
+        "en": "Try this today: thank one person whose work the plan depends on.",
+        "de": "Probier heute: Danke einem Menschen, von dessen Arbeit der Plan abhängt.",
+        "ar": "جرّب اليوم: اشكر شخصا يعتمد عليه العمل."
       }
     },
     {
       "id": "timing",
       "title": {
-        "en": "Wait, then act cleanly",
-        "de": "Warte, dann handle klar",
-        "ar": "انتظر ثم اعمل بنظافة"
+        "en": "Wait for the joint, then move",
+        "de": "Warte auf die Fuge, dann zieh",
+        "ar": "انتظر المفصل ثم تحرك"
       },
       "points": {
         "en": [
           "Strike too early and you hit a closed door.",
           "Strike too late and the opening belongs to someone else.",
-          "Prepare in dull hours so the short hour finds you ready."
+          "Preparation in dull hours is what makes the short hour usable."
         ],
         "de": [
           "Schlägst du zu früh, triffst du eine geschlossene Tür.",
           "Schlägst du zu spät, gehört die Öffnung jemand anderem.",
-          "Bereite dich in stumpfen Stunden vor, damit die kurze Stunde dich bereit findet."
+          "Vorbereitung in stumpfen Stunden macht die kurze Stunde brauchbar."
         ],
         "ar": [
           "إذا ضربت مبكرا أصبت بابا مغلقا.",
           "إذا ضربت متأخرا صارت الفتحة لغيرك.",
-          "استعد في الساعات الباهتة كي تجدك الساعة القصيرة جاهزا."
+          "الاستعداد في الساعات الباهتة هو ما يجعل الساعة القصيرة صالحة."
         ]
       },
       "takeaway": {
-        "en": "Half-action after a long wait wastes a good position.",
-        "de": "Halbes Handeln nach langem Warten verschwendet eine gute Stellung.",
-        "ar": "نصف الفعل بعد انتظار طويل يضيع موقعا جيدا."
+        "en": "Ask yourself: is this the moment, or am I only tired of waiting?",
+        "de": "Frag dich: Ist das der Moment, oder bin ich nur müde vom Warten?",
+        "ar": "اسأل نفسك: أهذه اللحظة، أم أنني فقط تعبت من الانتظار؟"
       }
     }
   ]

@@ -21,6 +21,8 @@ BOOK_DIR = ROOT / "content" / "books"
 PAGE = ROOT / "index.html"
 START = "/* BOOKS_DATA */"
 END = "/* END_BOOKS_DATA */"
+LEVEL_START = "/* LEVELS_DATA */"
+LEVEL_END = "/* END_LEVELS_DATA */"
 TOPICS = {"philosophy", "thinking", "strategy", "economics", "science", "classics"}
 SOURCES = {"gutenberg", "standardebooks", "pgde", "wikisource", "openstax", "original"}
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -88,16 +90,16 @@ def validate_deck(deck: dict, origin: str) -> list[str]:
         for lang in ("en", "de", "ar"):
             lines = points.get(lang)
             punch = takeaway.get(lang)
-            if not isinstance(lines, list) or not (2 <= len(lines) <= 3) or not all(isinstance(x, str) and x.strip() for x in lines):
-                errors.append(f"{where}: points.{lang} must be 2 or 3 short lines")
+            if not isinstance(lines, list) or not (2 <= len(lines) <= 4) or not all(isinstance(x, str) and x.strip() for x in lines):
+                errors.append(f"{where}: points.{lang} must be 2 to 4 short lines")
                 continue
             if not isinstance(punch, str) or not punch.strip():
                 errors.append(f"{where}: takeaway.{lang} is required")
                 continue
             total = words(title_block.get(lang, "")) + sum(words(x) for x in lines) + words(punch)
-            lo, hi = (24, 60) if lang == "ar" else (32, 58)
+            lo, hi = (28, 80) if lang == "ar" else (40, 90)
             if total < lo or total > hi:
-                errors.append(f"{where}: {lang} card has {total} words (need about 35-55)")
+                errors.append(f"{where}: {lang} card has {total} words (need a short readable card)")
     return errors
 
 
@@ -131,17 +133,42 @@ def books_js(decks: list[dict]) -> str:
     return f"{START}\nconst BOOKS = {payload};\n{END}"
 
 
+def levels_js() -> str:
+    path = ROOT / "content" / "levels.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    levels = data.get("levels")
+    if not isinstance(levels, list) or not levels:
+        raise SystemExit("content/levels.json: levels missing")
+    ids = {d["id"]: {c["id"] for c in d["cards"]} for d in collect_decks()}
+    for level in levels:
+        chapters = level.get("chapters")
+        if not isinstance(chapters, list) or len(chapters) != 10:
+            raise SystemExit(f"{level.get('id')}: each level needs exactly 10 chapters")
+        for chapter in chapters:
+            for ref in chapter.get("cards") or []:
+                book_id, card_id = ref.split(":", 1)
+                if card_id not in ids.get(book_id, set()):
+                    raise SystemExit(f"{chapter.get('id')}: unknown card {ref}")
+    payload = json.dumps(levels, ensure_ascii=False, separators=(",", ":"))
+    return f"{LEVEL_START}\nconst LEVELS = {payload};\n{LEVEL_END}"
+
+
 def merge(decks: list[dict]) -> None:
     html = PAGE.read_text(encoding="utf-8")
-    block = books_js(decks)
+    block = books_js(decks) + "\n" + levels_js()
     if START in html and END in html:
         html = re.sub(
             re.escape(START) + r".*?" + re.escape(END),
-            block,
+            books_js(decks),
             html,
             count=1,
             flags=re.S,
         )
+        level_block = levels_js()
+        if LEVEL_START in html and LEVEL_END in html:
+            html = re.sub(re.escape(LEVEL_START) + r".*?" + re.escape(LEVEL_END), level_block, html, count=1, flags=re.S)
+        else:
+            html = html.replace(END, END + "\n" + level_block, 1)
     else:
         needle = "const UI = {"
         if needle not in html:

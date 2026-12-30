@@ -1,0 +1,55 @@
+{
+  "levels": [
+    {
+      "id": "stufe-1",
+      "name": {"en": "Level 1 · Foundations", "de": "Stufe 1 · Grundlagen", "ar": "المستوى 1 · الأسس"},
+      "teaser": {"en": "Practical insights you can use today.", "de": "Praktische Einsichten, die du heute nutzen kannst.", "ar": "بصائر عملية تستخدمها اليوم."},
+      "chapters": [
+        {"id": "attention", "title": {"en": "Attention", "de": "Aufmerksamkeit", "ar": "الانتباه"}, "cards": ["openstax-psychology:attention", "seneca-letters:time", "habits-original:friction"]},
+        {"id": "time", "title": {"en": "Time", "de": "Zeit", "ar": "الوقت"}, "cards": ["seneca-letters:time", "franklin-wealth:order", "meditations:morning"]},
+        {"id": "habits", "title": {"en": "Habits", "de": "Gewohnheiten", "ar": "العادات"}, "cards": ["habits-original:identity", "habits-original:cue", "habits-original:miss"]},
+        {"id": "enough", "title": {"en": "Enough", "de": "Genug", "ar": "الكفاية"}, "cards": ["seneca-letters:enough-wealth", "franklin-wealth:frugality", "openstax-economics:scarcity"]},
+        {"id": "pause", "title": {"en": "Pause and judgment", "de": "Pause und Urteil", "ar": "الوقفة والحكم"}, "cards": ["enchiridion:impressions", "meditations:opinion", "clear-thinking:claim"]},
+        {"id": "work", "title": {"en": "Work", "de": "Arbeit", "ar": "العمل"}, "cards": ["goethe-maximen:do-next", "goethe-maximen:begin", "franklin-wealth:industry"]},
+        {"id": "money", "title": {"en": "Money and price", "de": "Geld und Preis", "ar": "المال والسعر"}, "cards": ["franklin-wealth:credit", "wealth-of-nations:price", "openstax-economics:compound"]},
+        {"id": "learning", "title": {"en": "Learning", "de": "Lernen", "ar": "التعلم"}, "cards": ["openstax-psychology:learning", "openstax-psychology:memory", "seneca-letters:practice"]},
+        {"id": "others", "title": {"en": "Other people", "de": "Andere Menschen", "ar": "الآخرون"}, "cards": ["seneca-letters:friendship", "meditations:common-good", "clear-thinking:steel"]},
+        {"id": "stress", "title": {"en": "Pressure", "de": "Druck", "ar": "الضغط"}, "cards": ["openstax-psychology:stress", "enchiridion:two-lists", "habits-original:review"]}
+      ]
+    },
+    {
+      "id": "stufe-2",
+      "name": {"en": "Level 2 · Uncomfortable truths", "de": "Stufe 2 · Unbequeme Wahrheiten", "ar": "المستوى 2 · حقائق غير مريحة"},
+      "teaser": {"en": "These lessons challenge habit, ego, and comfort.", "de": "Diese Lektionen stellen Gewohnheit, Ego und Bequemlichkeit in Frage.", "ar": "هذه الدروس تتحدى العادة والأنا والراحة."},
+      "chapters": [
+        {"id": "assent", "title": {"en": "What is yours", "de": "Was dir gehört", "ar": "ما يخصك"}, "cards": ["enchiridion:two-lists", "enchiridion:price", "meditations:inner-work"]},
+        {"id": "incentives", "title": {"en": "Incentives", "de": "Anreize", "ar": "الحوافز"}, "cards": ["openstax-economics:incentives", "wealth-of-nations:monopoly", "the-prince:see-power"]},
+        {"id": "bias", "title": {"en": "Self-deception", "de": "Selbsttäuschung", "ar": "خداع النفس"}, "cards": ["openstax-psychology:bias", "clear-thinking:cause", "clear-thinking:numbers"]},
+        {"id": "conform", "title": {"en": "Borrowed opinions", "de": "Geliehene Meinungen", "ar": "آراء مستعارة"}, "cards": ["self-reliance:conformity", "self-reliance:nonconform", "kant-aufklaerung:laziness"]},
+        {"id": "envy", "title": {"en": "Envy and display", "de": "Neid und Schau", "ar": "الحسد والعرض"}, "cards": ["schopenhauer-aphorismen:envy", "schopenhauer-aphorismen:enough-inner", "franklin-wealth:character"]},
+        {"id": "strategy", "title": {"en": "Conflict without ruin", "de": "Konflikt ohne Ruin", "ar": "نزاع بلا خراب"}, "cards": ["art-of-war:know", "art-of-war:win-cheap", "art-of-war:timing"]},
+        {"id": "tradeoff", "title": {"en": "Tradeoffs", "de": "Abwägungen", "ar": "المقايضات"}, "cards": ["openstax-economics:marginal", "openstax-economics:scarcity", "wealth-of-nations:trade"]},
+        {"id": "roles", "title": {"en": "Role and duty", "de": "Rolle und Pflicht", "ar": "الدور والواجب"}, "cards": ["enchiridion:roles", "goethe-maximen:limits", "self-reliance:work"]},
+        {"id": "error", "title": {"en": "Error and revision", "de": "Irrtum und Revision", "ar": "الخطأ والمراجعة"}, "cards": ["goethe-maximen:error", "self-reliance:consistency", "clear-thinking:write"]},
+        {"id": "lead", "title": {"en": "Leading people", "de": "Menschen führen", "ar": "قيادة الناس"}, "cards": ["art-of-war:morale", "the-prince:appearances", "the-prince:fear-love"]}
+      ]
+    },
+    {
+      "id": "stufe-3",
+      "name": {"en": "Level 3 · The hard questions", "de": "Stufe 3 · Die harten Fragen", "ar": "المستوى 3 · الأسئلة الصعبة"},
+      "teaser": {"en": "Mortality, power, freedom, and the end of easy self-images.", "de": "Sterblichkeit, Macht, Freiheit und das Ende bequemer Selbstbilder.", "ar": "الفناء والسلطة والحرية ونهاية صور الذات السهلة."},
+      "chapters": [
+        {"id": "mortality", "title": {"en": "Mortality", "de": "Sterblichkeit", "ar": "الفناء"}, "cards": ["meditations:short-time", "seneca-letters:rehearse-loss", "enchiridion:fig-winter"]},
+        {"id": "power", "title": {"en": "Power", "de": "Macht", "ar": "السلطة"}, "cards": ["the-prince:fortune", "the-prince:unarmed", "the-prince:see-power"]},
+        {"id": "freedom", "title": {"en": "Freedom of mind", "de": "Freiheit des Geistes", "ar": "حرية العقل"}, "cards": ["kant-aufklaerung:sapere", "kant-aufklaerung:guardians", "kant-aufklaerung:public-use"]},
+        {"id": "suffering", "title": {"en": "Suffering and boredom", "de": "Leid und Langeweile", "ar": "المعاناة والملل"}, "cards": ["schopenhauer-aphorismen:pain-boredom", "schopenhauer-aphorismen:what-you-are", "schopenhauer-aphorismen:solitude-mind"]},
+        {"id": "ego", "title": {"en": "The defended self", "de": "Das verteidigte Selbst", "ar": "الذات المدافَع عنها"}, "cards": ["self-reliance:own-mind", "meditations:inner-work", "kant-aufklaerung:slow-age"]},
+        {"id": "rank", "title": {"en": "No throne", "de": "Kein Thron", "ar": "لا عرش"}, "cards": ["origin-species:no-ladder", "origin-species:deep-time", "origin-species:variation"]},
+        {"id": "limits-life", "title": {"en": "Limits of life", "de": "Grenzen des Lebens", "ar": "حدود الحياة"}, "cards": ["origin-species:struggle", "origin-species:evidence", "goethe-maximen:whole"]},
+        {"id": "markets", "title": {"en": "What markets cannot see", "de": "Was Märkte nicht sehen", "ar": "ما لا تراه الأسواق"}, "cards": ["wealth-of-nations:public-goods", "openstax-economics:markets-limits", "wealth-of-nations:division"]},
+        {"id": "form", "title": {"en": "Form and force", "de": "Form und Kraft", "ar": "الشكل والقوة"}, "cards": ["art-of-war:form", "art-of-war:win-cheap", "the-prince:fortune"]},
+        {"id": "meaning", "title": {"en": "A life that can answer", "de": "Ein Leben, das antworten kann", "ar": "حياة تستطيع أن تجيب"}, "cards": ["meditations:common-good", "self-reliance:work", "goethe-maximen:whole"]}
+      ]
+    }
+  ]
+}

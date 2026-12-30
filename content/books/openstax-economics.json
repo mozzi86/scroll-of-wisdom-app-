@@ -16,31 +16,31 @@
     {
       "id": "scarcity",
       "title": {
-        "en": "Scarcity forces a choice",
-        "de": "Knappheit erzwingt eine Wahl",
-        "ar": "الندرة تفرض اختيارا"
+        "en": "Every choice gives something up",
+        "de": "Jede Wahl gibt etwas auf",
+        "ar": "كل اختيار يتخلى عن شيء"
       },
       "points": {
         "en": [
-          "Time, money, and attention are limited.",
-          "Every choice gives up the next best thing.",
-          "If you cannot name what you trade away, you are drifting."
+          "Economics starts from a plain limit: time, money, and attention are finite.",
+          "The real cost of a thing is the next best thing you do not do.",
+          "If you cannot name what you trade away, you are drifting, not choosing."
         ],
         "de": [
-          "Zeit, Geld und Aufmerksamkeit sind begrenzt.",
-          "Jede Wahl gibt das Nächstbeste auf.",
-          "Kannst du nicht nennen, was du weggibst, treibst du."
+          "Volkswirtschaft beginnt mit einer schlichten Grenze: Zeit, Geld und Aufmerksamkeit sind endlich.",
+          "Die wahren Kosten einer Sache sind das Nächstbeste, das du nicht tust.",
+          "Kannst du nicht nennen, was du weggibst, treibst du und wählst nicht."
         ],
         "ar": [
-          "الوقت والمال والانتباه محدودة.",
-          "كل اختيار يتخلى عن أفضل شيء تال.",
-          "إذا لم تسم ما تتنازل عنه فأنت تنجرف."
+          "يبدأ الاقتصاد بحد واضح: الوقت والمال والانتباه محدودة.",
+          "الكلفة الحقيقية للشيء هي أفضل شيء تال لا تفعله.",
+          "إذا لم تستطع تسمية ما تتنازل عنه فأنت تنجرف ولا تختار."
         ]
       },
       "takeaway": {
-        "en": "The real cost is what you do not do.",
-        "de": "Die wahren Kosten sind das, was du nicht tust.",
-        "ar": "الكلفة الحقيقية هي ما لا تفعله."
+        "en": "Ask yourself: what am I giving up for this hour?",
+        "de": "Frag dich: Was gebe ich für diese Stunde auf?",
+        "ar": "اسأل نفسك: ماذا أتخلى عنه من أجل هذه الساعة؟"
       }
     },
     {
@@ -59,48 +59,48 @@
         "de": [
           "Ändere Belohnung oder Strafe, und das Verhalten bewegt sich meist.",
           "Ein Bonus für Tempo kann still die Qualität bestrafen.",
-          "Widersprechen sich Ziel und echte Belohnung, gewinnt die Belohnung."
+          "Widersprechen sich genanntes Ziel und echte Belohnung, gewinnt die Belohnung."
         ],
         "ar": [
           "غير المكافأة أو العقوبة فيتحرك السلوك عادة.",
           "مكافأة السرعة قد تعاقب الجودة في صمت.",
-          "إذا اختلف الهدف والمكافأة فازت المكافأة."
+          "إذا اختلف الهدف المعلن والمكافأة الحقيقية فازت المكافأة."
         ]
       },
       "takeaway": {
-        "en": "Ask what people are actually paid to do, including you.",
-        "de": "Frag, wofür Menschen wirklich bezahlt werden, dich eingeschlossen.",
-        "ar": "اسأل بماذا يدفع للناس فعلا ومنهم أنت."
+        "en": "Ask yourself: what am I actually paid, praised, or spared for doing?",
+        "de": "Frag dich: Wofür werde ich wirklich bezahlt, gelobt oder verschont?",
+        "ar": "اسأل نفسك: على ماذا أكافأ أو أمدح أو أعفى فعلا؟"
       }
     },
     {
       "id": "marginal",
       "title": {
-        "en": "Decide at the margin",
-        "de": "Entscheide am Rand",
-        "ar": "قرر عند الهامش"
+        "en": "Decide at the next slice",
+        "de": "Entscheide an der nächsten Scheibe",
+        "ar": "قرر عند الشريحة التالية"
       },
       "points": {
         "en": [
-          "Many choices are one more hour, unit, or risk.",
+          "Many choices are not all or nothing. They are one more hour, unit, or risk.",
           "A good project can still be a poor use of the next hour.",
-          "What you already spent is gone."
+          "What you already spent is gone. Only the next step is alive."
         ],
         "de": [
-          "Viele Wahlen sind eine weitere Stunde, Einheit oder ein weiteres Risiko.",
+          "Viele Wahlen sind kein Alles oder nichts. Sie sind eine weitere Stunde, Einheit oder ein weiteres Risiko.",
           "Ein gutes Vorhaben kann trotzdem die nächste Stunde schlecht nutzen.",
-          "Was du schon ausgegeben hast, ist fort."
+          "Was du schon ausgegeben hast, ist fort. Nur der nächste Schritt ist lebendig."
         ],
         "ar": [
-          "كثير من الاختيارات ساعة أو وحدة أو خطر إضافي.",
+          "كثير من الاختيارات ليست كلا أو لا شيء. إنها ساعة أو وحدة أو خطر إضافي.",
           "المشروع الجيد قد يسيء استخدام الساعة التالية.",
-          "ما أنفقته قد ذهب."
+          "ما أنفقته قد ذهب. والخطوة التالية وحدها حية."
         ]
       },
       "takeaway": {
-        "en": "Ask only whether the next step pays.",
-        "de": "Frag nur, ob der nächste Schritt sich trägt.",
-        "ar": "اسأل فقط هل الخطوة التالية تجزي."
+        "en": "Ask yourself: does the next slice pay, apart from what I already spent?",
+        "de": "Frag dich: Trägt die nächste Scheibe, abgesehen von dem, was ich schon ausgab?",
+        "ar": "اسأل نفسك: هل تجزي الشريحة التالية بمعزل عما أنفقته؟"
       }
     },
     {
@@ -112,25 +112,25 @@
       },
       "points": {
         "en": [
-          "Saving, skill, and trust grow when gains stay in place.",
+          "Saving, skill, and trust grow when gains stay in place and earn further gains.",
           "Fees, debt interest, and neglect compound against you.",
-          "Starting early with a little often beats a late heroic sum."
+          "The early years look quiet, which is why people underestimate the curve."
         ],
         "de": [
-          "Sparen, Können und Vertrauen wachsen, wenn Gewinne liegen bleiben.",
+          "Sparen, Können und Vertrauen wachsen, wenn Gewinne liegen bleiben und weitere Gewinne tragen.",
           "Gebühren, Schuldzinsen und Vernachlässigung wachsen gegen dich.",
-          "Früh mit wenig zu beginnen schlägt oft eine späte heldenhafte Summe."
+          "Die frühen Jahre wirken still, darum unterschätzen Menschen die Kurve."
         ],
         "ar": [
-          "الادخار والمهارة والثقة تنمو حين تبقى المكاسب.",
+          "الادخار والمهارة والثقة تنمو حين تبقى المكاسب وتكسب مكاسب أخرى.",
           "الرسوم وفائدة الدين والإهمال تتراكم ضدك.",
-          "البدء المبكر بقليل يهزم غالبا مجموعا بطوليا متأخرا."
+          "السنوات الأولى تبدو هادئة لذلك يبخس الناس المنحنى."
         ]
       },
       "takeaway": {
-        "en": "Time in the process beats intensity that arrives late.",
-        "de": "Zeit im Vorgang schlägt Intensität, die spät kommt.",
-        "ar": "الوقت داخل العملية يهزم شدة تصل متأخرة."
+        "en": "Try this today: start or continue one small repeat instead of waiting for a heroic sum.",
+        "de": "Probier heute: Beginne oder halte eine kleine Wiederholung, statt auf eine heldenhafte Summe zu warten.",
+        "ar": "جرّب اليوم: ابدأ أو واصل تكرارا صغيرا بدل انتظار مجموع بطولي."
       }
     },
     {
@@ -144,23 +144,23 @@
         "en": [
           "Prices carry local knowledge between buyers and sellers.",
           "Pollution, free riders, monopolies, and hidden facts are real failures.",
-          "Policy should handle those edges without killing the price signal."
+          "A mature view refuses both cartoons: markets are not magic and not a villain."
         ],
         "de": [
           "Preise tragen örtliches Wissen zwischen Käufern und Verkäufern.",
           "Verschmutzung, Trittbrettfahrer, Monopole und verborgene Fakten sind echte Fehler.",
-          "Politik soll diese Ränder behandeln, ohne das Preissignal zu töten."
+          "Eine reife Sicht verweigert beide Karikaturen: Märkte sind keine Magie und kein Bösewicht."
         ],
         "ar": [
           "الأسعار تحمل معرفة محلية بين المشترين والبائعين.",
           "التلوث والركوب المجاني والاحتكار والحقائق المخفية إخفاقات حقيقية.",
-          "السياسة تعالج تلك الحواف دون قتل إشارة السعر."
+          "النظرة الناضجة ترفض الصورتين: الأسواق ليست سحرا وليست شريرا."
         ]
       },
       "takeaway": {
-        "en": "Markets are a tool with conditions, not magic or a villain.",
-        "de": "Märkte sind ein Werkzeug mit Bedingungen, keine Magie und kein Bösewicht.",
-        "ar": "الأسواق أداة لها شروط لا سحر ولا شرير."
+        "en": "Ask yourself: is this a price problem, or an edge the price cannot see?",
+        "de": "Frag dich: Ist das ein Preisproblem oder ein Rand, den der Preis nicht sieht?",
+        "ar": "اسأل نفسك: أهذه مشكلة سعر أم حافة لا يراها السعر؟"
       }
     }
   ]
